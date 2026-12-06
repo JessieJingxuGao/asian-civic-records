@@ -1,0 +1,42 @@
+{
+  "asOf": "2026-12-05",
+  "source": {
+    "name": "FEC 2025–2026 candidate master bulk download",
+    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip",
+    "documentationUrl": "https://www.fec.gov/campaign-finance-data/candidate-master-file-description/",
+    "downloadIndexUrl": "https://www.fec.gov/data/browse-data/?tab=bulk-data",
+    "sourceLastModified": "2026-12-05T06:41:17Z",
+    "retrievedAt": "2026-12-06T04:25:05.548114Z",
+    "sha256": "a1222ee6faf4f2fe00ed153c326e03adfce54fb95150e2ae85ada1d4dd14c0b5"
+  },
+  "downloadRequiresApiKey": false,
+  "sourceRowCount": 8976,
+  "statusCounts": {
+    "C": 2731,
+    "P": 1758,
+    "N": 4482,
+    "blank": 1,
+    "F": 4
+  },
+  "statutoryStatusCodes": {
+    "C": "Statutory candidate",
+    "F": "Statutory candidate for future election",
+    "N": "Not yet a statutory candidate",
+    "P": "Statutory candidate in prior cycle"
+  },
+  "nextSteps": [
+    "Treat FEC master records as research leads, never as an active-candidate list. It includes prior candidates, committee-only records and irregular filings.",
+    "Filter federal-office leads by an upcoming election date and state/office; retain candidate ID for joining. Election year alone is insufficient because special elections have specific dates.",
+    "Verify the campaign against a current official candidate/ballot list, current Form 2, campaign announcement, and any subsequent withdrawal or election result.",
+    "For gubernatorial and other state races use the relevant state election office and campaign primary source; FEC does not provide a complete state-office roster.",
+    "Persist status values declared-candidate, filed-candidate, ballot-qualified, withdrawn, lost, elected-not-seated, incumbent, and historical; attach dated evidence for transitions.",
+    "Check 2026 election outcomes before calling anybody still running on December 5, 2026. Election winners awaiting inauguration belong in elected-not-seated, not incumbents.",
+    "Record official-office and campaign X accounts separately. Verify each relevant post permalink and surrounding context; a search URL or profile is not a post.",
+    "Do not rank an unreviewed official or candidate as best or worst. No evidence found is not evidence of absence."
+  ],
+  "limitations": [
+    "The checked candidate file contains only three upcoming gubernatorial campaigns and is explicitly incomplete.",
+    "This research does not verify every FEC filing, national candidate, state legislator or local elected official.",
+    "No private home addresses or campaign contact details are included in normalized candidate records."
+  ]
+}

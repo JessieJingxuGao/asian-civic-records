@@ -1,0 +1,18 @@
+# Local source downloads used to validate the normalized public records.
+# Publish roster.json / candidates.json / candidate-coverage.json instead.
+*.html
+*.xml
+!senate-117-165.xml
+!house-117-145.xml
+*.zip
+legislators-current.json
+legislators-historical.json
+legislators-social-media.json
+repo-current-commit.json
+repo-historical-commit.json
+identity-source-metadata.json
+repo-social-commit.json
+house-directory-parsed.json
+candidate-source-extracts.json
+extra-download-metadata.json
+nga-governor-profiles.json

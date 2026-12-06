@@ -1,0 +1,186 @@
+[
+  {
+    "id": "historical-il-ramvillivalam",
+    "name": "Ram Villivalam",
+    "state": "IL",
+    "office": "州参议员",
+    "party": "D",
+    "url": "https://my.ilga.gov/senate/members/details/3345",
+    "status": "current",
+    "statusAsOf": "2026-12-05",
+    "membershipCheck": "verified-specific-current-office",
+    "coverage": "Selected people already appearing in reviewed evidence; not a full state legislature census",
+    "sources": [
+      {
+        "title": "Illinois General Assembly — Ram Villivalam, 104th GA",
+        "url": "https://my.ilga.gov/senate/members/details/3345",
+        "supports": "Democrat; District 8; 2019–Present; 2025–2026 legislature",
+        "checkedAt": "2026-12-05",
+        "type": "official-government"
+      }
+    ],
+    "district": 8
+  },
+  {
+    "id": "historical-ca-alexlee",
+    "name": "Alex Lee",
+    "state": "CA",
+    "office": "州众议员",
+    "party": "D",
+    "url": "https://www.assembly.ca.gov/assemblymembers/24",
+    "status": "current",
+    "statusAsOf": "2026-12-05",
+    "membershipCheck": "verified-specific-current-office",
+    "coverage": "Selected people already appearing in reviewed evidence; not a full state legislature census",
+    "sources": [
+      {
+        "title": "California Assembly current member directory — Alex Lee",
+        "url": "https://www.assembly.ca.gov/assemblymembers/24",
+        "supports": "Current Assembly member; Democrat; District 24",
+        "checkedAt": "2026-12-05",
+        "type": "official-government"
+      }
+    ],
+    "district": 24
+  },
+  {
+    "id": "historical-fl-jaycollins",
+    "name": "Jay Collins",
+    "state": "FL",
+    "office": "副州长",
+    "party": "R",
+    "url": "https://www.flgov.com/eog/leadership/people/jay-collins",
+    "status": "current",
+    "statusAsOf": "2026-12-05",
+    "membershipCheck": "verified-specific-current-office",
+    "coverage": "Selected people already appearing in reviewed evidence; not a full state legislature census",
+    "sources": [
+      {
+        "title": "Florida Executive Office — Lieutenant Governor Jay Collins",
+        "url": "https://www.flgov.com/eog/leadership/people/jay-collins",
+        "supports": "Lieutenant governor, August 12, 2025–Present",
+        "checkedAt": "2026-12-05",
+        "type": "official-government"
+      },
+      {
+        "title": "Florida Senate — Jay Collins service history",
+        "url": "https://www.flsenate.gov/Senators/2024-2026/S14/5523",
+        "supports": "Republican; resigned from Senate August 12, 2025",
+        "checkedAt": "2026-12-05",
+        "type": "official-government"
+      }
+    ],
+    "termStart": "2025-08-12",
+    "officeTransition": "Former Florida senator; lieutenant governor by appointment since August 12, 2025.",
+    "candidacyStatus": "2026 governor campaign concluded; do not mark as currently running."
+  },
+  {
+    "id": "historical-tx-loiskolkhorst",
+    "name": "Lois Kolkhorst",
+    "state": "TX",
+    "office": "州参议员",
+    "party": "R",
+    "url": "https://senate.texas.gov/member.php?d=18&lang=en",
+    "status": "current",
+    "statusAsOf": "2026-12-05",
+    "membershipCheck": "verified-specific-current-office",
+    "coverage": "Selected people already appearing in reviewed evidence; not a full state legislature census",
+    "sources": [
+      {
+        "title": "Texas Senate — Senator Lois Kolkhorst",
+        "url": "https://senate.texas.gov/member.php?d=18&lang=en",
+        "supports": "Republican; District 18; Senate service 2014–present",
+        "checkedAt": "2026-12-05",
+        "type": "official-government"
+      }
+    ],
+    "district": 18
+  },
+  {
+    "id": "historical-tx-colehefner",
+    "name": "Cole Hefner",
+    "state": "TX",
+    "office": "州众议员",
+    "party": "R",
+    "url": "https://house.texas.gov/members/5",
+    "status": "current",
+    "statusAsOf": "2026-12-05",
+    "membershipCheck": "verified-specific-current-office",
+    "coverage": "Selected people already appearing in reviewed evidence; not a full state legislature census",
+    "sources": [
+      {
+        "title": "Texas House — Cole Hefner",
+        "url": "https://house.texas.gov/members/5",
+        "supports": "Current 89th Legislature member; District 5",
+        "checkedAt": "2026-12-05",
+        "type": "official-government"
+      },
+      {
+        "title": "Texas House Chief Clerk — 89th Legislature member directory",
+        "url": "https://capitol.texas.gov/tlodocs/houseReports/districtByMember.pdf",
+        "supports": "Republican, District 5; dated August 11, 2026",
+        "checkedAt": "2026-12-05",
+        "type": "official-government"
+      }
+    ],
+    "district": 5
+  },
+  {
+    "id": "historical-tx-dustinburrows",
+    "name": "Dustin Burrows",
+    "state": "TX",
+    "office": "州众议员 / 众议长",
+    "party": "R",
+    "url": "https://house.texas.gov/members/3055",
+    "status": "current",
+    "statusAsOf": "2026-12-05",
+    "membershipCheck": "verified-specific-current-office",
+    "coverage": "Selected people already appearing in reviewed evidence; not a full state legislature census",
+    "sources": [
+      {
+        "title": "Texas House — Dustin Burrows biography",
+        "url": "https://house.texas.gov/members/3055/biography",
+        "supports": "House District 83; elected Speaker January 2025",
+        "checkedAt": "2026-12-05",
+        "type": "official-government"
+      },
+      {
+        "title": "Texas Legislative Reference Library — Speaker Dustin Burrows",
+        "url": "https://lrl.texas.gov/legeleaders/leadership/speakerPage.cfm?memberID=5778",
+        "supports": "Republican; current speakership term January 14, 2025–January 12, 2027",
+        "checkedAt": "2026-12-05",
+        "type": "official-government"
+      }
+    ],
+    "district": 83
+  },
+  {
+    "id": "historical-tx-jaredpatterson",
+    "name": "Jared Patterson",
+    "state": "TX",
+    "office": "州众议员",
+    "party": "R",
+    "url": "https://house.texas.gov/members/3655",
+    "status": "current",
+    "statusAsOf": "2026-12-05",
+    "membershipCheck": "verified-specific-current-office",
+    "coverage": "Selected people already appearing in reviewed evidence; not a full state legislature census",
+    "sources": [
+      {
+        "title": "Texas House — Jared Patterson",
+        "url": "https://house.texas.gov/members/3655",
+        "supports": "Current House District 106 member",
+        "checkedAt": "2026-12-05",
+        "type": "official-government"
+      },
+      {
+        "title": "Texas House — Jared Patterson biography",
+        "url": "https://house.texas.gov/members/3655/biography",
+        "supports": "Elected to fifth term in 2026; Texas House Republican Caucus member",
+        "checkedAt": "2026-12-05",
+        "type": "official-government"
+      }
+    ],
+    "district": 106
+  }
+]

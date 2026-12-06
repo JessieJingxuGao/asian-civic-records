@@ -1,0 +1,67 @@
+{
+  "asOf": "2026-12-05",
+  "verifiedCurrentCount": 7,
+  "excluded": [
+    {
+      "name": "Barbara Ann Fenton-Fung",
+      "state": "RI",
+      "status": "former",
+      "decision": "Exclude from current supplemental roster. Her old member page remains online but District 15 official current profile belongs to Christopher Paplauskas; no current elected office verified.",
+      "sources": [
+        {
+          "title": "Rhode Island General Assembly — District 15 current member Christopher Paplauskas",
+          "url": "https://www.rilegislature.gov/representatives/Paplauskas/Pages/Biography.aspx",
+          "supports": "Identifies successor as District 15 representative; elected in 2024",
+          "checkedAt": "2026-12-05",
+          "type": "official-government"
+        },
+        {
+          "title": "Cranston official mayor directory",
+          "url": "https://www.cranstonri.gov/about/mayors-office-directory/",
+          "supports": "Current mayor Kenneth J. Hopkins; Fenton-Fung is not mayor",
+          "checkedAt": "2026-12-05",
+          "type": "official-government"
+        }
+      ]
+    },
+    {
+      "name": "Jacey Jetton",
+      "state": "TX",
+      "status": "former",
+      "termEnd": "2025-01-14",
+      "decision": "Exclude from current supplemental roster. Official service history ends January 14, 2025.",
+      "sources": [
+        {
+          "title": "Texas Legislative Reference Library — Jacey Jetton terms",
+          "url": "https://www.lrl.texas.gov/legeLeaders/members/memberdisplay.cfm?memberID=5873",
+          "supports": "House District 26 service January 12, 2021–January 14, 2025; no later term listed",
+          "checkedAt": "2026-12-05",
+          "type": "official-government"
+        }
+      ]
+    },
+    {
+      "name": "Phil Murphy",
+      "state": "NJ",
+      "status": "former",
+      "termEnd": "2026-01-20",
+      "decision": "Exclude from current supplemental roster. Mikie Sherrill is current governor.",
+      "sources": [
+        {
+          "title": "New Jersey official governors executive-order archive",
+          "url": "https://www.nj.gov/infobank/eo/",
+          "supports": "Phil Murphy 2018–2026; Mikie Sherrill 2026–present",
+          "checkedAt": "2026-12-05",
+          "type": "official-government"
+        },
+        {
+          "title": "NGA — Former Governor Phil Murphy",
+          "url": "https://www.nga.org/governor/phil-murphy/",
+          "supports": "Final term ends January 20, 2026",
+          "checkedAt": "2026-12-05",
+          "type": "governors-association"
+        }
+      ]
+    }
+  ]
+}

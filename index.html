@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="按美国州和党派检索民选官员有关华裔与亚裔的公开帖文、法案和投票。逐条原始来源，可核查的双向评分。">
+  <meta name="color-scheme" content="light">
+  <title>Asian Civic Record · 华裔与亚裔公共记录合订本</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23162d30'/%3E%3Cpath d='M11 11h18v5H11zm0 8h18v3H11zm0 6h12v3H11z' fill='%23dafaac'/%3E%3C/svg%3E">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#results">跳到记录</a>
+  <header class="masthead wrap">
+    <a class="brand" href="./" aria-label="Asian Civic Record 首页"><span class="brand-mark" aria-hidden="true">▤</span><span>ASIAN<br><b>CIVIC RECORD</b></span></a>
+    <nav aria-label="主导航"><button data-view="archive" class="nav-tab active">合订本</button><button data-view="coverage" class="nav-tab">覆盖情况</button><button data-view="method" class="nav-tab">评分与来源</button></nav>
+    <a id="repo-link" class="repo-link" href="https://github.com/JessieJingxuGao/asian-civic-records" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <div class="eyebrow"><span class="edition">PUBLIC RECORDS / 美国 50 州</span><span id="cutoff">核查中</span></div>
+      <div class="hero-row"><div><h1>言论有迹，<br><span>行动有据。</span></h1><p class="hero-description">华裔与亚裔公共记录合订本<br>从 X 帖文到法案与投票，把人物、行动和原始证据放在一起。</p></div><div class="hero-note"><span class="note-label">THE RECORD, IN CONTEXT</span><p>同一位官员可以同时出现在两侧。<br>看具体记录，也看评分的理由。</p><a href="#method" id="method-shortcut">了解收录与评分标准</a></div></div>
+      <div id="overview" class="overview" aria-label="收录概况"></div>
+      <div id="scope-notice" class="scope-notice"></div>
+    </section>
+
+    <section class="filter-panel" aria-label="筛选记录">
+      <div class="filter-label"><h2>选择州 <span>SELECT STATES</span></h2><div><span id="selection-label">全部 50 州</span><button id="clear-states" class="text-button">清除选择</button></div></div>
+      <div id="state-pills" class="state-pills" aria-label="可多选州"></div>
+      <div class="filter-toolbar">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索姓名、法案或关键词…" aria-label="搜索姓名、法案或关键词"></label>
+        <div class="party-options" aria-label="按党派筛选"><button data-party="all" aria-pressed="true">全部党派</button><button data-party="D" aria-pressed="false"><i class="party-dot D"></i>民主党</button><button data-party="R" aria-pressed="false"><i class="party-dot R"></i>共和党</button><button data-party="I" aria-pressed="false">其他</button></div>
+      </div>
+      <div class="secondary-toolbar"><label>记录类型 <select id="type-filter"><option value="all">全部记录</option><option value="post">X 帖文</option><option value="legislation">法案与推动行动</option><option value="vote">国会投票</option></select></label><label>人物范围 <select id="status-filter"><option value="active">现任与已核实参选人</option><option value="all">全部，含历史人物</option><option value="candidate">已核实参选人</option><option value="historical">历史 / 现职未核实</option></select></label><button id="reset" class="text-button">重置筛选</button><div class="export-actions"><button id="download" class="quiet-button">下载筛选数据</button><button id="print" class="quiet-button">打印合订本</button></div></div>
+    </section>
+
+    <section id="archive-view" class="view-panel">
+      <div class="section-top" id="results" tabindex="-1"><div><h2>两侧看记录</h2><p id="result-summary" role="status" aria-live="polite"></p></div><span class="sort-note">各侧评分从高到低 ↓</span></div>
+      <div class="ranking-grid"><section class="ranking-column worst"><div class="column-heading"><div><span class="column-kicker">RESTRICTIVE / OPPOSING</span><h3>Worst <span>限制与反对记录</span></h3></div><span id="worst-count" class="column-count">0</span></div><p class="column-description">对权益保障的限制、反对票及族裔泛化言论。</p><div id="worst-list" class="card-list"></div><button id="more-worst" class="load-more" hidden>再显示 12 位</button></section><section class="ranking-column best"><div class="column-heading"><div><span class="column-kicker">SUPPORTIVE / PROTECTIVE</span><h3>Best <span>支持与保护记录</span></h3></div><span id="best-count" class="column-count">0</span></div><p class="column-description">推动权益保障、反歧视、教育与社区代表性的行动。</p><div id="best-list" class="card-list"></div><button id="more-best" class="load-more" hidden>再显示 12 位</button></section></div>
+      <details class="context-section"><summary>仅作背景、不计分的记录 <span id="context-count"></span></summary><p>未投票、仅涉及外国政府的政策，以及不足以判断权益影响的材料。</p><div id="context-list"></div></details>
+    </section>
+
+    <section id="coverage-view" class="view-panel" hidden><div class="section-top"><div><h2>知道收录了什么，也知道缺少什么。</h2><p>名单覆盖与证据覆盖是两回事；没有记录不表示没有相关言行。</p></div></div><div id="coverage-notes" class="coverage-notes"></div><div class="table-wrap"><table><caption>按当前州、党派与人物范围筛选的覆盖情况</caption><thead><tr><th scope="col">州</th><th scope="col">名单人数</th><th scope="col">有记录人数</th><th scope="col">X 帖文</th><th scope="col">法案 / 行动</th><th scope="col">投票</th><th scope="col">参选资料</th></tr></thead><tbody id="coverage-table"></tbody></table></div><details class="roster-section"><summary>查看筛选后的官员与参选名单</summary><div id="roster-list"></div></details></section>
+
+    <section id="method-view" class="view-panel" hidden><div class="section-top"><div><h2>可追溯的记录，公开的判断。</h2><p>Best / Worst 是基于已收录证据的编辑评分，不是一个人的完整评价。</p></div></div><div class="method-grid"><article><span class="column-kicker">01 / SCOPE</span><h3>收录范围</h3><div id="scope-method"></div><p>对象包括华裔、亚裔美国人，以及在美国受相关国籍政策直接影响的人。中国政府、中国共产党和华裔群体是不同的对象；仅批评中国政府的材料不自动计为负面。</p><p>保留事件发生时的职务和党派。现任身份来自注明日期的名单快照；历史人物仅在相应筛选中展示。选举登记、一次参选经历或筹款委员会仍活跃，均不足以证明目前正在竞选。</p></article><article><span class="column-kicker">02 / RUBRIC</span><h3>两个独立分数</h3><p>Best 累加支持记录；Worst 累加限制或反对记录，两侧均降序。同一人可进入两侧，不相互抵消。相同法案同一方向只保留该人物最高分，避免提案与投票重复加分。</p><ul><li><b>5 分</b>：签署或主导具有直接、广泛权益影响的立法。</li><li><b>4 分</b>：推动已通过或已实质推进的针对性立法。</li><li><b>3 分</b>：明确支持权益保障的最终通过票、尚在提案阶段的实体法案，或影响较大的言论。</li><li><b>2 分</b>：反对权益保障法案的最终通过票；明确的反歧视倡议或影响有限的言论。</li><li><b>1 分</b>：象征性表达或有限的支持行动。</li><li><b>0 分</b>：背景、未投票或无法确定的影响。</li></ul><p>逐条评分理由随记录显示。同分按姓名排序；筛选后会重新计算分数。分值是编辑性权重，不是科学测量，也不衡量某人的动机。</p></article><article><span class="column-kicker">03 / EVIDENCE</span><h3>读原文，区分角色</h3><p>法案记录区分提出、共同提案、签署、最终投票和公开推动。法案的提案、通过、签署、法院裁定是不同节点；页面的法律状态只对应来源日期，不代表之后没有变化。</p><p>X 不保证公开访问。存在永久链接但原帖无法直接读取的记录，另附可核对的报道或机构原文，标作“转载核对”；中文文字为摘要，不伪装成原文引述。</p><p>反对《COVID-19 Hate Crimes Act》的投票只证明对该法案投了反对票，不能单凭它认定族裔歧视；未投票不计为反对。</p></article><article><span class="column-kicker">04 / LIMITATIONS</span><h3>覆盖与更新</h3><div id="limitations"></div><p>这是一份可继续补充的静态合订本，没有 X 全量搜索权限，不承诺收齐已删除、受限或未索引的帖文。参选人的完整覆盖尚待逐州核查，页面会明确显示缺口。</p><p>可下载当前筛选数据，或到 GitHub 查看原始快照、导入脚本和逐条来源。提交纠错时请附原文链接、事件日期及需要修正的事实。</p><a href="https://github.com/JessieJingxuGao/asian-civic-records/issues" target="_blank" rel="noopener noreferrer">提交来源或纠错</a></article></div><div class="source-register"><h3>基础名单与投票来源</h3><div id="source-register"></div></div></section>
+
+    <div id="loading" role="status">正在加载有来源的记录…</div><div id="error" role="alert" hidden></div><section id="print-records" aria-hidden="true"></section>
+  </main>
+  <footer class="wrap footer"><div><b>ASIAN CIVIC RECORD</b><p>每一条判断，都应该能回到证据。</p></div><p id="footer-date"></p><a href="./data/archive.json" download>完整数据 JSON</a></footer>
+</body>
+</html>

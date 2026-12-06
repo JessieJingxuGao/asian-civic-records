@@ -1,0 +1,864 @@
+[
+  {
+    "id": "leg-hi-hirono-s937",
+    "name": "Mazie Hirono",
+    "state": "HI",
+    "party": "D",
+    "office": "美国联邦参议员（事件时）",
+    "eventDate": "2021-03-23",
+    "type": "legislation",
+    "title": "提出 COVID-19 Hate Crimes Act",
+    "summary": "作为参议院主提案人提出针对疫情期间仇恨犯罪的法案；最终法律包含加快审查、多语言举报指引和改善仇恨犯罪数据等措施。",
+    "role": "主提案人",
+    "impact": "supportive",
+    "severity": 5,
+    "scoreReason": "主提案并形成全国性法律，直接支持亚裔受害者的举报与保护；分数衡量记录中的行动，不是个人总体评价。",
+    "billId": "US-117-S937",
+    "status": "2021-05-20 成为 Public Law 117-13",
+    "statusAsOf": "2021-05-20",
+    "sources": [
+      {
+        "title": "S.937 — sponsor and original cosponsors",
+        "url": "https://www.govinfo.gov/app/details/BILLS-117s937pcs",
+        "publishedAt": "2021-03-24"
+      },
+      {
+        "title": "Public Law 117-13 — COVID-19 Hate Crimes Act",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ13/html/PLAW-117publ13.htm",
+        "publishedAt": "2021-05-20"
+      }
+    ],
+    "scope": "全国；AAPI 与其他仇恨犯罪受害者",
+    "verification": "已阅读一手官方来源；职务与党派按事件发生时记录。未以本记录核验截至 2026-12-05 的在任、参选或法律执行状态。"
+  },
+  {
+    "id": "leg-me-collins-s937",
+    "name": "Susan Collins",
+    "state": "ME",
+    "party": "R",
+    "office": "美国联邦参议员（事件时）",
+    "eventDate": "2021-05-20",
+    "type": "legislation",
+    "title": "协商共同起草反亚裔仇恨法案",
+    "summary": "官方记录称 Collins 与 Hirono 共同起草并修改 COVID-19 Hate Crimes Act 的两党文本，法案于当日签署。",
+    "role": "共同起草及协商修正案（非最初主提案人）",
+    "impact": "supportive",
+    "severity": 4,
+    "scoreReason": "对已成法的反仇恨措施有实质文本工作；不把参加签署仪式当作签署权。",
+    "billId": "US-117-S937",
+    "status": "成为 Public Law 117-13",
+    "statusAsOf": "2021-05-20",
+    "sources": [
+      {
+        "title": "Senator Collins Attends White House Signing Ceremony of Bill to Stop Asian American Hate Crimes",
+        "url": "https://www.collins.senate.gov/newsroom/senator-collins-attends-white-house-signing-ceremony-bill-stop-asian-american-hate-crimes",
+        "publishedAt": "2021-05-20"
+      },
+      {
+        "title": "Public Law 117-13 — COVID-19 Hate Crimes Act",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ13/html/PLAW-117publ13.htm",
+        "publishedAt": "2021-05-20"
+      }
+    ],
+    "scope": "全国；AAPI 仇恨犯罪应对",
+    "verification": "已阅读一手官方来源；职务与党派按事件发生时记录。未以本记录核验截至 2026-12-05 的在任、参选或法律执行状态。"
+  },
+  {
+    "id": "leg-ks-moran-nohate",
+    "name": "Jerry Moran",
+    "state": "KS",
+    "party": "R",
+    "office": "美国联邦参议员（事件时）",
+    "eventDate": "2021-05-18",
+    "type": "legislation",
+    "title": "推动纳入 NO HATE Act",
+    "summary": "与 Richard Blumenthal 共同撰写的 NO HATE Act 被纳入 S.937，支持改善仇恨犯罪记录、培训和受害者资源。",
+    "role": "共同作者；条款并入通过的法案",
+    "impact": "supportive",
+    "severity": 4,
+    "scoreReason": "实质推动后来成法的举报及受害者支持条款；条款面向所有仇恨犯罪受害者，并非仅亚裔。",
+    "billId": "US-117-S937",
+    "status": "并入 S.937；2021-05-20 成法",
+    "statusAsOf": "2021-05-20",
+    "sources": [
+      {
+        "title": "Blumenthal-Moran Legislation to Improve Hate Crimes Reporting, Expand Resources For Victims Heads to the President’s Desk",
+        "url": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-morgan-legislation-to-improve-hate-crimes-reporting-expand-resources-for-victims-heads-to-the-presidents-desk-for-signature",
+        "publishedAt": "2021-05-18"
+      },
+      {
+        "title": "Public Law 117-13 — COVID-19 Hate Crimes Act",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ13/html/PLAW-117publ13.htm",
+        "publishedAt": "2021-05-20"
+      }
+    ],
+    "scope": "全国；包括 AAPI 的仇恨犯罪受害者",
+    "verification": "已阅读一手官方来源；职务与党派按事件发生时记录。未以本记录核验截至 2026-12-05 的在任、参选或法律执行状态。"
+  },
+  {
+    "id": "leg-ny-meng-museum",
+    "name": "Grace Meng",
+    "state": "NY",
+    "party": "D",
+    "office": "美国联邦众议员（事件时）",
+    "eventDate": "2022-06-13",
+    "type": "legislation",
+    "title": "推动亚太裔历史博物馆研究委员会立法",
+    "summary": "Meng 起草并提出的 H.R.3525 成为法律，设立委员会研究国家亚太裔历史文化博物馆的可行性；该法本身没有建成或正式授权博物馆。",
+    "role": "主提案人；记录法案成法节点",
+    "impact": "supportive",
+    "severity": 4,
+    "scoreReason": "形成全国性的历史文化研究机构，但仅是可行性研究阶段。",
+    "billId": "US-117-HR3525",
+    "status": "Public Law 117-140；成立研究委员会",
+    "statusAsOf": "2022-06-13",
+    "sources": [
+      {
+        "title": "Public Law 117-140 — National Museum of Asian Pacific American History and Culture study commission",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ140/pdf/PLAW-117publ140.pdf",
+        "publishedAt": "2022-06-13"
+      },
+      {
+        "title": "Congress.gov — H.R.3525 sponsor and enacted status",
+        "url": "https://www.congress.gov/bill/117th-congress/house-bill/3525",
+        "publishedAt": "2022-06-13"
+      }
+    ],
+    "scope": "全国；亚太裔历史文化",
+    "verification": "已阅读 Congress.gov 主提案人及成法记录和 Public Law 117-140 原文。仅判断 2022 年立法节点；无需依赖 2026 年 12 月的委员会报告。"
+  },
+  {
+    "id": "leg-il-pritzker-teaach",
+    "name": "JB Pritzker",
+    "state": "IL",
+    "party": "D",
+    "office": "伊利诺伊州州长（事件时）",
+    "eventDate": "2021-07-09",
+    "type": "legislation",
+    "title": "签署 TEAACH 亚裔历史教育法",
+    "summary": "签署 HB376，要求公立小学及高中从 2022–23 学年起纳入亚裔美国人历史单元，并包含公民权利及社会贡献。",
+    "role": "签署成法",
+    "impact": "supportive",
+    "severity": 4,
+    "scoreReason": "将亚裔历史纳入全州公立学校的法定教学要求。",
+    "billId": "IL-2021-HB376",
+    "status": "签署成法；规定自 2022–23 学年实施",
+    "statusAsOf": "2021-07-09",
+    "sources": [
+      {
+        "title": "Gov. Pritzker Signs Historic Legislation Requiring Asian American History to be Taught in Public Schools",
+        "url": "https://gov.illinois.gov/newsroom/press-release.23548.html",
+        "publishedAt": "2021-07-09"
+      }
+    ],
+    "scope": "伊利诺伊州公立学校；亚裔美国人历史",
+    "verification": "已阅读一手官方来源；职务与党派按事件发生时记录。未以本记录核验截至 2026-12-05 的在任、参选或法律执行状态。"
+  },
+  {
+    "id": "leg-il-villivalam-teaach",
+    "name": "Ram Villivalam",
+    "state": "IL",
+    "party": "D",
+    "office": "伊利诺伊州参议员（事件时）",
+    "eventDate": "2021-07-09",
+    "type": "legislation",
+    "title": "担任 TEAACH 法案提案人",
+    "summary": "州长办公室在法案签署日确认 Villivalam 为推动亚裔美国人历史教学要求的提案人。",
+    "role": "州参议院提案人；成法节点",
+    "impact": "supportive",
+    "severity": 4,
+    "scoreReason": "推动有约束力的亚裔历史课程；不与同法案的赞成票重复累加。",
+    "billId": "IL-2021-HB376",
+    "status": "签署成法",
+    "statusAsOf": "2021-07-09",
+    "sources": [
+      {
+        "title": "Gov. Pritzker Signs Historic Legislation Requiring Asian American History to be Taught in Public Schools",
+        "url": "https://gov.illinois.gov/newsroom/press-release.23548.html",
+        "publishedAt": "2021-07-09"
+      }
+    ],
+    "scope": "伊利诺伊州公立学校",
+    "verification": "已阅读一手官方来源；职务与党派按事件发生时记录。未以本记录核验截至 2026-12-05 的在任、参选或法律执行状态。"
+  },
+  {
+    "id": "leg-nj-murphy-aapi-curriculum",
+    "name": "Phil Murphy",
+    "state": "NJ",
+    "party": "D",
+    "office": "新泽西州州长（事件时；历史职务）",
+    "eventDate": "2022-01-18",
+    "type": "legislation",
+    "title": "签署 AAPI 课程与文化委员会法案",
+    "summary": "签署 S4021/A6100 及 S3764/A3369，将 AAPI 历史与贡献纳入 K–12 社会研究标准，并在教育部门设立亚裔文化委员会。",
+    "role": "签署成法",
+    "impact": "supportive",
+    "severity": 4,
+    "scoreReason": "建立全州教学要求与配套机构。",
+    "billId": "NJ-2022-S4021-S3764",
+    "status": "签署成法",
+    "statusAsOf": "2022-01-18",
+    "sources": [
+      {
+        "title": "Governor Murphy Signs Legislation Ensuring AAPI-Inclusive Curriculum is Taught in New Jersey Schools — NJ State Library archive",
+        "url": "https://dspace.njstatelib.org/server/api/core/bitstreams/555ee61e-31aa-4ac4-a0c6-48baf77b46cf/content",
+        "publishedAt": "2022-01-18"
+      },
+      {
+        "title": "NJ Department of Education — Commission on Asian American Heritage",
+        "url": "https://www.nj.gov/education/aaheritage/",
+        "publishedAt": null
+      }
+    ],
+    "scope": "新泽西州 K–12 教育",
+    "verification": "已阅读州图书馆保存的州长原始新闻稿及州教育厅页面；原州长新闻页不可访问。Murphy 为事件时州长，不据此声称其目前在任。"
+  },
+  {
+    "id": "leg-ri-fentonfung-history",
+    "name": "Barbara Ann Fenton-Fung",
+    "state": "RI",
+    "party": "R",
+    "office": "罗得岛州众议员（事件时）",
+    "eventDate": "2022-09-03",
+    "type": "legislation",
+    "title": "推动 AANHPI 历史课程法案",
+    "summary": "州长办公室在仪式性签署当天确认 Fenton-Fung 是法案提案人；法案要求公立中小学自 2023–24 学年提供 AANHPI 历史文化教学单元。",
+    "role": "州众议院提案人；仪式性签署节点",
+    "impact": "supportive",
+    "severity": 4,
+    "scoreReason": "共和党提案人推动已通过的亚裔历史课程要求；该日期是仪式日期。",
+    "billId": "RI-2022-H7272A-S2910A",
+    "status": "官方通报已通过；本日期为仪式性签署",
+    "statusAsOf": "2022-09-03",
+    "sources": [
+      {
+        "title": "Governor McKee Signs Legislation Requiring Asian American History and Culture be Taught in Rhode Island Schools",
+        "url": "https://governor.ri.gov/press-releases/governor-mckee-signs-legislation-requiring-asian-american-history-and-culture-be",
+        "publishedAt": "2022-09-03"
+      }
+    ],
+    "scope": "罗得岛州公立学校；亚裔、夏威夷原住民及太平洋岛民",
+    "verification": "已阅读一手官方来源；职务与党派按事件发生时记录。未以本记录核验截至 2026-12-05 的在任、参选或法律执行状态。"
+  },
+  {
+    "id": "leg-wi-evers-history",
+    "name": "Tony Evers",
+    "state": "WI",
+    "party": "D",
+    "office": "威斯康星州州长（事件时）",
+    "eventDate": "2024-04-04",
+    "type": "legislation",
+    "title": "签署苗裔及亚裔历史教学法",
+    "summary": "签署 2023 Wisconsin Act 266，将苗裔美国人及亚裔美国人历史加入 K–12 学校必教内容。",
+    "role": "签署成法",
+    "impact": "supportive",
+    "severity": 4,
+    "scoreReason": "建立全州课程义务，直接增加亚裔及苗裔历史的制度性呈现。",
+    "billId": "WI-2023-ACT266",
+    "status": "签署成法",
+    "statusAsOf": "2024-04-04",
+    "sources": [
+      {
+        "title": "Gov. Evers Celebrates Hmong Heritage Month, Signs Bipartisan Bill Adding Hmong and Asian American Histories to K-12 School Curriculum",
+        "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/3945fa0",
+        "publishedAt": "2024-04-04"
+      },
+      {
+        "title": "Gov. Evers Delivers Radio Address Celebrating Hmong Heritage Month and Bipartisan Legislation Adding Hmong and Asian American Histories to K-12 School Curriculum",
+        "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/394338d",
+        "publishedAt": "2024-04-04"
+      }
+    ],
+    "scope": "威斯康星州学校；苗裔及亚裔美国人",
+    "verification": "已阅读 2024-04-04 直接签署新闻稿及同日广播稿，实际签署日为 4 月 4 日；并非仅以广播发布日期代替签署日。职务按事件时记录；未核验后续法律修订。"
+  },
+  {
+    "id": "leg-ca-newsom-api-budget",
+    "name": "Gavin Newsom",
+    "state": "CA",
+    "party": "D",
+    "office": "加利福尼亚州州长（事件时）",
+    "eventDate": "2021-07-12",
+    "type": "legislation",
+    "title": "签署 API Equity Budget",
+    "summary": "州议会 AAPI 党团年报记录 Newsom 签署 API Equity Budget；其中列出 1.1 亿美元用于受害者服务和预防仇恨事件，并另支持数据及社区项目。",
+    "role": "签署预算",
+    "impact": "supportive",
+    "severity": 4,
+    "scoreReason": "提供具体州级服务资金；拨款不等于已证明减少仇恨事件。",
+    "billId": "CA-2021-API-EQUITY-BUDGET",
+    "status": "预算签署；实际支出及后续调整未核验",
+    "statusAsOf": "2021-07-12",
+    "sources": [
+      {
+        "title": "California AAPI Legislative Caucus — 2021 Annual Progress Report",
+        "url": "https://aapilegcaucus.legislature.ca.gov/sites/aapilegcaucus.legislature.ca.gov/files/product_documents/2021%20Annual%20Progress%20Report-compressed.pdf",
+        "publishedAt": null
+      }
+    ],
+    "scope": "加州；AAPI 社区及仇恨事件受害者",
+    "verification": "已阅读官方党团年报。年报与较早新闻稿的总额口径不同，因此仅引用双方一致的 1.1 亿美元服务项目；不作当前余额或项目效果判断。"
+  },
+  {
+    "id": "leg-ca-lee-api-budget",
+    "name": "Alex Lee",
+    "state": "CA",
+    "party": "D",
+    "office": "加利福尼亚州众议员（事件时）",
+    "eventDate": "2021-07-15",
+    "type": "legislation",
+    "title": "参与推动 AAPI 服务预算",
+    "summary": "Lee 以预算委员会及 API 党团成员身份说明推动已签署的资金方案，包括受害者服务、反仇恨资料收集和族裔媒体传播。",
+    "role": "预算委员会及党团成员，参与推动",
+    "impact": "supportive",
+    "severity": 3,
+    "scoreReason": "有具体预算推动记录，但来源不能证明其单独主导或独自促成拨款。",
+    "billId": "CA-2021-API-EQUITY-BUDGET",
+    "status": "官方通报预算已经通过并签署",
+    "statusAsOf": "2021-07-15",
+    "sources": [
+      {
+        "title": "We got $156.5 Million to Stop AAPI Hate & Historic Investments for Education",
+        "url": "https://lee.asmdc.org/press-releases/20210715-we-got-1565-million-stop-aapi-hate-historic-investments-education",
+        "publishedAt": "2021-07-15"
+      },
+      {
+        "title": "California AAPI Legislative Caucus — 2021 Annual Progress Report",
+        "url": "https://aapilegcaucus.legislature.ca.gov/sites/aapilegcaucus.legislature.ca.gov/files/product_documents/2021%20Annual%20Progress%20Report-compressed.pdf",
+        "publishedAt": null
+      }
+    ],
+    "scope": "加州 AAPI 社区",
+    "verification": "已阅读一手官方来源；职务与党派按事件发生时记录。未以本记录核验截至 2026-12-05 的在任、参选或法律执行状态。"
+  },
+  {
+    "id": "leg-fl-desantis-sb264",
+    "name": "Ron DeSantis",
+    "state": "FL",
+    "party": "R",
+    "office": "佛罗里达州州长（事件时）",
+    "eventDate": "2023-05-08",
+    "type": "legislation",
+    "title": "签署对部分中国关联个人的购地限制",
+    "summary": "法案对相关外国主体购地设限，并特别限制住所位于中国、且非美国公民或永久居民的个人取得佛州不动产；设有有限住宅例外。不是对全部华裔美国人的购房禁令。",
+    "role": "签署成法",
+    "impact": "restrictive",
+    "severity": 5,
+    "scoreReason": "已签署的法律直接限制部分自然人的财产权；评分依据限制范围，不推断个人种族敌意。",
+    "billId": "FL-2023-SB264",
+    "status": "2023-05-08 批准；原定 2023-07-01 生效；后续诉讼未核验",
+    "statusAsOf": "2023-05-08",
+    "sources": [
+      {
+        "title": "Florida Senate — SB264 (2023) bill history, sponsors and text",
+        "url": "https://www.flsenate.gov/Session/Bill/2023/264/?Tab=BillText",
+        "publishedAt": null
+      },
+      {
+        "title": "Florida Senate — 2023 Bill Summary CS/CS/SB264",
+        "url": "https://flsenate.gov/Committees/BillSummaries/2023/html/264",
+        "publishedAt": null
+      }
+    ],
+    "scope": "佛罗里达州；部分中国住所个人及外国关联主体",
+    "verification": "已阅读州参议院法案摘要与历史；记录 2023 年立法，不声称截至 2026-12-05 的司法禁令、修订及实际可执行范围。州长原新闻页受验证墙阻挡。"
+  },
+  {
+    "id": "leg-fl-jaycollins-sb264",
+    "name": "Jay Collins",
+    "state": "FL",
+    "party": "R",
+    "office": "佛罗里达州参议员（事件时）",
+    "eventDate": "2023-03-02",
+    "type": "legislation",
+    "title": "提出 SB264 外国关联主体购地限制",
+    "summary": "法案对相关外国主体购地设限，并特别限制住所位于中国、且非美国公民或永久居民的个人取得佛州不动产；设有有限住宅例外。不是对全部华裔美国人的购房禁令。",
+    "role": "原始提案人；后由委员会替代文本推进",
+    "impact": "restrictive",
+    "severity": 4,
+    "scoreReason": "主推后来成法的限制性法案；版本有变化，摘要描述最终文本而非声称所有条款均出自其初稿。",
+    "billId": "FL-2023-SB264",
+    "status": "2023-05-08 批准成法；后续诉讼未核验",
+    "statusAsOf": "2023-05-08",
+    "sources": [
+      {
+        "title": "Florida Senate — SB264 (2023) bill history, sponsors and text",
+        "url": "https://www.flsenate.gov/Session/Bill/2023/264/?Tab=BillText",
+        "publishedAt": null
+      },
+      {
+        "title": "Florida Senate — 2023 Bill Summary CS/CS/SB264",
+        "url": "https://flsenate.gov/Committees/BillSummaries/2023/html/264",
+        "publishedAt": null
+      }
+    ],
+    "scope": "佛罗里达州；部分中国住所个人及外国关联主体",
+    "verification": "已阅读州参议院法案摘要与历史；记录 2023 年立法，不声称截至 2026-12-05 的司法禁令、修订及实际可执行范围。州长原新闻页受验证墙阻挡。"
+  },
+  {
+    "id": "leg-tx-abbott-sb17",
+    "name": "Greg Abbott",
+    "state": "TX",
+    "party": "R",
+    "office": "得克萨斯州州长（事件时）",
+    "eventDate": "2025-06-20",
+    "type": "legislation",
+    "title": "签署指定国家关联个人及实体购地限制",
+    "summary": "SB17 限制包括中国在内指定国家的部分个人及实体取得不动产，并设刑事与民事执行条款；美国公民、永久居民获豁免，合法居美人士购自住房另有例外。",
+    "role": "签署成法",
+    "impact": "restrictive",
+    "severity": 4,
+    "scoreReason": "限制部分中国国籍或住所个人的财产权，同时保留公民、绿卡及部分自住房例外；不把它描述为所有华人的禁令。",
+    "billId": "TX-89R-SB17",
+    "status": "2025-06-20 签署；文本规定 2025-09-01 生效；当前诉讼未核验",
+    "statusAsOf": "2025-06-20",
+    "sources": [
+      {
+        "title": "Texas Legislature Online — 89(R) SB17 history",
+        "url": "https://capitol.texas.gov/BillLookup/History.aspx?Bill=SB17&LegSess=89R",
+        "publishedAt": null
+      },
+      {
+        "title": "Texas Legislature Online — 89(R) SB17 enrolled text",
+        "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00017F.htm",
+        "publishedAt": null
+      },
+      {
+        "title": "Texas Legislature Online — 89(R) SB17 enrolled bill summary",
+        "url": "https://capitol.texas.gov/billlookup/BillSummary.aspx?Bill=SB17&LegSess=89R",
+        "publishedAt": null
+      }
+    ],
+    "scope": "得克萨斯州；指定国家关联个人及实体",
+    "verification": "已阅读议会正式通过文本、摘要与行动记录；2025-06-20 是实际签署日，2025-08-26 只是另一次仪式。后续行政指定、司法诉讼和当前执行范围未核验。"
+  },
+  {
+    "id": "leg-tx-kolkhorst-sb17",
+    "name": "Lois Kolkhorst",
+    "state": "TX",
+    "party": "R",
+    "office": "得克萨斯州参议员（事件时）",
+    "eventDate": "2025-02-20",
+    "type": "legislation",
+    "title": "提出 SB17 购地限制",
+    "summary": "SB17 限制包括中国在内指定国家的部分个人及实体取得不动产，并设刑事与民事执行条款；美国公民、永久居民获豁免，合法居美人士购自住房另有例外。",
+    "role": "州参议院主作者",
+    "impact": "restrictive",
+    "severity": 4,
+    "scoreReason": "主提后来成法的个人及实体购地限制；基于法案具体范围评分，不推断种族动机。",
+    "billId": "TX-89R-SB17",
+    "status": "2025-06-20 签署成法；后续诉讼未核验",
+    "statusAsOf": "2025-06-20",
+    "sources": [
+      {
+        "title": "Texas Legislature Online — 89(R) SB17 history",
+        "url": "https://capitol.texas.gov/BillLookup/History.aspx?Bill=SB17&LegSess=89R",
+        "publishedAt": null
+      },
+      {
+        "title": "Texas Legislature Online — 89(R) SB17 enrolled text",
+        "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00017F.htm",
+        "publishedAt": null
+      },
+      {
+        "title": "Texas Legislature Online — 89(R) SB17 enrolled bill summary",
+        "url": "https://capitol.texas.gov/billlookup/BillSummary.aspx?Bill=SB17&LegSess=89R",
+        "publishedAt": null
+      }
+    ],
+    "scope": "得克萨斯州；指定国家关联个人及实体",
+    "verification": "已阅读议会正式通过文本、摘要与行动记录；2025-06-20 是实际签署日，2025-08-26 只是另一次仪式。后续行政指定、司法诉讼和当前执行范围未核验。"
+  },
+  {
+    "id": "leg-tx-hefner-sb17",
+    "name": "Cole Hefner",
+    "state": "TX",
+    "party": "R",
+    "office": "得克萨斯州众议员（事件时）",
+    "eventDate": "2025-06-20",
+    "type": "legislation",
+    "title": "在州众议院推动 SB17 购地限制",
+    "summary": "SB17 限制包括中国在内指定国家的部分个人及实体取得不动产，并设刑事与民事执行条款；美国公民、永久居民获豁免，合法居美人士购自住房另有例外。",
+    "role": "州众议院 sponsor；记录成法节点",
+    "impact": "restrictive",
+    "severity": 4,
+    "scoreReason": "议会记录明确其 House Sponsor 身份，不误称其为参议院原始提案人。",
+    "billId": "TX-89R-SB17",
+    "status": "2025-06-20 签署成法；后续诉讼未核验",
+    "statusAsOf": "2025-06-20",
+    "sources": [
+      {
+        "title": "Texas Legislature Online — 89(R) SB17 history",
+        "url": "https://capitol.texas.gov/BillLookup/History.aspx?Bill=SB17&LegSess=89R",
+        "publishedAt": null
+      },
+      {
+        "title": "Texas Legislature Online — 89(R) SB17 enrolled text",
+        "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00017F.htm",
+        "publishedAt": null
+      },
+      {
+        "title": "Texas Legislature Online — 89(R) SB17 enrolled bill summary",
+        "url": "https://capitol.texas.gov/billlookup/BillSummary.aspx?Bill=SB17&LegSess=89R",
+        "publishedAt": null
+      }
+    ],
+    "scope": "得克萨斯州；指定国家关联个人及实体",
+    "verification": "已阅读议会正式通过文本、摘要与行动记录；2025-06-20 是实际签署日，2025-08-26 只是另一次仪式。后续行政指定、司法诉讼和当前执行范围未核验。"
+  },
+  {
+    "id": "leg-wv-riley-moore-ccp-visas",
+    "name": "Riley Moore",
+    "state": "WV",
+    "party": "R",
+    "office": "美国联邦众议员（事件时）",
+    "eventDate": "2025-03-14",
+    "type": "legislation",
+    "title": "提出或共同提出中国公民留学签证禁令",
+    "summary": "H.R.2147 拟按中国国籍禁止为学习或研究目的发放 F、J、M 类签证或身份；不限于被个别认定涉嫌间谍行为的人。此处记录提案，不能据此说禁令已成为法律。",
+    "role": "主提案人",
+    "impact": "restrictive",
+    "severity": 3,
+    "scoreReason": "提案文本按国籍广泛限制学习及研究机会；提案阶段低于已生效法律，国家安全理由不等于已证明所有申请人有风险。",
+    "billId": "US-119-HR2147",
+    "status": "已提出并转交众议院司法委员会（来源显示的最新行动）",
+    "statusAsOf": "2025-03-14",
+    "sources": [
+      {
+        "title": "Congress.gov — H.R.2147 Stop CCP VISAs Act of 2025",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2147",
+        "publishedAt": "2025-03-14"
+      },
+      {
+        "title": "Congressman Moore Introduces Stop CCP VISAs Act",
+        "url": "https://rileymoore.house.gov/media/press-releases/congressman-moore-introduces-stop-ccp-visas-act",
+        "publishedAt": "2025-03-14"
+      },
+      {
+        "title": "GovInfo — S.1086 introduced text",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1086is/pdf/BILLS-119s1086is.pdf",
+        "publishedAt": "2025-03-14"
+      }
+    ],
+    "scope": "全国；中华人民共和国国籍的学习及研究签证申请人",
+    "verification": "已阅读 Congress.gov 状态及官方提案新闻稿。网页检索缓存的最新行动为 2025-03-14；不保证截至 2026-12-05 此后没有更新。"
+  },
+  {
+    "id": "leg-tn-andy-ogles-ccp-visas",
+    "name": "Andy Ogles",
+    "state": "TN",
+    "party": "R",
+    "office": "美国联邦众议员（事件时）",
+    "eventDate": "2025-03-14",
+    "type": "legislation",
+    "title": "提出或共同提出中国公民留学签证禁令",
+    "summary": "H.R.2147 拟按中国国籍禁止为学习或研究目的发放 F、J、M 类签证或身份；不限于被个别认定涉嫌间谍行为的人。此处记录提案，不能据此说禁令已成为法律。",
+    "role": "原始共同提案人",
+    "impact": "restrictive",
+    "severity": 3,
+    "scoreReason": "提案文本按国籍广泛限制学习及研究机会；提案阶段低于已生效法律，国家安全理由不等于已证明所有申请人有风险。",
+    "billId": "US-119-HR2147",
+    "status": "已提出并转交众议院司法委员会（来源显示的最新行动）",
+    "statusAsOf": "2025-03-14",
+    "sources": [
+      {
+        "title": "Congress.gov — H.R.2147 Stop CCP VISAs Act of 2025",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2147",
+        "publishedAt": "2025-03-14"
+      },
+      {
+        "title": "Congressman Moore Introduces Stop CCP VISAs Act",
+        "url": "https://rileymoore.house.gov/media/press-releases/congressman-moore-introduces-stop-ccp-visas-act",
+        "publishedAt": "2025-03-14"
+      },
+      {
+        "title": "GovInfo — S.1086 introduced text",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1086is/pdf/BILLS-119s1086is.pdf",
+        "publishedAt": "2025-03-14"
+      }
+    ],
+    "scope": "全国；中华人民共和国国籍的学习及研究签证申请人",
+    "verification": "已阅读 Congress.gov 状态及官方提案新闻稿。网页检索缓存的最新行动为 2025-03-14；不保证截至 2026-12-05 此后没有更新。"
+  },
+  {
+    "id": "leg-pa-scott-perry-ccp-visas",
+    "name": "Scott Perry",
+    "state": "PA",
+    "party": "R",
+    "office": "美国联邦众议员（事件时）",
+    "eventDate": "2025-03-14",
+    "type": "legislation",
+    "title": "提出或共同提出中国公民留学签证禁令",
+    "summary": "H.R.2147 拟按中国国籍禁止为学习或研究目的发放 F、J、M 类签证或身份；不限于被个别认定涉嫌间谍行为的人。此处记录提案，不能据此说禁令已成为法律。",
+    "role": "原始共同提案人",
+    "impact": "restrictive",
+    "severity": 3,
+    "scoreReason": "提案文本按国籍广泛限制学习及研究机会；提案阶段低于已生效法律，国家安全理由不等于已证明所有申请人有风险。",
+    "billId": "US-119-HR2147",
+    "status": "已提出并转交众议院司法委员会（来源显示的最新行动）",
+    "statusAsOf": "2025-03-14",
+    "sources": [
+      {
+        "title": "Congress.gov — H.R.2147 Stop CCP VISAs Act of 2025",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2147",
+        "publishedAt": "2025-03-14"
+      },
+      {
+        "title": "Congressman Moore Introduces Stop CCP VISAs Act",
+        "url": "https://rileymoore.house.gov/media/press-releases/congressman-moore-introduces-stop-ccp-visas-act",
+        "publishedAt": "2025-03-14"
+      },
+      {
+        "title": "GovInfo — S.1086 introduced text",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1086is/pdf/BILLS-119s1086is.pdf",
+        "publishedAt": "2025-03-14"
+      }
+    ],
+    "scope": "全国；中华人民共和国国籍的学习及研究签证申请人",
+    "verification": "已阅读 Congress.gov 状态及官方提案新闻稿。网页检索缓存的最新行动为 2025-03-14；不保证截至 2026-12-05 此后没有更新。"
+  },
+  {
+    "id": "leg-nc-addison-mcdowell-ccp-visas",
+    "name": "Addison McDowell",
+    "state": "NC",
+    "party": "R",
+    "office": "美国联邦众议员（事件时）",
+    "eventDate": "2025-03-14",
+    "type": "legislation",
+    "title": "提出或共同提出中国公民留学签证禁令",
+    "summary": "H.R.2147 拟按中国国籍禁止为学习或研究目的发放 F、J、M 类签证或身份；不限于被个别认定涉嫌间谍行为的人。此处记录提案，不能据此说禁令已成为法律。",
+    "role": "原始共同提案人",
+    "impact": "restrictive",
+    "severity": 3,
+    "scoreReason": "提案文本按国籍广泛限制学习及研究机会；提案阶段低于已生效法律，国家安全理由不等于已证明所有申请人有风险。",
+    "billId": "US-119-HR2147",
+    "status": "已提出并转交众议院司法委员会（来源显示的最新行动）",
+    "statusAsOf": "2025-03-14",
+    "sources": [
+      {
+        "title": "Congress.gov — H.R.2147 Stop CCP VISAs Act of 2025",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2147",
+        "publishedAt": "2025-03-14"
+      },
+      {
+        "title": "Congressman Moore Introduces Stop CCP VISAs Act",
+        "url": "https://rileymoore.house.gov/media/press-releases/congressman-moore-introduces-stop-ccp-visas-act",
+        "publishedAt": "2025-03-14"
+      },
+      {
+        "title": "GovInfo — S.1086 introduced text",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1086is/pdf/BILLS-119s1086is.pdf",
+        "publishedAt": "2025-03-14"
+      }
+    ],
+    "scope": "全国；中华人民共和国国籍的学习及研究签证申请人",
+    "verification": "已阅读 Congress.gov 状态及官方提案新闻稿。网页检索缓存的最新行动为 2025-03-14；不保证截至 2026-12-05 此后没有更新。"
+  },
+  {
+    "id": "leg-tx-brandon-gill-ccp-visas",
+    "name": "Brandon Gill",
+    "state": "TX",
+    "party": "R",
+    "office": "美国联邦众议员（事件时）",
+    "eventDate": "2025-03-14",
+    "type": "legislation",
+    "title": "提出或共同提出中国公民留学签证禁令",
+    "summary": "H.R.2147 拟按中国国籍禁止为学习或研究目的发放 F、J、M 类签证或身份；不限于被个别认定涉嫌间谍行为的人。此处记录提案，不能据此说禁令已成为法律。",
+    "role": "原始共同提案人",
+    "impact": "restrictive",
+    "severity": 3,
+    "scoreReason": "提案文本按国籍广泛限制学习及研究机会；提案阶段低于已生效法律，国家安全理由不等于已证明所有申请人有风险。",
+    "billId": "US-119-HR2147",
+    "status": "已提出并转交众议院司法委员会（来源显示的最新行动）",
+    "statusAsOf": "2025-03-14",
+    "sources": [
+      {
+        "title": "Congress.gov — H.R.2147 Stop CCP VISAs Act of 2025",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2147",
+        "publishedAt": "2025-03-14"
+      },
+      {
+        "title": "Congressman Moore Introduces Stop CCP VISAs Act",
+        "url": "https://rileymoore.house.gov/media/press-releases/congressman-moore-introduces-stop-ccp-visas-act",
+        "publishedAt": "2025-03-14"
+      },
+      {
+        "title": "GovInfo — S.1086 introduced text",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1086is/pdf/BILLS-119s1086is.pdf",
+        "publishedAt": "2025-03-14"
+      }
+    ],
+    "scope": "全国；中华人民共和国国籍的学习及研究签证申请人",
+    "verification": "已阅读 Congress.gov 状态及官方提案新闻稿。网页检索缓存的最新行动为 2025-03-14；不保证截至 2026-12-05 此后没有更新。"
+  },
+  {
+    "id": "leg-tx-troy-nehls-ccp-visas",
+    "name": "Troy Nehls",
+    "state": "TX",
+    "party": "R",
+    "office": "美国联邦众议员（事件时）",
+    "eventDate": "2025-03-14",
+    "type": "legislation",
+    "title": "提出或共同提出中国公民留学签证禁令",
+    "summary": "H.R.2147 拟按中国国籍禁止为学习或研究目的发放 F、J、M 类签证或身份；不限于被个别认定涉嫌间谍行为的人。此处记录提案，不能据此说禁令已成为法律。",
+    "role": "原始共同提案人",
+    "impact": "restrictive",
+    "severity": 3,
+    "scoreReason": "提案文本按国籍广泛限制学习及研究机会；提案阶段低于已生效法律，国家安全理由不等于已证明所有申请人有风险。",
+    "billId": "US-119-HR2147",
+    "status": "已提出并转交众议院司法委员会（来源显示的最新行动）",
+    "statusAsOf": "2025-03-14",
+    "sources": [
+      {
+        "title": "Congress.gov — H.R.2147 Stop CCP VISAs Act of 2025",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/2147",
+        "publishedAt": "2025-03-14"
+      },
+      {
+        "title": "Congressman Moore Introduces Stop CCP VISAs Act",
+        "url": "https://rileymoore.house.gov/media/press-releases/congressman-moore-introduces-stop-ccp-visas-act",
+        "publishedAt": "2025-03-14"
+      },
+      {
+        "title": "GovInfo — S.1086 introduced text",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1086is/pdf/BILLS-119s1086is.pdf",
+        "publishedAt": "2025-03-14"
+      }
+    ],
+    "scope": "全国；中华人民共和国国籍的学习及研究签证申请人",
+    "verification": "已阅读 Congress.gov 状态及官方提案新闻稿。网页检索缓存的最新行动为 2025-03-14；不保证截至 2026-12-05 此后没有更新。"
+  },
+  {
+    "id": "leg-fl-moody-ccp-visas",
+    "name": "Ashley Moody",
+    "state": "FL",
+    "party": "R",
+    "office": "美国联邦参议员（事件时；由任命就职）",
+    "eventDate": "2025-03-14",
+    "type": "legislation",
+    "title": "提出参议院中国公民留学签证禁令",
+    "summary": "S.1086 拟禁止中国公民为研究或学习目的取得 F、J、M 类签证或非移民身份。3 月 14 日是官方提案日，3 月 25 日是其办公室发布新闻稿的日期。",
+    "role": "参议院主提案人",
+    "impact": "restrictive",
+    "severity": 3,
+    "scoreReason": "按国籍普遍限制教育与研究准入；仍为提案记录，不把提案视为成法。",
+    "billId": "US-119-S1086",
+    "status": "已提出并转交参议院司法委员会（来源显示的最新行动）",
+    "statusAsOf": "2025-03-14",
+    "sources": [
+      {
+        "title": "Congress.gov — S.1086 Stop CCP VISAs Act of 2025",
+        "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1086",
+        "publishedAt": "2025-03-14"
+      },
+      {
+        "title": "GovInfo — S.1086 introduced text",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1086is/pdf/BILLS-119s1086is.pdf",
+        "publishedAt": "2025-03-14"
+      },
+      {
+        "title": "Senator Ashley Moody Introduces Stop CCP VISAs Act to Crack Down on Foreign Espionage",
+        "url": "https://www.moody.senate.gov/press-releases/senator-ashley-moody-introduces-stop-ccp-visas-act-to-crack-down-on-foreign-espionage/",
+        "publishedAt": "2025-03-25"
+      }
+    ],
+    "scope": "全国；中国公民学习及研究签证申请人",
+    "verification": "已阅读 Congress.gov、GovInfo 正式文本及官方新闻稿。Moody 在此事件时为任命参议员，不能把该事件表述为当时已民选。当前选举身份由独立名册核验。"
+  },
+  {
+    "id": "leg-ca-judy-chu-china-initiative-letter",
+    "name": "Judy Chu",
+    "state": "CA",
+    "party": "D",
+    "office": "美国联邦众议员（事件时）",
+    "eventDate": "2025-09-09",
+    "type": "legislation",
+    "title": "要求删除恢复 China Initiative 的拨款指令",
+    "summary": "致两院拨款领导人的联名信反对恢复 China Initiative，援引对华裔及中国研究人员的种族定性、撤诉和科研寒蝉效应担忧，并承认反间谍执法的重要性。",
+    "role": "联名信领衔人",
+    "impact": "supportive",
+    "severity": 2,
+    "scoreReason": "有正式立法拨款倡议，支持研究人员免受种族定性；该信本身不改变法律，也不能单独证明促成最终拨款结果。",
+    "billId": "US-FY2026-CJS-CHINA-INITIATIVE-LETTER",
+    "status": "已发出联名信；本记录不判断最终拨款结果",
+    "statusAsOf": "2025-09-09",
+    "sources": [
+      {
+        "title": "Chu–Hirono signed letter opposing reinstatement of the China Initiative in FY2026 appropriations",
+        "url": "https://capac.house.gov/sites/evo-subsites/congressionalasianpacificamericancaucus.house.gov/files/evo-media-document/final-chu-and-hirono-letter-to-appropriators-to-oppose-china-initiative-directive-in-fy26-house-and-senate-cjs-appropriations.pdf",
+        "publishedAt": "2025-09-09"
+      },
+      {
+        "title": "Chu office — September 9, 2025 China Initiative appropriations letter (readable official copy)",
+        "url": "https://chu.house.gov/sites/evo-subsites/chu.house.gov/files/evo-media-document/chu-and-hirono-letter-to-appropriators-to-oppose-china-initiative-directive-in-fy26-house-and-senate-cjs-appropriations.pdf",
+        "publishedAt": "2025-09-09"
+      }
+    ],
+    "scope": "全国；华裔美国人及中国研究人员",
+    "verification": "已阅读 Chu 办公室官方 PDF 正文与签名；CAPAC 最终版本由搜索索引核验第 3 页领衔签名，直接打开失败。关于旧项目伤害的表述作为签署者立场归属，不声称本项目逐案审理。"
+  },
+  {
+    "id": "leg-hi-mazie-hirono-china-initiative-letter",
+    "name": "Mazie Hirono",
+    "state": "HI",
+    "party": "D",
+    "office": "美国联邦参议员（事件时）",
+    "eventDate": "2025-09-09",
+    "type": "legislation",
+    "title": "要求删除恢复 China Initiative 的拨款指令",
+    "summary": "致两院拨款领导人的联名信反对恢复 China Initiative，援引对华裔及中国研究人员的种族定性、撤诉和科研寒蝉效应担忧，并承认反间谍执法的重要性。",
+    "role": "联名信领衔人",
+    "impact": "supportive",
+    "severity": 2,
+    "scoreReason": "有正式立法拨款倡议，支持研究人员免受种族定性；该信本身不改变法律，也不能单独证明促成最终拨款结果。",
+    "billId": "US-FY2026-CJS-CHINA-INITIATIVE-LETTER",
+    "status": "已发出联名信；本记录不判断最终拨款结果",
+    "statusAsOf": "2025-09-09",
+    "sources": [
+      {
+        "title": "Chu–Hirono signed letter opposing reinstatement of the China Initiative in FY2026 appropriations",
+        "url": "https://capac.house.gov/sites/evo-subsites/congressionalasianpacificamericancaucus.house.gov/files/evo-media-document/final-chu-and-hirono-letter-to-appropriators-to-oppose-china-initiative-directive-in-fy26-house-and-senate-cjs-appropriations.pdf",
+        "publishedAt": "2025-09-09"
+      },
+      {
+        "title": "Chu office — September 9, 2025 China Initiative appropriations letter (readable official copy)",
+        "url": "https://chu.house.gov/sites/evo-subsites/chu.house.gov/files/evo-media-document/chu-and-hirono-letter-to-appropriators-to-oppose-china-initiative-directive-in-fy26-house-and-senate-cjs-appropriations.pdf",
+        "publishedAt": "2025-09-09"
+      }
+    ],
+    "scope": "全国；华裔美国人及中国研究人员",
+    "verification": "已阅读 Chu 办公室官方 PDF 正文与签名；CAPAC 最终版本由搜索索引核验第 3 页领衔签名，直接打开失败。关于旧项目伤害的表述作为签署者立场归属，不声称本项目逐案审理。"
+  },
+  {
+    "id": "leg-wa-pramila-jayapal-china-initiative-letter",
+    "name": "Pramila Jayapal",
+    "state": "WA",
+    "party": "D",
+    "office": "美国联邦众议员（事件时）",
+    "eventDate": "2025-09-09",
+    "type": "legislation",
+    "title": "要求删除恢复 China Initiative 的拨款指令",
+    "summary": "致两院拨款领导人的联名信反对恢复 China Initiative，援引对华裔及中国研究人员的种族定性、撤诉和科研寒蝉效应担忧，并承认反间谍执法的重要性。",
+    "role": "联名信签署人",
+    "impact": "supportive",
+    "severity": 2,
+    "scoreReason": "有正式立法拨款倡议，支持研究人员免受种族定性；该信本身不改变法律，也不能单独证明促成最终拨款结果。",
+    "billId": "US-FY2026-CJS-CHINA-INITIATIVE-LETTER",
+    "status": "已发出联名信；本记录不判断最终拨款结果",
+    "statusAsOf": "2025-09-09",
+    "sources": [
+      {
+        "title": "Chu–Hirono signed letter opposing reinstatement of the China Initiative in FY2026 appropriations",
+        "url": "https://capac.house.gov/sites/evo-subsites/congressionalasianpacificamericancaucus.house.gov/files/evo-media-document/final-chu-and-hirono-letter-to-appropriators-to-oppose-china-initiative-directive-in-fy26-house-and-senate-cjs-appropriations.pdf",
+        "publishedAt": "2025-09-09"
+      },
+      {
+        "title": "Chu office — September 9, 2025 China Initiative appropriations letter (readable official copy)",
+        "url": "https://chu.house.gov/sites/evo-subsites/chu.house.gov/files/evo-media-document/chu-and-hirono-letter-to-appropriators-to-oppose-china-initiative-directive-in-fy26-house-and-senate-cjs-appropriations.pdf",
+        "publishedAt": "2025-09-09"
+      }
+    ],
+    "scope": "全国；华裔美国人及中国研究人员",
+    "verification": "已阅读 Chu 办公室官方 PDF 正文与签名；CAPAC 最终版本由搜索索引核验第 3 页领衔签名，直接打开失败。关于旧项目伤害的表述作为签署者立场归属，不声称本项目逐案审理。"
+  }
+]

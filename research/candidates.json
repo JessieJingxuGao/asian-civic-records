@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-05",
+  "scope": "Small verified sample of declared upcoming campaigns; not a complete candidate census.",
+  "people": [
+    {
+      "id": "C001108",
+      "name": "James Comer",
+      "state": "KY",
+      "party": "R",
+      "office": "US House",
+      "officeSought": "Governor",
+      "electionYear": 2027,
+      "status": "declared-candidate",
+      "statusAsOf": "2026-12-05",
+      "announcedAt": "2026-11-16",
+      "filedAt": "2026-11-30",
+      "url": "https://jamescomer.com/",
+      "xHandle": "JamesComer",
+      "xAccountType": "campaign",
+      "xSource": "Linked directly by campaign homepage, retrieved 2026-12-05 America/Los_Angeles",
+      "evidenceCoverage": "not-reviewed",
+      "sources": [
+        {
+          "title": "Comer for Governor official campaign",
+          "url": "https://jamescomer.com/",
+          "type": "campaign-primary",
+          "retrievedAt": "2026-12-06T04:26:44.018994Z"
+        },
+        {
+          "title": "Kentucky Secretary of State — 2027 Primary Election filings",
+          "url": "https://web.sos.ky.gov/CandidateFilings/Default.aspx?id=27",
+          "type": "official-government",
+          "supports": "Governor filing, Republican Party, November 30, 2026"
+        },
+        {
+          "title": "Kentucky Public Radio — James Comer announces run for governor",
+          "url": "https://www.lpm.org/news/2026-11-16/james-comer-announces-run-for-governor-shortly-after-winning-reelection-to-congress",
+          "type": "reporting",
+          "publishedAt": "2026-11-16",
+          "supports": "Announcement date and upcoming 2027 election"
+        }
+      ]
+    },
+    {
+      "id": "candidate-ky-rocky-adkins",
+      "name": "Rocky Adkins",
+      "state": "KY",
+      "party": "D",
+      "office": "Candidate",
+      "officeSought": "Governor",
+      "electionYear": 2027,
+      "status": "declared-candidate",
+      "statusAsOf": "2026-12-05",
+      "announcedAt": null,
+      "url": "https://www.rockyforky.com/",
+      "evidenceCoverage": "not-reviewed",
+      "sources": [
+        {
+          "title": "Rocky for Kentucky official campaign",
+          "url": "https://www.rockyforky.com/",
+          "type": "campaign-primary",
+          "retrievedAt": "2026-12-06T04:26:43.812037Z",
+          "supports": "Explicitly states he is running for governor and identifies Democratic values"
+        },
+        {
+          "title": "Kentucky Public Radio — 2027 governor field",
+          "url": "https://www.lpm.org/news/2026-11-16/james-comer-announces-run-for-governor-shortly-after-winning-reelection-to-congress",
+          "type": "reporting",
+          "publishedAt": "2026-11-16",
+          "supports": "Continued declared candidacy as of November 16, 2026"
+        }
+      ],
+      "announcedBy": "2026-11-16"
+    },
+    {
+      "id": "candidate-ms-shad-white",
+      "name": "Shad White",
+      "state": "MS",
+      "party": "R",
+      "office": "Mississippi State Auditor",
+      "officeSought": "Governor",
+      "electionYear": 2027,
+      "status": "declared-candidate",
+      "statusAsOf": "2026-12-05",
+      "announcedAt": "2026-11-09",
+      "url": "https://shadwhite.com/",
+      "xHandle": "shadwhite",
+      "xAccountType": "candidate",
+      "xSource": "Announcement post linked by Mississippi Today reporting; profile not separately verified",
+      "evidenceCoverage": "not-reviewed",
+      "sources": [
+        {
+          "title": "Shad White for Governor of Mississippi official campaign",
+          "url": "https://shadwhite.com/",
+          "type": "campaign-primary",
+          "retrievedAt": "2026-12-06T04:26:43.863649Z",
+          "supports": "Page title confirms governor campaign; full page text is JavaScript-dependent"
+        },
+        {
+          "title": "Shad White campaign announcement on X",
+          "url": "https://x.com/shadwhite/status/2118689601179259110",
+          "type": "primary-post-pointer",
+          "publishedAt": "2026-11-09",
+          "verification": "Permalink cited by reporting; post body not independently retrieved"
+        },
+        {
+          "title": "Mississippi Today — Auditor Shad White announces run for Mississippi governor",
+          "url": "https://mississippitoday.org/2026/11/09/auditor-shad-white-announces-run-for-mississippi-governor/",
+          "type": "reporting",
+          "publishedAt": "2026-11-09",
+          "supports": "2027 Republican gubernatorial candidacy, announcement date, and X permalink"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "These are three checked upcoming campaigns, not every current candidate in Kentucky, Mississippi, or the United States.",
+    "Declared status is supported by the cited announcement and campaign page as of retrieval. It does not certify final ballot qualification or a future nomination.",
+    "A candidate's inclusion does not mean relevant Chinese/Asian posts or bills have been found or evaluated.",
+    "James Comer is also an incumbent House member and shares the same person ID as the roster. His campaign and official X handles are distinct.",
+    "An announced 2026 candidacy is not automatically a current campaign after the November 2026 election. Completed campaigns require historical labels.",
+    "When a statement concerns the Chinese government rather than Chinese or Asian people, record that distinction rather than automatically classifying it as anti-Asian."
+  ]
+}
