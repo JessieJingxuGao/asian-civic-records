@@ -24,6 +24,18 @@
 - “覆盖情况”显示各州的实际证据量、名册及候选人缺口。
 - 下载当前筛选 JSON；打印包含当前筛选全部记录的合订本，不受屏幕分页影响，可在打印窗口另存 PDF。
 
+## 熟悉你的选区 · SF Bay Area
+
+[打开选区 tab](https://JessieJingxuGao.github.io/asian-civic-records/#view=districts)。县 pill 只作用于这个 tab，与合订本的 50 州及党派筛选互不影响；切换 tab 和刷新都会保留各自的选择。
+
+- 九县：Alameda、Contra Costa、Marin、Napa、San Francisco、San Mateo、Santa Clara、Solano、Sonoma。县可多选，不选即全部；层级、姓名、选区编号和 X 账号可进一步筛选。
+- 截至 2026-12-05，覆盖 93 位现任代表与 1 个空缺席位：2 位联邦参议员、14 位联邦众议员、8 位州参议员与 SD-10 空缺、18 位州众议员、全部 51 位县监事。暂不含其他市议会、学区、特别区和全部参选人。
+- 顶部列出 72 位代表的 79 个有来源 X 账号；另外 21 位代表仍保留在名册并注明账号待核实。卡片区分公务、个人及竞选账号，并标注网站链接、名录或历史来源；来源链接不保证账号仍活跃。
+- 复制账号清单、下载当前筛选 CSV、打印名册；“在 X 查看动态”使用每组最多 20 个账号的组合搜索，需要 X 自身支持且可能要求登录。这里没有在用户 X 账号下创建原生 List。
+- 县与选区是相交关系，并非精确地址匹配，极少数交集可能没有选民。附官方地址查询入口与边界说明；当前任期名单不使用未就任赢家替代现任。
+
+湾区名册不参与 Best / Worst 计分。县监事职位为无党派职位，不推断个人党籍。
+
 ## 评分含义
 
 编辑性评分以对华裔 / 亚裔权益的具体影响为参照，不评判个人的道德或完整政治立场。Best 和 Worst 各自累加，互不抵消；同一人物、同一法案、同一方向只保留最高分。不同 bill ID 不自动当成同案，必要时由 `caseId` 明确关联。
@@ -58,6 +70,8 @@
 ```sh
 python3 scripts/build_data.py
 python3 scripts/validate.py
+python3 scripts/build_bay_data.py
+python3 scripts/validate_bay.py
 python3 -m http.server 8765
 ```
 
@@ -71,6 +85,9 @@ python3 -m http.server 8765
 - `research/legislator-identities.json`：公开姓名、Bioguide 与 LIS ID 的映射及固定来源版本，不含生日或地址。
 - `scripts/build_data.py`：明确别名、跨职位去重、导入并生成 `data/archive.json`。
 - `scripts/validate.py`：检查 ID、引用完整性、50 州覆盖、日期、计分和原始投票总数。
+- `research/bay-legislators.json`、`research/bay-counties-a.json`、`research/bay-counties-b.json`：湾区在任身份、选区关系及 X 账号的分别核实来源。
+- `scripts/build_bay_data.py`：合并湾区名册至 `data/bay-area.json`，记录来源文件散列。
+- `scripts/validate_bay.py`：检查九县全部县监事席位、国会与州议会选区清单、重复席位、空缺状态和账号来源。
 - GitHub Pages 从 `main` 分支根目录直接部署（`.nojekyll`）；提交前运行数据校验。当前授权不含 `workflow` 写入权限，因此不依赖自定义 Actions 工作流。
 
 新增条目须附：精确来源、事件日期、角色、作用对象、摘要、提案 / 法律进度及其日期、评分理由。编辑研究文件后重新生成并校验，再提交。刷新名单必须同时重新检查官方目录与差异，不能只更改 `reviewedAt` 日期。没有定时自动抓取或自动评分；X 全量采集需要另外解决合法数据访问和人工核验。

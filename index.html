@@ -14,18 +14,18 @@
   <a class="skip" href="#results">跳到记录</a>
   <header class="masthead wrap">
     <a class="brand" href="./" aria-label="Asian Civic Record 首页"><span class="brand-mark" aria-hidden="true">▤</span><span>ASIAN<br><b>CIVIC RECORD</b></span></a>
-    <nav aria-label="主导航"><button data-view="archive" class="nav-tab active">合订本</button><button data-view="coverage" class="nav-tab">覆盖情况</button><button data-view="method" class="nav-tab">评分与来源</button></nav>
+    <nav aria-label="主导航"><button data-view="archive" class="nav-tab active">合订本</button><button data-view="districts" class="nav-tab">熟悉你的选区</button><button data-view="coverage" class="nav-tab">覆盖情况</button><button data-view="method" class="nav-tab">评分与来源</button></nav>
     <a id="repo-link" class="repo-link" href="https://github.com/JessieJingxuGao/asian-civic-records" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
   </header>
   <main class="wrap">
-    <section class="intro">
+    <section class="intro" id="archive-intro">
       <div class="eyebrow"><span class="edition">PUBLIC RECORDS / 美国 50 州</span><span id="cutoff">核查中</span></div>
       <div class="hero-row"><div><h1>言论有迹，<br><span>行动有据。</span></h1><p class="hero-description">华裔与亚裔公共记录合订本<br>从 X 帖文到法案与投票，把人物、行动和原始证据放在一起。</p></div><div class="hero-note"><span class="note-label">THE RECORD, IN CONTEXT</span><p>同一位官员可以同时出现在两侧。<br>看具体记录，也看评分的理由。</p><a href="#method" id="method-shortcut">了解收录与评分标准</a></div></div>
       <div id="overview" class="overview" aria-label="收录概况"></div>
       <div id="scope-notice" class="scope-notice"></div>
     </section>
 
-    <section class="filter-panel" aria-label="筛选记录">
+    <section class="filter-panel" id="archive-filters" aria-label="筛选记录">
       <div class="filter-label"><h2>选择州 <span>SELECT STATES</span></h2><div><span id="selection-label">全部 50 州</span><button id="clear-states" class="text-button">清除选择</button></div></div>
       <div id="state-pills" class="state-pills" aria-label="可多选州"></div>
       <div class="filter-toolbar">
@@ -45,8 +45,29 @@
 
     <section id="method-view" class="view-panel" hidden><div class="section-top"><div><h2>可追溯的记录，公开的判断。</h2><p>Best / Worst 是基于已收录证据的编辑评分，不是一个人的完整评价。</p></div></div><div class="method-grid"><article><span class="column-kicker">01 / SCOPE</span><h3>收录范围</h3><div id="scope-method"></div><p>对象包括华裔、亚裔美国人，以及在美国受相关国籍政策直接影响的人。中国政府、中国共产党和华裔群体是不同的对象；仅批评中国政府的材料不自动计为负面。</p><p>保留事件发生时的职务和党派。现任身份来自注明日期的名单快照；历史人物仅在相应筛选中展示。选举登记、一次参选经历或筹款委员会仍活跃，均不足以证明目前正在竞选。</p></article><article><span class="column-kicker">02 / RUBRIC</span><h3>两个独立分数</h3><p>Best 累加支持记录；Worst 累加限制或反对记录，两侧均降序。同一人可进入两侧，不相互抵消。相同法案同一方向只保留该人物最高分，避免提案与投票重复加分。</p><ul><li><b>5 分</b>：签署或主导具有直接、广泛权益影响的立法。</li><li><b>4 分</b>：推动已通过或已实质推进的针对性立法。</li><li><b>3 分</b>：明确支持权益保障的最终通过票、尚在提案阶段的实体法案，或影响较大的言论。</li><li><b>2 分</b>：反对权益保障法案的最终通过票；明确的反歧视倡议或影响有限的言论。</li><li><b>1 分</b>：象征性表达或有限的支持行动。</li><li><b>0 分</b>：背景、未投票或无法确定的影响。</li></ul><p>逐条评分理由随记录显示。同分按姓名排序；筛选后会重新计算分数。分值是编辑性权重，不是科学测量，也不衡量某人的动机。</p></article><article><span class="column-kicker">03 / EVIDENCE</span><h3>读原文，区分角色</h3><p>法案记录区分提出、共同提案、签署、最终投票和公开推动。法案的提案、通过、签署、法院裁定是不同节点；页面的法律状态只对应来源日期，不代表之后没有变化。</p><p>X 不保证公开访问。存在永久链接但原帖无法直接读取的记录，另附可核对的报道或机构原文，标作“转载核对”；中文文字为摘要，不伪装成原文引述。</p><p>反对《COVID-19 Hate Crimes Act》的投票只证明对该法案投了反对票，不能单凭它认定族裔歧视；未投票不计为反对。</p></article><article><span class="column-kicker">04 / LIMITATIONS</span><h3>覆盖与更新</h3><div id="limitations"></div><p>这是一份可继续补充的静态合订本，没有 X 全量搜索权限，不承诺收齐已删除、受限或未索引的帖文。参选人的完整覆盖尚待逐州核查，页面会明确显示缺口。</p><p>可下载当前筛选数据，或到 GitHub 查看原始快照、导入脚本和逐条来源。提交纠错时请附原文链接、事件日期及需要修正的事实。</p><a href="https://github.com/JessieJingxuGao/asian-civic-records/issues" target="_blank" rel="noopener noreferrer">提交来源或纠错</a></article></div><div class="source-register"><h3>基础名单与投票来源</h3><div id="source-register"></div></div></section>
 
+    <section id="districts-view" class="view-panel district-view" hidden>
+      <div class="district-hero">
+        <div><div class="eyebrow">KNOW YOUR DISTRICT / SF BAY AREA</div><h1>熟悉你的选区<span>从身边的代表开始。</span></h1><p>湾区九县的在任代表与 X 账号目录。<br>按县、职位和选区找人，直接查看他们的公开动态。</p></div>
+        <aside class="district-lookup"><span class="note-label">FIND YOUR REPRESENTATIVES</span><h2>不确定自己属于哪个选区？</h2><p>同一个地址对应多个层级的选区。县筛选列出相交选区，精确归属请使用官方查询。</p><a href="https://findyourrep.legislature.ca.gov/" target="_blank" rel="noopener noreferrer">查加州参众议院选区</a><a href="https://www.house.gov/representatives/find-your-representative" target="_blank" rel="noopener noreferrer">查联邦众议院选区</a></aside>
+      </div>
+      <div id="bay-overview" class="overview" aria-label="湾区目录概况"></div>
+      <div class="bay-notice" id="bay-scope">正在核对湾区名单…</div>
+      <section class="bay-filter-panel" aria-label="湾区独立筛选">
+        <div class="filter-label"><h2>选择县 <span>BAY AREA COUNTIES</span></h2><div><span id="bay-selection-label">全部九县</span><button id="bay-reset" class="text-button">重置湾区筛选</button></div></div>
+        <div id="bay-counties" class="bay-pills" aria-label="可多选湾区县"></div>
+        <div class="bay-filter-bottom"><div id="bay-levels" class="bay-levels" aria-label="代表层级"></div><label class="bay-search"><span aria-hidden="true">⌕</span><input id="bay-search" type="search" aria-label="搜索湾区姓名、选区或 X 账号" placeholder="姓名、CA-11、AD-24 或 @账号"></label></div>
+        <div class="bay-actions"><label><input id="bay-has-x" type="checkbox">只看有来源 X 账号</label><span class="bay-scope-label">本页筛选独立于 50 州合订本</span><button id="bay-download" class="quiet-button">下载选区名册</button><button id="bay-print" class="quiet-button">打印名单</button></div>
+      </section>
+      <div id="bay-loading" role="status">正在加载选区与账号…</div><div id="bay-error" role="alert" hidden></div>
+      <div id="bay-content" hidden>
+        <section class="bay-x-directory"><div class="bay-directory-heading"><div><span class="column-kicker">YOUR X DIRECTORY</span><h2>X 账号清单 <span id="bay-x-count"></span></h2></div><button id="bay-copy" class="quiet-button">复制账号清单</button></div><div id="bay-x-handles" class="bay-x-handles"></div><div id="bay-x-searches" class="bay-x-searches"></div><p class="bay-x-note">这是有来源的账号目录；动态按钮打开 X 的账号组合搜索。X 可能要求登录；这里没有创建平台原生 List。</p><span id="bay-copy-status" role="status" aria-live="polite"></span></section>
+        <div class="section-top"><div><h2>按选区认识代表</h2><p id="bay-result-summary" role="status" aria-live="polite"></p></div><span class="sort-note">按层级与选区编号排列</span></div>
+        <div id="bay-district-groups"></div>
+        <details class="bay-sources"><summary>名单范围、核实日期与来源</summary><div id="bay-source-notes"></div><div id="bay-source-register"></div></details>
+      </div>
+    </section>
     <div id="loading" role="status">正在加载有来源的记录…</div><div id="error" role="alert" hidden></div><section id="print-records" aria-hidden="true"></section>
   </main>
-  <footer class="wrap footer"><div><b>ASIAN CIVIC RECORD</b><p>每一条判断，都应该能回到证据。</p></div><p id="footer-date"></p><a href="./data/archive.json" download>完整数据 JSON</a></footer>
+  <footer class="wrap footer"><div><b>ASIAN CIVIC RECORD</b><p>每一条判断，都应该能回到证据。</p></div><p id="footer-date"></p><a id="footer-data" href="./data/archive.json" download>完整数据 JSON</a></footer>
 </body>
 </html>

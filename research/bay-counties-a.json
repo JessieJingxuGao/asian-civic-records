@@ -1,0 +1,1017 @@
+{
+  "records": [
+    {
+      "id": "county-alameda-1",
+      "level": "county",
+      "district": "1",
+      "name": "David Haubert",
+      "party": null,
+      "counties": [
+        "alameda"
+      ],
+      "officeUrl": "https://district1.alamedacountyca.gov/",
+      "xAccounts": [
+        {
+          "handle": "DaveHaubert",
+          "url": "https://x.com/DaveHaubert",
+          "type": "official",
+          "sourceUrl": "https://linktr.ee/supervisordavidhaubert",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前公开链接页直接链接；2024-02-09 县官方通讯另有相同账号链接。",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Alameda County Board of Supervisors 官方名录",
+          "url": "https://bos.alamedacountyca.gov/"
+        },
+        {
+          "title": "David Haubert 官方办公室",
+          "url": "https://district1.alamedacountyca.gov/"
+        },
+        {
+          "title": "Alameda County District 1 官方通讯（含 X 链接）",
+          "url": "https://content.govdelivery.com/accounts/CAALAME/bulletins/3897601"
+        },
+        {
+          "title": "Supervisor David Haubert 当前公开链接页（X 链接）",
+          "url": "https://linktr.ee/supervisordavidhaubert"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-alameda-2",
+      "level": "county",
+      "district": "2",
+      "name": "Elisa Márquez",
+      "party": null,
+      "counties": [
+        "alameda"
+      ],
+      "officeUrl": "https://district2.alamedacountyca.gov/",
+      "xAccounts": [
+        {
+          "handle": "emarqana",
+          "url": "https://x.com/emarqana",
+          "type": "personal",
+          "sourceUrl": "https://www.haywardhelpinghands.org/advocacy",
+          "sourceStatus": "historical",
+          "sourceNote": "页面未标注发布日期，仍使用其前 Hayward 市议员职衔；账号当前活跃度未核实。",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Alameda County Board of Supervisors 官方名录",
+          "url": "https://bos.alamedacountyca.gov/"
+        },
+        {
+          "title": "Elisa Márquez 官方办公室",
+          "url": "https://district2.alamedacountyca.gov/"
+        },
+        {
+          "title": "Hayward Helping Hands 民选代表公开联络名录",
+          "url": "https://www.haywardhelpinghands.org/advocacy"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "账号身份由 Hayward Helping Hands 公开名录支持；该名录使用其前市议员职衔，未确认账号当前活跃度。"
+    },
+    {
+      "id": "county-alameda-3",
+      "level": "county",
+      "district": "3",
+      "name": "Lena Tam",
+      "party": null,
+      "counties": [
+        "alameda"
+      ],
+      "officeUrl": "https://district3.alamedacountyca.gov/",
+      "xAccounts": [
+        {
+          "handle": "SupervisorLTam",
+          "url": "https://x.com/SupervisorLTam",
+          "type": "official",
+          "sourceUrl": "https://content.govdelivery.com/accounts/CAALAME/bulletins/3d9553a",
+          "sourceStatus": "historical",
+          "sourceNote": "2025 年 3 月官方通讯链接；不是对账号当前发帖活跃度的核验。",
+          "sourceDate": "2025-03",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Alameda County Board of Supervisors 官方名录",
+          "url": "https://bos.alamedacountyca.gov/"
+        },
+        {
+          "title": "Lena Tam 官方办公室",
+          "url": "https://district3.alamedacountyca.gov/"
+        },
+        {
+          "title": "Alameda County District 3 官方通讯（含 X 链接）",
+          "url": "https://content.govdelivery.com/accounts/CAALAME/bulletins/3d9553a"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "县官方通讯所链接账号；不与旧竞选账号 Lena_Tam_D3 混淆。"
+    },
+    {
+      "id": "county-alameda-4",
+      "level": "county",
+      "district": "4",
+      "name": "Nate Miley",
+      "party": null,
+      "counties": [
+        "alameda"
+      ],
+      "officeUrl": "https://district4.alamedacountyca.gov/",
+      "xAccounts": [
+        {
+          "handle": "Nate_Miley",
+          "url": "https://x.com/Nate_Miley",
+          "type": "official",
+          "sourceUrl": "https://content.govdelivery.com/accounts/CAALAME/bulletins/3f4ecb9",
+          "sourceStatus": "historical",
+          "sourceNote": "2025 年 10 月官方通讯链接；未核实最近发帖时间。",
+          "sourceDate": "2025-10",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Alameda County Board of Supervisors 官方名录",
+          "url": "https://bos.alamedacountyca.gov/"
+        },
+        {
+          "title": "Nate Miley 官方办公室",
+          "url": "https://district4.alamedacountyca.gov/"
+        },
+        {
+          "title": "Supervisor Nate Miley October 2025 官方通讯（含 X 链接）",
+          "url": "https://content.govdelivery.com/accounts/CAALAME/bulletins/3f4ecb9"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-alameda-5",
+      "level": "county",
+      "district": "5",
+      "name": "Nikki Fortunato Bas",
+      "party": null,
+      "counties": [
+        "alameda"
+      ],
+      "officeUrl": "https://district5.alamedacountyca.gov/",
+      "xAccounts": [
+        {
+          "handle": "nikki4oakland",
+          "url": "https://x.com/nikki4oakland",
+          "type": "personal",
+          "sourceUrl": "https://linktr.ee/nikkid2",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前本人公开链接页标明 Alameda County Supervisor D5，并直接链接此账号。",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Alameda County Board of Supervisors 官方名录",
+          "url": "https://bos.alamedacountyca.gov/"
+        },
+        {
+          "title": "Nikki Fortunato Bas 官方办公室",
+          "url": "https://district5.alamedacountyca.gov/"
+        },
+        {
+          "title": "Nikki Fortunato Bas 个人公开链接页（标明现任县监事）",
+          "url": "https://linktr.ee/nikkid2"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "账号沿用其 Oakland 任职期间名称；公开链接页标明现任 Alameda County D5。"
+    },
+    {
+      "id": "county-contra-costa-1",
+      "level": "county",
+      "district": "1",
+      "name": "John Gioia",
+      "party": null,
+      "counties": [
+        "contra-costa"
+      ],
+      "officeUrl": "https://www.contracosta.ca.gov/5216/District-1-Supervisor-John-M-Gioia",
+      "xAccounts": [
+        {
+          "handle": "supejohngioia",
+          "url": "https://x.com/supejohngioia",
+          "type": "official",
+          "sourceUrl": "https://www.contracosta.ca.gov/Archive/ViewFile/Item/4329",
+          "sourceStatus": "historical",
+          "sourceNote": "县官方档案收录 2018-09-28 发帖及账号；未单独确认最近活跃度。",
+          "sourceDate": "2018-09-28",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Contra Costa County Board of Supervisors 官方名录",
+          "url": "https://www.contracosta.ca.gov/9970/Board-of-Supervisors"
+        },
+        {
+          "title": "John Gioia 官方办公室",
+          "url": "https://www.contracosta.ca.gov/5216/District-1-Supervisor-John-M-Gioia"
+        },
+        {
+          "title": "Contra Costa County 官方档案中的 John Gioia X 账号",
+          "url": "https://www.contracosta.ca.gov/Archive/ViewFile/Item/4329"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "账号由县官方档案及 First 5 Contra Costa 代表名录交叉支持；未确认最近发帖时间。"
+    },
+    {
+      "id": "county-contra-costa-2",
+      "level": "county",
+      "district": "2",
+      "name": "Candace Andersen",
+      "party": null,
+      "counties": [
+        "contra-costa"
+      ],
+      "officeUrl": "https://www.contracosta.ca.gov/4668/District-2-Supervisor-Candace-Andersen",
+      "xAccounts": [
+        {
+          "handle": "AndersenCandace",
+          "url": "https://x.com/AndersenCandace",
+          "type": "official",
+          "sourceUrl": "https://www.first5coco.org/wp-content/uploads/2021/01/Leg-list-CCC-1-2019-with-twitter-facebook.pdf",
+          "sourceStatus": "historical",
+          "sourceNote": "First 5 Contra Costa 历史代表名录（文件题名为 2019 年名录，2021 年路径）；未确认当前活跃度。",
+          "sourceDate": "2019-01",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Contra Costa County Board of Supervisors 官方名录",
+          "url": "https://www.contracosta.ca.gov/9970/Board-of-Supervisors"
+        },
+        {
+          "title": "Candace Andersen 官方办公室",
+          "url": "https://www.contracosta.ca.gov/4668/District-2-Supervisor-Candace-Andersen"
+        },
+        {
+          "title": "First 5 Contra Costa 代表联络名录",
+          "url": "https://www.first5coco.org/wp-content/uploads/2021/01/Leg-list-CCC-1-2019-with-twitter-facebook.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "账号身份由公共机构 First 5 Contra Costa 历史名录支持；未确认当前活跃度。"
+    },
+    {
+      "id": "county-contra-costa-3",
+      "level": "county",
+      "district": "3",
+      "name": "Diane Burgis",
+      "party": null,
+      "counties": [
+        "contra-costa"
+      ],
+      "officeUrl": "https://www.contracosta.ca.gov/6437/District-3-Supervisor-Diane-Burgis",
+      "xAccounts": [
+        {
+          "handle": "CCCdistrict3",
+          "url": "https://x.com/CCCdistrict3",
+          "type": "official",
+          "sourceUrl": "https://www.first5coco.org/wp-content/uploads/2025/05/Meet-Your-Representatives_last-updated-05.28.25.pdf",
+          "sourceStatus": "directory",
+          "sourceNote": "First 5 Contra Costa 2025-05-28 代表名录第 23 页直接链接；不表示最近发帖。",
+          "sourceDate": "2025-05-28",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Contra Costa County Board of Supervisors 官方名录",
+          "url": "https://www.contracosta.ca.gov/9970/Board-of-Supervisors"
+        },
+        {
+          "title": "Diane Burgis 官方办公室",
+          "url": "https://www.contracosta.ca.gov/6437/District-3-Supervisor-Diane-Burgis"
+        },
+        {
+          "title": "First 5 Contra Costa 2025-05 代表名录，第 23 页 X 链接",
+          "url": "https://www.first5coco.org/wp-content/uploads/2025/05/Meet-Your-Representatives_last-updated-05.28.25.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-contra-costa-4",
+      "level": "county",
+      "district": "4",
+      "name": "Ken Carlson",
+      "party": null,
+      "counties": [
+        "contra-costa"
+      ],
+      "officeUrl": "https://www.contracosta.ca.gov/6291/District-4-Supervisor-Ken-Carlson",
+      "xAccounts": [
+        {
+          "handle": "KenCarlson43",
+          "url": "https://x.com/KenCarlson43",
+          "type": "campaign",
+          "sourceUrl": "https://www.kencarlson.vote/",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前竞选网站的 X 图标直接链接此账号；网站页脚为 Re-elect Ken Carlson for County Supervisor 2026。",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Contra Costa County Board of Supervisors 官方名录",
+          "url": "https://www.contracosta.ca.gov/9970/Board-of-Supervisors"
+        },
+        {
+          "title": "Ken Carlson 官方办公室",
+          "url": "https://www.contracosta.ca.gov/6291/District-4-Supervisor-Ken-Carlson"
+        },
+        {
+          "title": "Ken Carlson 2026 竞选网站（X 图标直接链接 KenCarlson43）",
+          "url": "https://www.kencarlson.vote/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "所列为当前竞选网站直接链接的竞选账号。"
+    },
+    {
+      "id": "county-contra-costa-5",
+      "level": "county",
+      "district": "5",
+      "name": "Shanelle Scales-Preston",
+      "party": null,
+      "counties": [
+        "contra-costa"
+      ],
+      "officeUrl": "https://www.contracosta.ca.gov/781/District-5-Supervisor-Scales-Preston",
+      "xAccounts": [
+        {
+          "handle": "SupervisorSSP",
+          "url": "https://x.com/SupervisorSSP",
+          "type": "official",
+          "sourceUrl": "https://www.first5coco.org/wp-content/uploads/2025/05/Meet-Your-Representatives_last-updated-05.28.25.pdf",
+          "sourceStatus": "directory",
+          "sourceNote": "First 5 Contra Costa 2025-05-28 代表名录第 27 页直接链接；不表示最近发帖。",
+          "sourceDate": "2025-05-28",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Contra Costa County Board of Supervisors 官方名录",
+          "url": "https://www.contracosta.ca.gov/9970/Board-of-Supervisors"
+        },
+        {
+          "title": "Shanelle Scales-Preston 官方办公室",
+          "url": "https://www.contracosta.ca.gov/781/District-5-Supervisor-Scales-Preston"
+        },
+        {
+          "title": "First 5 Contra Costa 2025-05 代表名录，第 27 页 X 链接",
+          "url": "https://www.first5coco.org/wp-content/uploads/2025/05/Meet-Your-Representatives_last-updated-05.28.25.pdf"
+        },
+        {
+          "title": "Contra Costa County 职员目录：Shanelle Scales-Preston",
+          "url": "https://www.contracosta.ca.gov/Directory/Home/SingleStaff?EID=1064"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "现任名录由县 Board 页面及县职员目录交叉核实。"
+    },
+    {
+      "id": "county-santa-clara-1",
+      "level": "county",
+      "district": "1",
+      "name": "Sylvia Arenas",
+      "party": null,
+      "counties": [
+        "santa-clara"
+      ],
+      "officeUrl": "https://d1.santaclaracounty.gov/home",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Santa Clara County Board of Supervisors 官方名录",
+          "url": "https://bos.santaclaracounty.gov/"
+        },
+        {
+          "title": "Sylvia Arenas 官方办公室",
+          "url": "https://d1.santaclaracounty.gov/home"
+        },
+        {
+          "title": "Sylvia Arenas 竞选网站（追加核验未发现个人 X 链接）",
+          "url": "https://sylviaarenas.com/"
+        },
+        {
+          "title": "BallotReady Sylvia Arenas 公开网页名录（无 X 链接）",
+          "url": "https://www.ballotready.org/people/sylvia-arenas"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号",
+      "xReviewNote": "已追加检查官方办公室、竞选网站和可发现的公开名录；尚未取得可独立核实的本人 X 链接，空白不代表没有账号。"
+    },
+    {
+      "id": "county-santa-clara-2",
+      "level": "county",
+      "district": "2",
+      "name": "Betty Duong",
+      "party": null,
+      "counties": [
+        "santa-clara"
+      ],
+      "officeUrl": "https://d2.santaclaracounty.gov/home",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Santa Clara County Board of Supervisors 官方名录",
+          "url": "https://bos.santaclaracounty.gov/"
+        },
+        {
+          "title": "Betty Duong 官方办公室",
+          "url": "https://d2.santaclaracounty.gov/home"
+        },
+        {
+          "title": "Betty Duong 竞选网站（追加核验未发现 X 链接）",
+          "url": "https://www.bettyduong.com/meet_betty_duong"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号；检索出现旧竞选账号 BettyDuong，但未找到可独立核对的官方或可信名录链接。",
+      "xReviewNote": "已追加检查官方办公室、竞选网站和可发现的公开名录；尚未取得可独立核实的本人 X 链接，空白不代表没有账号。第三方镜像出现 BettyDuong，但未以镜像单独核验。"
+    },
+    {
+      "id": "county-santa-clara-3",
+      "level": "county",
+      "district": "3",
+      "name": "Otto Lee",
+      "party": null,
+      "counties": [
+        "santa-clara"
+      ],
+      "officeUrl": "https://d3.santaclaracounty.gov/",
+      "xAccounts": [
+        {
+          "handle": "SupOttoLee",
+          "url": "https://x.com/SupOttoLee",
+          "type": "official",
+          "sourceUrl": "https://www.rcdsantaclara.org/files/55cefafe5/5.9_Supervisor-Lee_Sustainability-Commission_pr100521.pdf",
+          "sourceStatus": "historical",
+          "sourceNote": "2021-10-05 官方新闻稿列出的办公室账号；办公室 2023 年通讯说明会议更新转向 Threads。",
+          "sourceDate": "2021-10-05",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "handle": "Otto__Lee",
+          "url": "https://x.com/Otto__Lee",
+          "type": "campaign",
+          "sourceUrl": "https://ottolee.org/contact",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前竞选网站 Contact 页面直接列出 Twitter @Otto__Lee。",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Santa Clara County Board of Supervisors 官方名录",
+          "url": "https://bos.santaclaracounty.gov/"
+        },
+        {
+          "title": "Otto Lee 官方办公室",
+          "url": "https://d3.santaclaracounty.gov/"
+        },
+        {
+          "title": "Santa Clara County District 3 官方新闻稿（公共机构转载，列出 X 账号）",
+          "url": "https://www.rcdsantaclara.org/files/55cefafe5/5.9_Supervisor-Lee_Sustainability-Commission_pr100521.pdf"
+        },
+        {
+          "title": "Otto Lee 竞选网站 Contact：Twitter @Otto__Lee",
+          "url": "https://ottolee.org/contact"
+        },
+        {
+          "title": "District 3 官方通讯：2023 年会议更新转向 Threads",
+          "url": "https://www.cityofpaloalto.org/files/assets/public/v/1/community-services/human-relations-commission/agendas/10-12-23/10-12-23-hrc-agenda-public-documents.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "官方新闻稿确认账号；办公室 2023 年称会议直播更新已转向 Threads，X 账号不保证持续更新。"
+    },
+    {
+      "id": "county-santa-clara-4",
+      "level": "county",
+      "district": "4",
+      "name": "Susan Ellenberg",
+      "party": null,
+      "counties": [
+        "santa-clara"
+      ],
+      "officeUrl": "https://d4.santaclaracounty.gov/",
+      "xAccounts": [
+        {
+          "handle": "SupEllenberg",
+          "url": "https://x.com/SupEllenberg",
+          "type": "official",
+          "sourceUrl": "https://d4.santaclaracounty.gov/get-district-4-news",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前县官方 Get District 4 news 页面直接列出 Twitter 链接。",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Santa Clara County Board of Supervisors 官方名录",
+          "url": "https://bos.santaclaracounty.gov/"
+        },
+        {
+          "title": "Susan Ellenberg 官方办公室",
+          "url": "https://d4.santaclaracounty.gov/"
+        },
+        {
+          "title": "Santa Clara County District 4 官方社交账号页",
+          "url": "https://d4.santaclaracounty.gov/get-district-4-news"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-santa-clara-5",
+      "level": "county",
+      "district": "5",
+      "name": "Margaret Abe-Koga",
+      "party": null,
+      "counties": [
+        "santa-clara"
+      ],
+      "officeUrl": "https://d5.santaclaracounty.gov/",
+      "xAccounts": [
+        {
+          "handle": "margaretabekoga",
+          "url": "https://x.com/margaretabekoga",
+          "type": "personal",
+          "sourceUrl": "https://www.ballotready.org/people/margaret-abe-koga",
+          "sourceStatus": "directory",
+          "sourceNote": "BallotReady Verified Webpages 直接链接；县办公室未单独确认，未核实活跃度。",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Santa Clara County Board of Supervisors 官方名录",
+          "url": "https://bos.santaclaracounty.gov/"
+        },
+        {
+          "title": "Margaret Abe-Koga 官方办公室",
+          "url": "https://d5.santaclaracounty.gov/"
+        },
+        {
+          "title": "BallotReady：Margaret Abe-Koga 已核验网页链接",
+          "url": "https://www.ballotready.org/people/margaret-abe-koga"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "账号链接由 BallotReady Verified Webpages 支持，未由县官网单独确认。"
+    },
+    {
+      "id": "county-san-mateo-1",
+      "level": "county",
+      "district": "1",
+      "name": "Jackie Speier",
+      "party": null,
+      "counties": [
+        "san-mateo"
+      ],
+      "officeUrl": "https://www.smcgov.org/district-1",
+      "xAccounts": [
+        {
+          "handle": "RepSpeier",
+          "url": "https://x.com/RepSpeier",
+          "type": "personal",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/CDIR-2014-02-18/pdf/CDIR-2014-02-18-CA-H-14.pdf",
+          "sourceStatus": "historical",
+          "sourceNote": "2014-02-18 美国国会官方名录记载的账号；账号名称沿用众议员任期，现职另依 2026 年县名录。",
+          "sourceDate": "2014-02-18",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Mateo County 2026 Board of Supervisors 官方名录",
+          "url": "https://www.smcgov.org/bos"
+        },
+        {
+          "title": "Jackie Speier 官方办公室",
+          "url": "https://www.smcgov.org/district-1"
+        },
+        {
+          "title": "美国政府 Congressional Directory：Jackie Speier 公开 Twitter 账号",
+          "url": "https://www.govinfo.gov/content/pkg/CDIR-2014-02-18/pdf/CDIR-2014-02-18-CA-H-14.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "账号沿用联邦众议员任期的名称；现职由 2026 年县官方名录确认。"
+    },
+    {
+      "id": "county-san-mateo-2",
+      "level": "county",
+      "district": "2",
+      "name": "Noelia Corzo",
+      "party": null,
+      "counties": [
+        "san-mateo"
+      ],
+      "officeUrl": "https://www.smcgov.org/district-2",
+      "xAccounts": [
+        {
+          "handle": "SupNoeliaCorzo",
+          "url": "https://x.com/SupNoeliaCorzo",
+          "type": "official",
+          "sourceUrl": "https://www.smcgov.org/district-2",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前县官网明确写明 Follow Us @SupNoeliaCorzo on Instagram, Facebook, and X。",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Mateo County 2026 Board of Supervisors 官方名录",
+          "url": "https://www.smcgov.org/bos"
+        },
+        {
+          "title": "Noelia Corzo 官方办公室",
+          "url": "https://www.smcgov.org/district-2"
+        },
+        {
+          "title": "San Mateo County District 2 官网：Follow Us @SupNoeliaCorzo",
+          "url": "https://www.smcgov.org/district-2"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-mateo-3",
+      "level": "county",
+      "district": "3",
+      "name": "Ray Mueller",
+      "party": null,
+      "counties": [
+        "san-mateo"
+      ],
+      "officeUrl": "https://www.smcgov.org/third-district",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "San Mateo County 2026 Board of Supervisors 官方名录",
+          "url": "https://www.smcgov.org/bos"
+        },
+        {
+          "title": "Ray Mueller 官方办公室",
+          "url": "https://www.smcgov.org/third-district"
+        },
+        {
+          "title": "Ray Mueller 2026 竞选网站（追加核验未发现本人 X 链接）",
+          "url": "https://www.voteraymueller.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号",
+      "xReviewNote": "已追加检查官方办公室、竞选网站和可发现的公开名录；尚未取得可独立核实的本人 X 链接，空白不代表没有账号。竞选网站源码中的 twitter.com/squarespace 是模板提供商账号，已排除。"
+    },
+    {
+      "id": "county-san-mateo-4",
+      "level": "county",
+      "district": "4",
+      "name": "Lisa Gauthier",
+      "party": null,
+      "counties": [
+        "san-mateo"
+      ],
+      "officeUrl": "https://www.smcgov.org/district-4",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "San Mateo County 2026 Board of Supervisors 官方名录",
+          "url": "https://www.smcgov.org/bos"
+        },
+        {
+          "title": "Lisa Gauthier 官方办公室",
+          "url": "https://www.smcgov.org/district-4"
+        },
+        {
+          "title": "Lisa Gauthier 竞选网站（追加核验未发现 X 链接）",
+          "url": "https://www.lisagauthier.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号",
+      "xReviewNote": "已追加检查官方办公室、竞选网站和可发现的公开名录；尚未取得可独立核实的本人 X 链接，空白不代表没有账号。第三方镜像出现 Lisa4Supervisor，但未以镜像单独核验。"
+    },
+    {
+      "id": "county-san-mateo-5",
+      "level": "county",
+      "district": "5",
+      "name": "David Canepa",
+      "party": null,
+      "counties": [
+        "san-mateo"
+      ],
+      "officeUrl": "https://www.smcgov.org/district-5",
+      "xAccounts": [
+        {
+          "handle": "davidcanepa",
+          "url": "https://x.com/davidcanepa",
+          "type": "personal",
+          "sourceUrl": "https://podbay.fm/p/the-skyline-view",
+          "sourceStatus": "historical",
+          "sourceNote": "2022-03-29 本人公开专访节目说明直接链接此账号；未确认当前活跃度。",
+          "sourceDate": "2022-03-29",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Mateo County 2026 Board of Supervisors 官方名录",
+          "url": "https://www.smcgov.org/bos"
+        },
+        {
+          "title": "David Canepa 官方办公室",
+          "url": "https://www.smcgov.org/district-5"
+        },
+        {
+          "title": "The Skyline View 2022-03-29 David Canepa 专访节目说明",
+          "url": "https://podbay.fm/p/the-skyline-view"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "账号由其公开专访节目说明明确链接；该节目日期为 2022 年，未确认当前活跃度。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alameda County Board of Supervisors 官方名录",
+      "url": "https://bos.alamedacountyca.gov/"
+    },
+    {
+      "title": "David Haubert 官方办公室",
+      "url": "https://district1.alamedacountyca.gov/"
+    },
+    {
+      "title": "Alameda County District 1 官方通讯（含 X 链接）",
+      "url": "https://content.govdelivery.com/accounts/CAALAME/bulletins/3897601"
+    },
+    {
+      "title": "Supervisor David Haubert 当前公开链接页（X 链接）",
+      "url": "https://linktr.ee/supervisordavidhaubert"
+    },
+    {
+      "title": "Elisa Márquez 官方办公室",
+      "url": "https://district2.alamedacountyca.gov/"
+    },
+    {
+      "title": "Hayward Helping Hands 民选代表公开联络名录",
+      "url": "https://www.haywardhelpinghands.org/advocacy"
+    },
+    {
+      "title": "Lena Tam 官方办公室",
+      "url": "https://district3.alamedacountyca.gov/"
+    },
+    {
+      "title": "Alameda County District 3 官方通讯（含 X 链接）",
+      "url": "https://content.govdelivery.com/accounts/CAALAME/bulletins/3d9553a"
+    },
+    {
+      "title": "Nate Miley 官方办公室",
+      "url": "https://district4.alamedacountyca.gov/"
+    },
+    {
+      "title": "Supervisor Nate Miley October 2025 官方通讯（含 X 链接）",
+      "url": "https://content.govdelivery.com/accounts/CAALAME/bulletins/3f4ecb9"
+    },
+    {
+      "title": "Nikki Fortunato Bas 官方办公室",
+      "url": "https://district5.alamedacountyca.gov/"
+    },
+    {
+      "title": "Nikki Fortunato Bas 个人公开链接页（标明现任县监事）",
+      "url": "https://linktr.ee/nikkid2"
+    },
+    {
+      "title": "Contra Costa County Board of Supervisors 官方名录",
+      "url": "https://www.contracosta.ca.gov/9970/Board-of-Supervisors"
+    },
+    {
+      "title": "John Gioia 官方办公室",
+      "url": "https://www.contracosta.ca.gov/5216/District-1-Supervisor-John-M-Gioia"
+    },
+    {
+      "title": "Contra Costa County 官方档案中的 John Gioia X 账号",
+      "url": "https://www.contracosta.ca.gov/Archive/ViewFile/Item/4329"
+    },
+    {
+      "title": "Candace Andersen 官方办公室",
+      "url": "https://www.contracosta.ca.gov/4668/District-2-Supervisor-Candace-Andersen"
+    },
+    {
+      "title": "First 5 Contra Costa 代表联络名录",
+      "url": "https://www.first5coco.org/wp-content/uploads/2021/01/Leg-list-CCC-1-2019-with-twitter-facebook.pdf"
+    },
+    {
+      "title": "Diane Burgis 官方办公室",
+      "url": "https://www.contracosta.ca.gov/6437/District-3-Supervisor-Diane-Burgis"
+    },
+    {
+      "title": "First 5 Contra Costa 2025-05 代表名录，第 27 页 X 链接",
+      "url": "https://www.first5coco.org/wp-content/uploads/2025/05/Meet-Your-Representatives_last-updated-05.28.25.pdf"
+    },
+    {
+      "title": "Ken Carlson 官方办公室",
+      "url": "https://www.contracosta.ca.gov/6291/District-4-Supervisor-Ken-Carlson"
+    },
+    {
+      "title": "Ken Carlson 2026 竞选网站（X 图标直接链接 KenCarlson43）",
+      "url": "https://www.kencarlson.vote/"
+    },
+    {
+      "title": "Shanelle Scales-Preston 官方办公室",
+      "url": "https://www.contracosta.ca.gov/781/District-5-Supervisor-Scales-Preston"
+    },
+    {
+      "title": "Contra Costa County 职员目录：Shanelle Scales-Preston",
+      "url": "https://www.contracosta.ca.gov/Directory/Home/SingleStaff?EID=1064"
+    },
+    {
+      "title": "Santa Clara County Board of Supervisors 官方名录",
+      "url": "https://bos.santaclaracounty.gov/"
+    },
+    {
+      "title": "Sylvia Arenas 官方办公室",
+      "url": "https://d1.santaclaracounty.gov/home"
+    },
+    {
+      "title": "Sylvia Arenas 竞选网站（追加核验未发现个人 X 链接）",
+      "url": "https://sylviaarenas.com/"
+    },
+    {
+      "title": "BallotReady Sylvia Arenas 公开网页名录（无 X 链接）",
+      "url": "https://www.ballotready.org/people/sylvia-arenas"
+    },
+    {
+      "title": "Betty Duong 官方办公室",
+      "url": "https://d2.santaclaracounty.gov/home"
+    },
+    {
+      "title": "Betty Duong 竞选网站（追加核验未发现 X 链接）",
+      "url": "https://www.bettyduong.com/meet_betty_duong"
+    },
+    {
+      "title": "Otto Lee 官方办公室",
+      "url": "https://d3.santaclaracounty.gov/"
+    },
+    {
+      "title": "Santa Clara County District 3 官方新闻稿（公共机构转载，列出 X 账号）",
+      "url": "https://www.rcdsantaclara.org/files/55cefafe5/5.9_Supervisor-Lee_Sustainability-Commission_pr100521.pdf"
+    },
+    {
+      "title": "Otto Lee 竞选网站 Contact：Twitter @Otto__Lee",
+      "url": "https://ottolee.org/contact"
+    },
+    {
+      "title": "District 3 官方通讯：2023 年会议更新转向 Threads",
+      "url": "https://www.cityofpaloalto.org/files/assets/public/v/1/community-services/human-relations-commission/agendas/10-12-23/10-12-23-hrc-agenda-public-documents.pdf"
+    },
+    {
+      "title": "Susan Ellenberg 官方办公室",
+      "url": "https://d4.santaclaracounty.gov/"
+    },
+    {
+      "title": "Santa Clara County District 4 官方社交账号页",
+      "url": "https://d4.santaclaracounty.gov/get-district-4-news"
+    },
+    {
+      "title": "Margaret Abe-Koga 官方办公室",
+      "url": "https://d5.santaclaracounty.gov/"
+    },
+    {
+      "title": "BallotReady：Margaret Abe-Koga 已核验网页链接",
+      "url": "https://www.ballotready.org/people/margaret-abe-koga"
+    },
+    {
+      "title": "San Mateo County 2026 Board of Supervisors 官方名录",
+      "url": "https://www.smcgov.org/bos"
+    },
+    {
+      "title": "Jackie Speier 官方办公室",
+      "url": "https://www.smcgov.org/district-1"
+    },
+    {
+      "title": "美国政府 Congressional Directory：Jackie Speier 公开 Twitter 账号",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-2014-02-18/pdf/CDIR-2014-02-18-CA-H-14.pdf"
+    },
+    {
+      "title": "San Mateo County District 2 官网：Follow Us @SupNoeliaCorzo",
+      "url": "https://www.smcgov.org/district-2"
+    },
+    {
+      "title": "Ray Mueller 官方办公室",
+      "url": "https://www.smcgov.org/third-district"
+    },
+    {
+      "title": "Ray Mueller 2026 竞选网站（追加核验未发现本人 X 链接）",
+      "url": "https://www.voteraymueller.com/"
+    },
+    {
+      "title": "Lisa Gauthier 官方办公室",
+      "url": "https://www.smcgov.org/district-4"
+    },
+    {
+      "title": "Lisa Gauthier 竞选网站（追加核验未发现 X 链接）",
+      "url": "https://www.lisagauthier.com/"
+    },
+    {
+      "title": "David Canepa 官方办公室",
+      "url": "https://www.smcgov.org/district-5"
+    },
+    {
+      "title": "The Skyline View 2022-03-29 David Canepa 专访节目说明",
+      "url": "https://podbay.fm/p/the-skyline-view"
+    }
+  ],
+  "limitations": [
+    "覆盖本文件所列四县全部 20 个县监事选区，非全县所有民选职位；未扩展到市议会、学区或特别区。",
+    "截至 2026-12-05 的现任名单依据县官方现任 Board 名录；不把尚未就职的当选人作为现任。",
+    "X 账号以办公室、个人/竞选网站、公共机构名录或明确公开采访链接核实身份；个别链接为历史来源，已在记录注释说明，不表示账号最近仍活跃。",
+    "4 名现任官员尚未核实公开 X 账号，保留完整席位及官网，空数组不代表其没有账号。",
+    "未使用同名账号或第三方 X 镜像作为单独身份核验依据。",
+    "未将县内城市列表解释为精确地址选区匹配。"
+  ],
+  "coverage": [
+    {
+      "county": "alameda",
+      "level": "county",
+      "expectedDistricts": 5,
+      "records": 5,
+      "verifiedXPeople": 5,
+      "asOf": "2026-12-05",
+      "rosterUrl": "https://bos.alamedacountyca.gov/"
+    },
+    {
+      "county": "contra-costa",
+      "level": "county",
+      "expectedDistricts": 5,
+      "records": 5,
+      "verifiedXPeople": 5,
+      "asOf": "2026-12-05",
+      "rosterUrl": "https://www.contracosta.ca.gov/9970/Board-of-Supervisors"
+    },
+    {
+      "county": "santa-clara",
+      "level": "county",
+      "expectedDistricts": 5,
+      "records": 5,
+      "verifiedXPeople": 3,
+      "asOf": "2026-12-05",
+      "rosterUrl": "https://bos.santaclaracounty.gov/"
+    },
+    {
+      "county": "san-mateo",
+      "level": "county",
+      "expectedDistricts": 5,
+      "records": 5,
+      "verifiedXPeople": 3,
+      "asOf": "2026-12-05",
+      "rosterUrl": "https://www.smcgov.org/bos"
+    }
+  ]
+}

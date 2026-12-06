@@ -1,0 +1,4078 @@
+{
+  "meta": {
+    "schemaVersion": 1,
+    "asOf": "2026-12-05",
+    "timezone": "America/Los_Angeles",
+    "scope": "在任名单 · 湾区九县的联邦众议员、加州参众议员、全部 51 位县监事，以及全州两位联邦参议员。X 账号按来源列示；没有核实到账号的人仍保留。暂不含市议会、学区及全部参选人。",
+    "boundaryBasis": "使用当前任期的选区与官方县—选区关系。2026 年选举的新国会地图和未就任赢家不替代当前代表；县内行政交集不保证该县每个地址都属于该选区。",
+    "limitations": [
+      "这是所列职位的在任代表目录，不是湾区居民名单。市议会、学区、特别区、全州行政职位和全部参选人不在本次范围。",
+      "X 账号可分为公务、个人公开、竞选或名录列示账号。身份来源与账号来源分别保留；指向账号不保证账号仍持续发帖或 X 可免登录访问。",
+      "“尚未核实公开 X 账号”表示缺少可确认来源，不表示此人没有 X 账号。空缺席位不会使用前任或未就任候任者账号填充。",
+      "县筛选列出与该县相交的选区，可能包含零选民行政区域。请通过官方地址查询核实自己的选区；本页不会根据县名直接判断你的代表。",
+      "县监事职位以无党派职位展示，不从个人言论、其他职位或政党背书推断党派。",
+      "X 账号清单是本网站目录；动态按钮使用 X 公开搜索，不是由用户账号创建的 X 平台 List。",
+      "现任身份截至 2026-12-05（America/Los_Angeles）；2026 年新当选但尚未就任的人没有提前替代现任。",
+      "县筛选代表选区与县有交集，不能替代按住址查询。SF 的部分跨海/边界交集在 2024 官方县分项记为 0 票，已逐条标注。",
+      "X 链接只表示公开来源曾链接此账号，不保证账号仍活跃、可访问或由当前办公室继续管理；来源目录可能滞后。",
+      "许多州议员的当前官方网站不再链接 X。本目录采用 Ballotpedia 或县机构公开名录补充，并区分公务、个人、竞选账号。",
+      "这是人的账号索引，不是已在 X 账户内创建的原生 X List，也不包含账号全部历史帖文。",
+      "覆盖所有指定层级的现任代表，不宣称包含所有个人账号、所有候选人、市议员、学校及特别区董事。",
+      "覆盖本文件所列四县全部 20 个县监事选区，非全县所有民选职位；未扩展到市议会、学区或特别区。",
+      "截至 2026-12-05 的现任名单依据县官方现任 Board 名录；不把尚未就职的当选人作为现任。",
+      "X 账号以办公室、个人/竞选网站、公共机构名录或明确公开采访链接核实身份；个别链接为历史来源，已在记录注释说明，不表示账号最近仍活跃。",
+      "4 名现任官员尚未核实公开 X 账号，保留完整席位及官网，空数组不代表其没有账号。",
+      "未使用同名账号或第三方 X 镜像作为单独身份核验依据。",
+      "未将县内城市列表解释为精确地址选区匹配。",
+      "覆盖五县全部31个现任县监事席位，资料截止2026-12-05；不将2027年才就职的继任者写成现任。",
+      "本文件仅收录县监事（San Francisco兼市议会）；不包括独立城市的市长、市议员、学区及特别区席位，也不包括参选人。",
+      "X链接来自本人或办公室网页、本人公告/问卷、本人X简介或直接合作机构的资料；未核实的账号保持为空，不能解读为该人没有账号。",
+      "账号链接核实不保证账号活跃、无需登录或所有历史帖文可读；campaign类型表示链接来源为竞选网站或竞选材料，不判断每条帖文性质。",
+      "每个 X 链接的 sourceStatus 区分当前可访问网页直接链接（current-link）、历史公告或竞选材料（historical）、第三方目录或机构人物资料（directory）、账号自身简介（profile）；sourceNote 说明具体证据，current-link 不一定来自政府官网。",
+      "地方县监事席位为非党派职位，party统一为null；不从个人观点、姓名或第三方评价推断党派。",
+      "未把政府网站页脚的全县或全市X账号误记为个人账号。"
+    ]
+  },
+  "counties": [
+    {
+      "id": "alameda",
+      "name": "Alameda",
+      "nameZh": "阿拉米达",
+      "shortName": "Alameda"
+    },
+    {
+      "id": "contra-costa",
+      "name": "Contra Costa",
+      "nameZh": "康特拉科斯塔",
+      "shortName": "Contra Costa"
+    },
+    {
+      "id": "marin",
+      "name": "Marin",
+      "nameZh": "马林",
+      "shortName": "Marin"
+    },
+    {
+      "id": "napa",
+      "name": "Napa",
+      "nameZh": "纳帕",
+      "shortName": "Napa"
+    },
+    {
+      "id": "san-francisco",
+      "name": "San Francisco",
+      "nameZh": "旧金山",
+      "shortName": "SF"
+    },
+    {
+      "id": "san-mateo",
+      "name": "San Mateo",
+      "nameZh": "圣马特奥",
+      "shortName": "San Mateo"
+    },
+    {
+      "id": "santa-clara",
+      "name": "Santa Clara",
+      "nameZh": "圣克拉拉",
+      "shortName": "Santa Clara"
+    },
+    {
+      "id": "solano",
+      "name": "Solano",
+      "nameZh": "索拉诺",
+      "shortName": "Solano"
+    },
+    {
+      "id": "sonoma",
+      "name": "Sonoma",
+      "nameZh": "索诺马",
+      "shortName": "Sonoma"
+    }
+  ],
+  "levels": [
+    "us-senate",
+    "us-house",
+    "state-senate",
+    "state-assembly",
+    "county"
+  ],
+  "records": [
+    {
+      "id": "bay-S001150",
+      "level": "us-senate",
+      "district": "statewide",
+      "name": "Adam B. Schiff",
+      "party": "D",
+      "counties": [
+        "alameda",
+        "contra-costa",
+        "marin",
+        "napa",
+        "san-francisco",
+        "san-mateo",
+        "santa-clara",
+        "solano",
+        "sonoma"
+      ],
+      "officeUrl": "https://www.schiff.senate.gov",
+      "xAccounts": [
+        {
+          "handle": "SenAdamSchiff",
+          "url": "https://x.com/SenAdamSchiff",
+          "type": "official",
+          "sourceUrl": "https://www.schiff.senate.gov",
+          "verification": "official-website-link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. Senate current member directory",
+          "url": "https://www.senate.gov/general/contact_information/senators_cfm.xml"
+        },
+        {
+          "title": "Official member website",
+          "url": "https://www.schiff.senate.gov"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "termStart": "2025-01-03",
+      "termEnd": "2031-01-03",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-P000145",
+      "level": "us-senate",
+      "district": "statewide",
+      "name": "Alex Padilla",
+      "party": "D",
+      "counties": [
+        "alameda",
+        "contra-costa",
+        "marin",
+        "napa",
+        "san-francisco",
+        "san-mateo",
+        "santa-clara",
+        "solano",
+        "sonoma"
+      ],
+      "officeUrl": "https://www.padilla.senate.gov",
+      "xAccounts": [
+        {
+          "handle": "SenAlexPadilla",
+          "url": "https://x.com/SenAlexPadilla",
+          "type": "official",
+          "sourceUrl": "https://www.padilla.senate.gov",
+          "verification": "official-website-link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. Senate current member directory",
+          "url": "https://www.senate.gov/general/contact_information/senators_cfm.xml"
+        },
+        {
+          "title": "Official member website",
+          "url": "https://www.padilla.senate.gov"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "termStart": "2023-01-03",
+      "termEnd": "2029-01-03",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-H001068",
+      "level": "us-house",
+      "district": "2",
+      "name": "Jared Huffman",
+      "party": "D",
+      "counties": [
+        "marin",
+        "san-francisco",
+        "sonoma"
+      ],
+      "officeUrl": "https://huffman.house.gov",
+      "xAccounts": [
+        {
+          "handle": "RepHuffman",
+          "url": "https://x.com/RepHuffman",
+          "type": "official",
+          "sourceUrl": "https://huffman.house.gov",
+          "verification": "official-website-link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. House current member directory",
+          "url": "https://www.house.gov/representatives"
+        },
+        {
+          "title": "Official member website",
+          "url": "https://huffman.house.gov"
+        },
+        {
+          "title": "California Secretary of State: counties by 2024 congressional district (119th Congress boundaries)",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-congress.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "countyNotes": {
+        "san-francisco": "官方县界表列有 San Francisco 交集，但 2024 总统选举县分项为 0 票；此为边界交集，不代表旧金山市区居民通常属于本选区。请用地址查询确认。"
+      },
+      "note": "官方县界表列有 San Francisco 交集，但 2024 总统选举县分项为 0 票；此为边界交集，不代表旧金山市区居民通常属于本选区。请用地址查询确认。",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-T000460",
+      "level": "us-house",
+      "district": "4",
+      "name": "Mike Thompson",
+      "party": "D",
+      "counties": [
+        "napa",
+        "solano",
+        "sonoma"
+      ],
+      "officeUrl": "https://mikethompson.house.gov/",
+      "xAccounts": [
+        {
+          "handle": "RepThompson",
+          "url": "https://x.com/RepThompson",
+          "type": "official",
+          "sourceUrl": "https://github.com/unitedstates/congress-legislators/blob/2b1fe728159fe5f5e145277794106e800719eb50/legislators-social-media.yaml",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. House current member directory",
+          "url": "https://www.house.gov/representatives"
+        },
+        {
+          "title": "Official member website",
+          "url": "https://mikethompson.house.gov/"
+        },
+        {
+          "title": "California Secretary of State: counties by 2024 congressional district (119th Congress boundaries)",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-congress.pdf"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://github.com/unitedstates/congress-legislators/blob/2b1fe728159fe5f5e145277794106e800719eb50/legislators-social-media.yaml"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-M001163",
+      "level": "us-house",
+      "district": "7",
+      "name": "Doris O. Matsui",
+      "party": "D",
+      "counties": [
+        "solano"
+      ],
+      "officeUrl": "https://matsui.house.gov",
+      "xAccounts": [
+        {
+          "handle": "DorisMatsui",
+          "url": "https://x.com/DorisMatsui",
+          "type": "official",
+          "sourceUrl": "https://matsui.house.gov",
+          "verification": "official-website-link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. House current member directory",
+          "url": "https://www.house.gov/representatives"
+        },
+        {
+          "title": "Official member website",
+          "url": "https://matsui.house.gov"
+        },
+        {
+          "title": "California Secretary of State: counties by 2024 congressional district (119th Congress boundaries)",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-congress.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "note": "Solano 仅有很小部分属于本选区；官方 2024 县分项共记录 46 张总统候选人选票。请用地址查询确认。",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-G000559",
+      "level": "us-house",
+      "district": "8",
+      "name": "John Garamendi",
+      "party": "D",
+      "counties": [
+        "contra-costa",
+        "solano"
+      ],
+      "officeUrl": "https://garamendi.house.gov/",
+      "xAccounts": [
+        {
+          "handle": "RepGaramendi",
+          "url": "https://x.com/RepGaramendi",
+          "type": "official",
+          "sourceUrl": "https://garamendi.house.gov/",
+          "verification": "official-website-link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. House current member directory",
+          "url": "https://www.house.gov/representatives"
+        },
+        {
+          "title": "Official member website",
+          "url": "https://garamendi.house.gov/"
+        },
+        {
+          "title": "California Secretary of State: counties by 2024 congressional district (119th Congress boundaries)",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-congress.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-H001090",
+      "level": "us-house",
+      "district": "9",
+      "name": "Josh Harder",
+      "party": "D",
+      "counties": [
+        "contra-costa"
+      ],
+      "officeUrl": "https://harder.house.gov/",
+      "xAccounts": [
+        {
+          "handle": "RepJoshHarder",
+          "url": "https://x.com/RepJoshHarder",
+          "type": "official",
+          "sourceUrl": "https://harder.house.gov/",
+          "verification": "official-website-link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. House current member directory",
+          "url": "https://www.house.gov/representatives"
+        },
+        {
+          "title": "Official member website",
+          "url": "https://harder.house.gov/"
+        },
+        {
+          "title": "California Secretary of State: counties by 2024 congressional district (119th Congress boundaries)",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-congress.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-D000623",
+      "level": "us-house",
+      "district": "10",
+      "name": "Mark DeSaulnier",
+      "party": "D",
+      "counties": [
+        "alameda",
+        "contra-costa"
+      ],
+      "officeUrl": "https://desaulnier.house.gov/",
+      "xAccounts": [
+        {
+          "handle": "RepDeSaulnier",
+          "url": "https://x.com/RepDeSaulnier",
+          "type": "official",
+          "sourceUrl": "https://desaulnier.house.gov/",
+          "verification": "official-website-link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. House current member directory",
+          "url": "https://www.house.gov/representatives"
+        },
+        {
+          "title": "Official member website",
+          "url": "https://desaulnier.house.gov/"
+        },
+        {
+          "title": "California Secretary of State: counties by 2024 congressional district (119th Congress boundaries)",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-congress.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-P000197",
+      "level": "us-house",
+      "district": "11",
+      "name": "Nancy Pelosi",
+      "party": "D",
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://pelosi.house.gov/",
+      "xAccounts": [
+        {
+          "handle": "SpeakerPelosi",
+          "url": "https://x.com/SpeakerPelosi",
+          "type": "official",
+          "sourceUrl": "https://pelosi.house.gov/",
+          "verification": "official-website-link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. House current member directory",
+          "url": "https://www.house.gov/representatives"
+        },
+        {
+          "title": "Official member website",
+          "url": "https://pelosi.house.gov/"
+        },
+        {
+          "title": "California Secretary of State: counties by 2024 congressional district (119th Congress boundaries)",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-congress.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-S001231",
+      "level": "us-house",
+      "district": "12",
+      "name": "Lateefah Simon",
+      "party": "D",
+      "counties": [
+        "alameda",
+        "san-francisco"
+      ],
+      "officeUrl": "https://simon.house.gov/",
+      "xAccounts": [
+        {
+          "handle": "RepLSimon",
+          "url": "https://x.com/RepLSimon",
+          "type": "official",
+          "sourceUrl": "https://simon.house.gov/",
+          "verification": "official-website-link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. House current member directory",
+          "url": "https://www.house.gov/representatives"
+        },
+        {
+          "title": "Official member website",
+          "url": "https://simon.house.gov/"
+        },
+        {
+          "title": "California Secretary of State: counties by 2024 congressional district (119th Congress boundaries)",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-congress.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "countyNotes": {
+        "san-francisco": "官方县界表列有 San Francisco 交集，但 2024 总统选举县分项为 0 票；此为边界交集，不代表旧金山市区居民通常属于本选区。请用地址查询确认。"
+      },
+      "note": "官方县界表列有 San Francisco 交集，但 2024 总统选举县分项为 0 票；此为边界交集，不代表旧金山市区居民通常属于本选区。请用地址查询确认。",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-W000832",
+      "level": "us-house",
+      "district": "14",
+      "name": "Aisha Wahab",
+      "party": "D",
+      "counties": [
+        "alameda"
+      ],
+      "officeUrl": "https://wahab.house.gov/",
+      "xAccounts": [
+        {
+          "handle": "aishabbwahab",
+          "url": "https://x.com/aishabbwahab",
+          "type": "campaign",
+          "sourceUrl": "https://www.aishawahab.com/",
+          "verification": "linked-by-source"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. House current member directory",
+          "url": "https://www.house.gov/representatives"
+        },
+        {
+          "title": "Official member website",
+          "url": "https://wahab.house.gov/"
+        },
+        {
+          "title": "California Secretary of State: counties by 2024 congressional district (119th Congress boundaries)",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-congress.pdf"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://www.aishawahab.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "termStart": "2026-09-02",
+      "termEnd": "2027-01-03",
+      "note": "2026-09-02 已宣誓就任联邦众议员；不再担任州参议员。这里采用第 119 届国会现行选区。",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-M001225",
+      "level": "us-house",
+      "district": "15",
+      "name": "Kevin Mullin",
+      "party": "D",
+      "counties": [
+        "san-francisco",
+        "san-mateo"
+      ],
+      "officeUrl": "https://kevinmullin.house.gov",
+      "xAccounts": [
+        {
+          "handle": "RepKevinMullin",
+          "url": "https://x.com/RepKevinMullin",
+          "type": "official",
+          "sourceUrl": "https://kevinmullin.house.gov",
+          "verification": "official-website-link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. House current member directory",
+          "url": "https://www.house.gov/representatives"
+        },
+        {
+          "title": "Official member website",
+          "url": "https://kevinmullin.house.gov"
+        },
+        {
+          "title": "California Secretary of State: counties by 2024 congressional district (119th Congress boundaries)",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-congress.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-L000607",
+      "level": "us-house",
+      "district": "16",
+      "name": "Sam T. Liccardo",
+      "party": "D",
+      "counties": [
+        "san-mateo",
+        "santa-clara"
+      ],
+      "officeUrl": "https://liccardo.house.gov/",
+      "xAccounts": [
+        {
+          "handle": "repliccardo",
+          "url": "https://x.com/repliccardo",
+          "type": "official",
+          "sourceUrl": "https://liccardo.house.gov/",
+          "verification": "official-website-link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. House current member directory",
+          "url": "https://www.house.gov/representatives"
+        },
+        {
+          "title": "Official member website",
+          "url": "https://liccardo.house.gov/"
+        },
+        {
+          "title": "California Secretary of State: counties by 2024 congressional district (119th Congress boundaries)",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-congress.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-K000389",
+      "level": "us-house",
+      "district": "17",
+      "name": "Ro Khanna",
+      "party": "D",
+      "counties": [
+        "alameda",
+        "santa-clara"
+      ],
+      "officeUrl": "https://khanna.house.gov",
+      "xAccounts": [
+        {
+          "handle": "RepRoKhanna",
+          "url": "https://x.com/RepRoKhanna",
+          "type": "official",
+          "sourceUrl": "https://khanna.house.gov",
+          "verification": "official-website-link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. House current member directory",
+          "url": "https://www.house.gov/representatives"
+        },
+        {
+          "title": "Official member website",
+          "url": "https://khanna.house.gov"
+        },
+        {
+          "title": "California Secretary of State: counties by 2024 congressional district (119th Congress boundaries)",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-congress.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-L000397",
+      "level": "us-house",
+      "district": "18",
+      "name": "Zoe Lofgren",
+      "party": "D",
+      "counties": [
+        "santa-clara"
+      ],
+      "officeUrl": "https://lofgren.house.gov/",
+      "xAccounts": [
+        {
+          "handle": "RepZoeLofgren",
+          "url": "https://x.com/RepZoeLofgren",
+          "type": "official",
+          "sourceUrl": "https://github.com/unitedstates/congress-legislators/blob/2b1fe728159fe5f5e145277794106e800719eb50/legislators-social-media.yaml",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. House current member directory",
+          "url": "https://www.house.gov/representatives"
+        },
+        {
+          "title": "Official member website",
+          "url": "https://lofgren.house.gov/"
+        },
+        {
+          "title": "California Secretary of State: counties by 2024 congressional district (119th Congress boundaries)",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-congress.pdf"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://github.com/unitedstates/congress-legislators/blob/2b1fe728159fe5f5e145277794106e800719eb50/legislators-social-media.yaml"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-P000613",
+      "level": "us-house",
+      "district": "19",
+      "name": "Jimmy Panetta",
+      "party": "D",
+      "counties": [
+        "santa-clara"
+      ],
+      "officeUrl": "https://panetta.house.gov",
+      "xAccounts": [
+        {
+          "handle": "RepJimmyPanetta",
+          "url": "https://x.com/RepJimmyPanetta",
+          "type": "official",
+          "sourceUrl": "https://panetta.house.gov",
+          "verification": "official-website-link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. House current member directory",
+          "url": "https://www.house.gov/representatives"
+        },
+        {
+          "title": "Official member website",
+          "url": "https://panetta.house.gov"
+        },
+        {
+          "title": "California Secretary of State: counties by 2024 congressional district (119th Congress boundaries)",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-congress.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "termStart": "2025-01-03",
+      "termEnd": "2027-01-03",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-sd-02",
+      "level": "state-senate",
+      "district": "2",
+      "name": "Mike McGuire",
+      "party": "D",
+      "counties": [
+        "marin",
+        "san-francisco",
+        "sonoma"
+      ],
+      "officeUrl": "https://sd02.senate.ca.gov/",
+      "xAccounts": [
+        {
+          "handle": "ilike_mike",
+          "url": "https://x.com/ilike_mike",
+          "type": "campaign",
+          "sourceUrl": "https://www.votemikemcguire.com/",
+          "verification": "linked-by-source"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Senate current members (includes District 10 vacancy)",
+          "url": "https://www.senate.ca.gov/senators"
+        },
+        {
+          "title": "California Senate: 2025–26 district–county table, revised November 24, 2025",
+          "url": "https://www.senate.ca.gov/system/files/2026-09/2026-book-layout-spreads-compressed.pdf#page=11"
+        },
+        {
+          "title": "Official senator website",
+          "url": "https://sd02.senate.ca.gov/"
+        },
+        {
+          "title": "California Secretary of State: 2024 county–Senate district election table",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-senate.pdf"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://www.votemikemcguire.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "现任截至 2026-12-05；本届任期于 2026-12-07 结束。新当选人不能提前替代当前代表。 官方县界表列有 San Francisco 交集，但 2024 总统选举县分项为 0 票；此为边界交集，请用地址查询确认。",
+      "countyNotes": {
+        "san-francisco": "官方县界表列有 San Francisco 交集，但 2024 总统选举县分项为 0 票；此为边界交集，请用地址查询确认。"
+      },
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-sd-03",
+      "level": "state-senate",
+      "district": "3",
+      "name": "Christopher Cabaldon",
+      "party": "D",
+      "counties": [
+        "contra-costa",
+        "napa",
+        "solano",
+        "sonoma"
+      ],
+      "officeUrl": "https://sd03.senate.ca.gov/",
+      "xAccounts": [
+        {
+          "handle": "mayorcabaldon",
+          "url": "https://x.com/mayorcabaldon",
+          "type": "campaign",
+          "sourceUrl": "https://ballotpedia.org/Christopher_Cabaldon",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Senate current members (includes District 10 vacancy)",
+          "url": "https://www.senate.ca.gov/senators"
+        },
+        {
+          "title": "California Senate: 2025–26 district–county table, revised November 24, 2025",
+          "url": "https://www.senate.ca.gov/system/files/2026-09/2026-book-layout-spreads-compressed.pdf#page=11"
+        },
+        {
+          "title": "Official senator website",
+          "url": "https://sd03.senate.ca.gov/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://ballotpedia.org/Christopher_Cabaldon"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-sd-05",
+      "level": "state-senate",
+      "district": "5",
+      "name": "Jerry McNerney",
+      "party": "D",
+      "counties": [
+        "alameda"
+      ],
+      "officeUrl": "https://sd05.senate.ca.gov/",
+      "xAccounts": [
+        {
+          "handle": "SenMcNerney",
+          "url": "https://x.com/SenMcNerney",
+          "type": "official",
+          "sourceUrl": "https://ballotpedia.org/Jerry_McNerney",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        },
+        {
+          "handle": "jerrymcnerney",
+          "url": "https://x.com/jerrymcnerney",
+          "type": "campaign",
+          "sourceUrl": "https://ballotpedia.org/Jerry_McNerney",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Senate current members (includes District 10 vacancy)",
+          "url": "https://www.senate.ca.gov/senators"
+        },
+        {
+          "title": "California Senate: 2025–26 district–county table, revised November 24, 2025",
+          "url": "https://www.senate.ca.gov/system/files/2026-09/2026-book-layout-spreads-compressed.pdf#page=11"
+        },
+        {
+          "title": "Official senator website",
+          "url": "https://sd05.senate.ca.gov/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://ballotpedia.org/Jerry_McNerney"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-sd-07",
+      "level": "state-senate",
+      "district": "7",
+      "name": "Jesse Arreguín",
+      "party": "D",
+      "counties": [
+        "alameda",
+        "contra-costa",
+        "san-francisco"
+      ],
+      "officeUrl": "https://sd07.senate.ca.gov/",
+      "xAccounts": [
+        {
+          "handle": "JesseArreguin",
+          "url": "https://x.com/JesseArreguin",
+          "type": "official",
+          "sourceUrl": "https://www.first5coco.org/wp-content/uploads/2025/10/Meet-Your-Representatives-September-25.pdf",
+          "verification": "county-agency-directory",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Senate current members (includes District 10 vacancy)",
+          "url": "https://www.senate.ca.gov/senators"
+        },
+        {
+          "title": "California Senate: 2025–26 district–county table, revised November 24, 2025",
+          "url": "https://www.senate.ca.gov/system/files/2026-09/2026-book-layout-spreads-compressed.pdf#page=11"
+        },
+        {
+          "title": "Official senator website",
+          "url": "https://sd07.senate.ca.gov/"
+        },
+        {
+          "title": "California Secretary of State: 2024 county–Senate district election table",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-senate.pdf"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://www.first5coco.org/wp-content/uploads/2025/10/Meet-Your-Representatives-September-25.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "countyNotes": {
+        "san-francisco": "官方县界表列有 San Francisco 交集，但 2024 总统选举县分项为 0 票；此为边界交集，请用地址查询确认。"
+      },
+      "note": "官方县界表列有 San Francisco 交集，但 2024 总统选举县分项为 0 票；此为边界交集，请用地址查询确认。",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-sd-09",
+      "level": "state-senate",
+      "district": "9",
+      "name": "Tim Grayson",
+      "party": "D",
+      "counties": [
+        "alameda",
+        "contra-costa"
+      ],
+      "officeUrl": "https://sd09.senate.ca.gov/",
+      "xAccounts": [
+        {
+          "handle": "Tim4Assembly",
+          "url": "https://x.com/Tim4Assembly",
+          "type": "campaign",
+          "sourceUrl": "https://ballotpedia.org/Tim_Grayson",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        },
+        {
+          "handle": "AsmGrayson",
+          "url": "https://x.com/AsmGrayson",
+          "type": "personal",
+          "sourceUrl": "https://ballotpedia.org/Tim_Grayson",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Senate current members (includes District 10 vacancy)",
+          "url": "https://www.senate.ca.gov/senators"
+        },
+        {
+          "title": "California Senate: 2025–26 district–county table, revised November 24, 2025",
+          "url": "https://www.senate.ca.gov/system/files/2026-09/2026-book-layout-spreads-compressed.pdf#page=11"
+        },
+        {
+          "title": "Official senator website",
+          "url": "https://sd09.senate.ca.gov/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://ballotpedia.org/Tim_Grayson"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-sd-10-vacant",
+      "level": "state-senate",
+      "district": "10",
+      "name": "Vacant / 空缺",
+      "party": null,
+      "counties": [
+        "alameda",
+        "santa-clara"
+      ],
+      "officeUrl": "https://sd10.senate.ca.gov/",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "California Senate current members (includes District 10 vacancy)",
+          "url": "https://www.senate.ca.gov/senators"
+        },
+        {
+          "title": "California Senate: 2025–26 district–county table, revised November 24, 2025",
+          "url": "https://www.senate.ca.gov/system/files/2026-09/2026-book-layout-spreads-compressed.pdf#page=11"
+        },
+        {
+          "title": "Alameda County candidate guide: state legislative term begins December 7, 2026",
+          "url": "https://acvote.alamedacountyca.gov/acvote-assets/06_candidates/PDFs/candidateguide2jan2026.pdf"
+        }
+      ],
+      "status": "vacant",
+      "asOf": "2026-12-05",
+      "note": "州参议院当前目录将第 10 区列为空缺。Aisha Wahab 已转任联邦众议院；2026 年当选人的新任期 12 月 7 日才开始。"
+    },
+    {
+      "id": "bay-ca-sd-11",
+      "level": "state-senate",
+      "district": "11",
+      "name": "Scott Wiener",
+      "party": "D",
+      "counties": [
+        "san-francisco",
+        "san-mateo"
+      ],
+      "officeUrl": "https://sd11.senate.ca.gov/",
+      "xAccounts": [
+        {
+          "handle": "Scott_Wiener",
+          "url": "https://x.com/Scott_Wiener",
+          "type": "official",
+          "sourceUrl": "https://sd11.senate.ca.gov/",
+          "verification": "official-website-link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Senate current members (includes District 10 vacancy)",
+          "url": "https://www.senate.ca.gov/senators"
+        },
+        {
+          "title": "California Senate: 2025–26 district–county table, revised November 24, 2025",
+          "url": "https://www.senate.ca.gov/system/files/2026-09/2026-book-layout-spreads-compressed.pdf#page=11"
+        },
+        {
+          "title": "Official senator website",
+          "url": "https://sd11.senate.ca.gov/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-sd-13",
+      "level": "state-senate",
+      "district": "13",
+      "name": "Josh Becker",
+      "party": "D",
+      "counties": [
+        "san-mateo",
+        "santa-clara"
+      ],
+      "officeUrl": "https://sd13.senate.ca.gov/",
+      "xAccounts": [
+        {
+          "handle": "SenJoshBecker",
+          "url": "https://x.com/SenJoshBecker",
+          "type": "official",
+          "sourceUrl": "https://sd13.senate.ca.gov/",
+          "verification": "official-website-link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Senate current members (includes District 10 vacancy)",
+          "url": "https://www.senate.ca.gov/senators"
+        },
+        {
+          "title": "California Senate: 2025–26 district–county table, revised November 24, 2025",
+          "url": "https://www.senate.ca.gov/system/files/2026-09/2026-book-layout-spreads-compressed.pdf#page=11"
+        },
+        {
+          "title": "Official senator website",
+          "url": "https://sd13.senate.ca.gov/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-sd-15",
+      "level": "state-senate",
+      "district": "15",
+      "name": "Dave Cortese",
+      "party": "D",
+      "counties": [
+        "santa-clara"
+      ],
+      "officeUrl": "https://sd15.senate.ca.gov/",
+      "xAccounts": [
+        {
+          "handle": "DaveCortese",
+          "url": "https://x.com/DaveCortese",
+          "type": "campaign",
+          "sourceUrl": "https://davecortese.com/",
+          "verification": "linked-by-source"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Senate current members (includes District 10 vacancy)",
+          "url": "https://www.senate.ca.gov/senators"
+        },
+        {
+          "title": "California Senate: 2025–26 district–county table, revised November 24, 2025",
+          "url": "https://www.senate.ca.gov/system/files/2026-09/2026-book-layout-spreads-compressed.pdf#page=11"
+        },
+        {
+          "title": "Official senator website",
+          "url": "https://sd15.senate.ca.gov/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://davecortese.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-02",
+      "level": "state-assembly",
+      "district": "2",
+      "name": "Chris Rogers",
+      "party": "D",
+      "counties": [
+        "sonoma"
+      ],
+      "officeUrl": "https://a02.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "AsmChrisRogers",
+          "url": "https://x.com/AsmChrisRogers",
+          "type": "official",
+          "sourceUrl": "https://ballotpedia.org/Chris_Rogers_(California)",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a02.asmdc.org/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://ballotpedia.org/Chris_Rogers_(California)"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-04",
+      "level": "state-assembly",
+      "district": "4",
+      "name": "Cecilia Aguiar-Curry",
+      "party": "D",
+      "counties": [
+        "napa",
+        "sonoma"
+      ],
+      "officeUrl": "https://a04.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "AsmAguiarCurry",
+          "url": "https://x.com/AsmAguiarCurry",
+          "type": "official",
+          "sourceUrl": "https://ballotpedia.org/Cecilia_Aguiar-Curry",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a04.asmdc.org/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://ballotpedia.org/Cecilia_Aguiar-Curry"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-11",
+      "level": "state-assembly",
+      "district": "11",
+      "name": "Lori Wilson",
+      "party": "D",
+      "counties": [
+        "contra-costa",
+        "solano"
+      ],
+      "officeUrl": "https://a11.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "AsmLoriDWilson",
+          "url": "https://x.com/AsmLoriDWilson",
+          "type": "official",
+          "sourceUrl": "https://www.first5coco.org/wp-content/uploads/2025/10/Meet-Your-Representatives-September-25.pdf",
+          "verification": "county-agency-directory",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a11.asmdc.org/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://www.first5coco.org/wp-content/uploads/2025/10/Meet-Your-Representatives-September-25.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-12",
+      "level": "state-assembly",
+      "district": "12",
+      "name": "Damon Connolly",
+      "party": "D",
+      "counties": [
+        "marin",
+        "san-francisco",
+        "sonoma"
+      ],
+      "officeUrl": "https://a12.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "AsmConnolly",
+          "url": "https://x.com/AsmConnolly",
+          "type": "official",
+          "sourceUrl": "https://ballotpedia.org/Damon_Connolly",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a12.asmdc.org/"
+        },
+        {
+          "title": "California Secretary of State: 2024 county–Assembly district election table",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-assembly.pdf"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://ballotpedia.org/Damon_Connolly"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "现任第 12 州众议区议员截至 2026-12-05；2026-12-07 才开始新一届任期/席位交接。 官方县界表列有 San Francisco 交集，但 2024 总统选举县分项为 0 票；此为边界交集，请用地址查询确认。",
+      "countyNotes": {
+        "san-francisco": "官方县界表列有 San Francisco 交集，但 2024 总统选举县分项为 0 票；此为边界交集，请用地址查询确认。"
+      },
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-14",
+      "level": "state-assembly",
+      "district": "14",
+      "name": "Buffy Wicks",
+      "party": "D",
+      "counties": [
+        "alameda",
+        "contra-costa"
+      ],
+      "officeUrl": "https://a14.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "BuffyWicks",
+          "url": "https://x.com/BuffyWicks",
+          "type": "official",
+          "sourceUrl": "https://www.first5coco.org/wp-content/uploads/2025/10/Meet-Your-Representatives-September-25.pdf",
+          "verification": "county-agency-directory",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a14.asmdc.org/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://www.first5coco.org/wp-content/uploads/2025/10/Meet-Your-Representatives-September-25.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-15",
+      "level": "state-assembly",
+      "district": "15",
+      "name": "Anamarie Ávila Farías",
+      "party": "D",
+      "counties": [
+        "contra-costa"
+      ],
+      "officeUrl": "https://a15.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "AsmAnamarie",
+          "url": "https://x.com/AsmAnamarie",
+          "type": "official",
+          "sourceUrl": "https://www.first5coco.org/wp-content/uploads/2025/10/Meet-Your-Representatives-September-25.pdf",
+          "verification": "county-agency-directory",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a15.asmdc.org/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://www.first5coco.org/wp-content/uploads/2025/10/Meet-Your-Representatives-September-25.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-16",
+      "level": "state-assembly",
+      "district": "16",
+      "name": "Rebecca Bauer-Kahan",
+      "party": "D",
+      "counties": [
+        "alameda",
+        "contra-costa"
+      ],
+      "officeUrl": "https://a16.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "BauerKahan",
+          "url": "https://x.com/BauerKahan",
+          "type": "official",
+          "sourceUrl": "https://ballotpedia.org/Rebecca_Bauer-Kahan",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        },
+        {
+          "handle": "rebeccabbk",
+          "url": "https://x.com/rebeccabbk",
+          "type": "personal",
+          "sourceUrl": "https://ballotpedia.org/Rebecca_Bauer-Kahan",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a16.asmdc.org/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://ballotpedia.org/Rebecca_Bauer-Kahan"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-17",
+      "level": "state-assembly",
+      "district": "17",
+      "name": "Matt Haney",
+      "party": "D",
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://a17.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "AsmMattHaney",
+          "url": "https://x.com/AsmMattHaney",
+          "type": "official",
+          "sourceUrl": "https://ballotpedia.org/Matt_Haney",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a17.asmdc.org/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://ballotpedia.org/Matt_Haney"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-18",
+      "level": "state-assembly",
+      "district": "18",
+      "name": "Mia Bonta",
+      "party": "D",
+      "counties": [
+        "alameda",
+        "san-francisco"
+      ],
+      "officeUrl": "https://a18.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "AsmMiaBonta",
+          "url": "https://x.com/AsmMiaBonta",
+          "type": "official",
+          "sourceUrl": "https://ballotpedia.org/Mia_Bonta",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        },
+        {
+          "handle": "MiaBonta",
+          "url": "https://x.com/MiaBonta",
+          "type": "campaign",
+          "sourceUrl": "https://ballotpedia.org/Mia_Bonta",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a18.asmdc.org/"
+        },
+        {
+          "title": "California Secretary of State: 2024 county–Assembly district election table",
+          "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-assembly.pdf"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://ballotpedia.org/Mia_Bonta"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "countyNotes": {
+        "san-francisco": "官方县界表列有 San Francisco 交集，但 2024 总统选举县分项为 0 票；此为边界交集，请用地址查询确认。"
+      },
+      "note": "官方县界表列有 San Francisco 交集，但 2024 总统选举县分项为 0 票；此为边界交集，请用地址查询确认。",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-19",
+      "level": "state-assembly",
+      "district": "19",
+      "name": "Catherine Stefani",
+      "party": "D",
+      "counties": [
+        "san-francisco",
+        "san-mateo"
+      ],
+      "officeUrl": "https://a19.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "AsmStefani",
+          "url": "https://x.com/AsmStefani",
+          "type": "official",
+          "sourceUrl": "https://ballotpedia.org/Catherine_Stefani",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a19.asmdc.org/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://ballotpedia.org/Catherine_Stefani"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-20",
+      "level": "state-assembly",
+      "district": "20",
+      "name": "Liz Ortega",
+      "party": "D",
+      "counties": [
+        "alameda"
+      ],
+      "officeUrl": "https://a20.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "AsmLizOrtega",
+          "url": "https://x.com/AsmLizOrtega",
+          "type": "official",
+          "sourceUrl": "https://ballotpedia.org/Liz_Ortega",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        },
+        {
+          "handle": "LizOrtegaCA",
+          "url": "https://x.com/LizOrtegaCA",
+          "type": "campaign",
+          "sourceUrl": "https://ballotpedia.org/Liz_Ortega",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        },
+        {
+          "handle": "lortega_a",
+          "url": "https://x.com/lortega_a",
+          "type": "personal",
+          "sourceUrl": "https://ballotpedia.org/Liz_Ortega",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a20.asmdc.org/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://ballotpedia.org/Liz_Ortega"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-21",
+      "level": "state-assembly",
+      "district": "21",
+      "name": "Diane Papan",
+      "party": "D",
+      "counties": [
+        "san-mateo"
+      ],
+      "officeUrl": "https://a21.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "DianePapan",
+          "url": "https://x.com/DianePapan",
+          "type": "campaign",
+          "sourceUrl": "https://www.dianepapan.com/",
+          "verification": "candidate-website-link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a21.asmdc.org/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://www.dianepapan.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-23",
+      "level": "state-assembly",
+      "district": "23",
+      "name": "Marc Berman",
+      "party": "D",
+      "counties": [
+        "san-mateo",
+        "santa-clara"
+      ],
+      "officeUrl": "https://a23.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "AsmMarcBerman",
+          "url": "https://x.com/AsmMarcBerman",
+          "type": "official",
+          "sourceUrl": "https://ballotpedia.org/Marc_Berman",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a23.asmdc.org/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://ballotpedia.org/Marc_Berman"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-24",
+      "level": "state-assembly",
+      "district": "24",
+      "name": "Alex Lee",
+      "party": "D",
+      "counties": [
+        "alameda",
+        "santa-clara"
+      ],
+      "officeUrl": "https://a24.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "alex_lee",
+          "url": "https://x.com/alex_lee",
+          "type": "campaign",
+          "sourceUrl": "https://www.votealexlee.com/",
+          "verification": "candidate-website-link"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a24.asmdc.org/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://www.votealexlee.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-25",
+      "level": "state-assembly",
+      "district": "25",
+      "name": "Ash Kalra",
+      "party": "D",
+      "counties": [
+        "santa-clara"
+      ],
+      "officeUrl": "https://a25.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "ash_kalra2",
+          "url": "https://x.com/ash_kalra2",
+          "type": "personal",
+          "sourceUrl": "https://ballotpedia.org/Ash_Kalra",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a25.asmdc.org/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://ballotpedia.org/Ash_Kalra"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-26",
+      "level": "state-assembly",
+      "district": "26",
+      "name": "Patrick Ahrens",
+      "party": "D",
+      "counties": [
+        "santa-clara"
+      ],
+      "officeUrl": "https://a26.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "AsmAhrens",
+          "url": "https://x.com/AsmAhrens",
+          "type": "official",
+          "sourceUrl": "https://ballotpedia.org/Patrick_Ahrens",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a26.asmdc.org/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://ballotpedia.org/Patrick_Ahrens"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-28",
+      "level": "state-assembly",
+      "district": "28",
+      "name": "Gail Pellerin",
+      "party": "D",
+      "counties": [
+        "santa-clara"
+      ],
+      "officeUrl": "https://a28.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "AsmGailPellerin",
+          "url": "https://x.com/AsmGailPellerin",
+          "type": "official",
+          "sourceUrl": "https://ballotpedia.org/Gail_Pellerin",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a28.asmdc.org/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://ballotpedia.org/Gail_Pellerin"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "bay-ca-ad-29",
+      "level": "state-assembly",
+      "district": "29",
+      "name": "Robert Rivas",
+      "party": "D",
+      "counties": [
+        "santa-clara"
+      ],
+      "officeUrl": "https://a29.asmdc.org/",
+      "xAccounts": [
+        {
+          "handle": "CASpeakerRivas",
+          "url": "https://x.com/CASpeakerRivas",
+          "type": "official",
+          "sourceUrl": "https://ballotpedia.org/Robert_Rivas",
+          "verification": "trusted-directory-pointer",
+          "note": "账号链接来自所列公开目录；尚未逐一登录 X 验证其当前归属或活跃状态。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "California Assembly current members",
+          "url": "https://www.assembly.ca.gov/assemblymembers"
+        },
+        {
+          "title": "Assembly Clerk: 2025–26 members by district and county",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+        },
+        {
+          "title": "Official Assemblymember website",
+          "url": "https://a29.asmdc.org/"
+        },
+        {
+          "title": "X account provenance",
+          "url": "https://ballotpedia.org/Robert_Rivas"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "xVerification": "Source-linked account pointer; X account availability/activity not independently verified."
+    },
+    {
+      "id": "county-alameda-1",
+      "level": "county",
+      "district": "1",
+      "name": "David Haubert",
+      "party": null,
+      "counties": [
+        "alameda"
+      ],
+      "officeUrl": "https://district1.alamedacountyca.gov/",
+      "xAccounts": [
+        {
+          "handle": "DaveHaubert",
+          "url": "https://x.com/DaveHaubert",
+          "type": "official",
+          "sourceUrl": "https://linktr.ee/supervisordavidhaubert",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前公开链接页直接链接；2024-02-09 县官方通讯另有相同账号链接。",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Alameda County Board of Supervisors 官方名录",
+          "url": "https://bos.alamedacountyca.gov/"
+        },
+        {
+          "title": "David Haubert 官方办公室",
+          "url": "https://district1.alamedacountyca.gov/"
+        },
+        {
+          "title": "Alameda County District 1 官方通讯（含 X 链接）",
+          "url": "https://content.govdelivery.com/accounts/CAALAME/bulletins/3897601"
+        },
+        {
+          "title": "Supervisor David Haubert 当前公开链接页（X 链接）",
+          "url": "https://linktr.ee/supervisordavidhaubert"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-alameda-2",
+      "level": "county",
+      "district": "2",
+      "name": "Elisa Márquez",
+      "party": null,
+      "counties": [
+        "alameda"
+      ],
+      "officeUrl": "https://district2.alamedacountyca.gov/",
+      "xAccounts": [
+        {
+          "handle": "emarqana",
+          "url": "https://x.com/emarqana",
+          "type": "personal",
+          "sourceUrl": "https://www.haywardhelpinghands.org/advocacy",
+          "sourceStatus": "historical",
+          "sourceNote": "页面未标注发布日期，仍使用其前 Hayward 市议员职衔；账号当前活跃度未核实。",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Alameda County Board of Supervisors 官方名录",
+          "url": "https://bos.alamedacountyca.gov/"
+        },
+        {
+          "title": "Elisa Márquez 官方办公室",
+          "url": "https://district2.alamedacountyca.gov/"
+        },
+        {
+          "title": "Hayward Helping Hands 民选代表公开联络名录",
+          "url": "https://www.haywardhelpinghands.org/advocacy"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "账号身份由 Hayward Helping Hands 公开名录支持；该名录使用其前市议员职衔，未确认账号当前活跃度。"
+    },
+    {
+      "id": "county-alameda-3",
+      "level": "county",
+      "district": "3",
+      "name": "Lena Tam",
+      "party": null,
+      "counties": [
+        "alameda"
+      ],
+      "officeUrl": "https://district3.alamedacountyca.gov/",
+      "xAccounts": [
+        {
+          "handle": "SupervisorLTam",
+          "url": "https://x.com/SupervisorLTam",
+          "type": "official",
+          "sourceUrl": "https://content.govdelivery.com/accounts/CAALAME/bulletins/3d9553a",
+          "sourceStatus": "historical",
+          "sourceNote": "2025 年 3 月官方通讯链接；不是对账号当前发帖活跃度的核验。",
+          "sourceDate": "2025-03",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Alameda County Board of Supervisors 官方名录",
+          "url": "https://bos.alamedacountyca.gov/"
+        },
+        {
+          "title": "Lena Tam 官方办公室",
+          "url": "https://district3.alamedacountyca.gov/"
+        },
+        {
+          "title": "Alameda County District 3 官方通讯（含 X 链接）",
+          "url": "https://content.govdelivery.com/accounts/CAALAME/bulletins/3d9553a"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "县官方通讯所链接账号；不与旧竞选账号 Lena_Tam_D3 混淆。"
+    },
+    {
+      "id": "county-alameda-4",
+      "level": "county",
+      "district": "4",
+      "name": "Nate Miley",
+      "party": null,
+      "counties": [
+        "alameda"
+      ],
+      "officeUrl": "https://district4.alamedacountyca.gov/",
+      "xAccounts": [
+        {
+          "handle": "Nate_Miley",
+          "url": "https://x.com/Nate_Miley",
+          "type": "official",
+          "sourceUrl": "https://content.govdelivery.com/accounts/CAALAME/bulletins/3f4ecb9",
+          "sourceStatus": "historical",
+          "sourceNote": "2025 年 10 月官方通讯链接；未核实最近发帖时间。",
+          "sourceDate": "2025-10",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Alameda County Board of Supervisors 官方名录",
+          "url": "https://bos.alamedacountyca.gov/"
+        },
+        {
+          "title": "Nate Miley 官方办公室",
+          "url": "https://district4.alamedacountyca.gov/"
+        },
+        {
+          "title": "Supervisor Nate Miley October 2025 官方通讯（含 X 链接）",
+          "url": "https://content.govdelivery.com/accounts/CAALAME/bulletins/3f4ecb9"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-alameda-5",
+      "level": "county",
+      "district": "5",
+      "name": "Nikki Fortunato Bas",
+      "party": null,
+      "counties": [
+        "alameda"
+      ],
+      "officeUrl": "https://district5.alamedacountyca.gov/",
+      "xAccounts": [
+        {
+          "handle": "nikki4oakland",
+          "url": "https://x.com/nikki4oakland",
+          "type": "personal",
+          "sourceUrl": "https://linktr.ee/nikkid2",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前本人公开链接页标明 Alameda County Supervisor D5，并直接链接此账号。",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Alameda County Board of Supervisors 官方名录",
+          "url": "https://bos.alamedacountyca.gov/"
+        },
+        {
+          "title": "Nikki Fortunato Bas 官方办公室",
+          "url": "https://district5.alamedacountyca.gov/"
+        },
+        {
+          "title": "Nikki Fortunato Bas 个人公开链接页（标明现任县监事）",
+          "url": "https://linktr.ee/nikkid2"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "账号沿用其 Oakland 任职期间名称；公开链接页标明现任 Alameda County D5。"
+    },
+    {
+      "id": "county-contra-costa-1",
+      "level": "county",
+      "district": "1",
+      "name": "John Gioia",
+      "party": null,
+      "counties": [
+        "contra-costa"
+      ],
+      "officeUrl": "https://www.contracosta.ca.gov/5216/District-1-Supervisor-John-M-Gioia",
+      "xAccounts": [
+        {
+          "handle": "supejohngioia",
+          "url": "https://x.com/supejohngioia",
+          "type": "official",
+          "sourceUrl": "https://www.contracosta.ca.gov/Archive/ViewFile/Item/4329",
+          "sourceStatus": "historical",
+          "sourceNote": "县官方档案收录 2018-09-28 发帖及账号；未单独确认最近活跃度。",
+          "sourceDate": "2018-09-28",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Contra Costa County Board of Supervisors 官方名录",
+          "url": "https://www.contracosta.ca.gov/9970/Board-of-Supervisors"
+        },
+        {
+          "title": "John Gioia 官方办公室",
+          "url": "https://www.contracosta.ca.gov/5216/District-1-Supervisor-John-M-Gioia"
+        },
+        {
+          "title": "Contra Costa County 官方档案中的 John Gioia X 账号",
+          "url": "https://www.contracosta.ca.gov/Archive/ViewFile/Item/4329"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "账号由县官方档案及 First 5 Contra Costa 代表名录交叉支持；未确认最近发帖时间。"
+    },
+    {
+      "id": "county-contra-costa-2",
+      "level": "county",
+      "district": "2",
+      "name": "Candace Andersen",
+      "party": null,
+      "counties": [
+        "contra-costa"
+      ],
+      "officeUrl": "https://www.contracosta.ca.gov/4668/District-2-Supervisor-Candace-Andersen",
+      "xAccounts": [
+        {
+          "handle": "AndersenCandace",
+          "url": "https://x.com/AndersenCandace",
+          "type": "official",
+          "sourceUrl": "https://www.first5coco.org/wp-content/uploads/2021/01/Leg-list-CCC-1-2019-with-twitter-facebook.pdf",
+          "sourceStatus": "historical",
+          "sourceNote": "First 5 Contra Costa 历史代表名录（文件题名为 2019 年名录，2021 年路径）；未确认当前活跃度。",
+          "sourceDate": "2019-01",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Contra Costa County Board of Supervisors 官方名录",
+          "url": "https://www.contracosta.ca.gov/9970/Board-of-Supervisors"
+        },
+        {
+          "title": "Candace Andersen 官方办公室",
+          "url": "https://www.contracosta.ca.gov/4668/District-2-Supervisor-Candace-Andersen"
+        },
+        {
+          "title": "First 5 Contra Costa 代表联络名录",
+          "url": "https://www.first5coco.org/wp-content/uploads/2021/01/Leg-list-CCC-1-2019-with-twitter-facebook.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "账号身份由公共机构 First 5 Contra Costa 历史名录支持；未确认当前活跃度。"
+    },
+    {
+      "id": "county-contra-costa-3",
+      "level": "county",
+      "district": "3",
+      "name": "Diane Burgis",
+      "party": null,
+      "counties": [
+        "contra-costa"
+      ],
+      "officeUrl": "https://www.contracosta.ca.gov/6437/District-3-Supervisor-Diane-Burgis",
+      "xAccounts": [
+        {
+          "handle": "CCCdistrict3",
+          "url": "https://x.com/CCCdistrict3",
+          "type": "official",
+          "sourceUrl": "https://www.first5coco.org/wp-content/uploads/2025/05/Meet-Your-Representatives_last-updated-05.28.25.pdf",
+          "sourceStatus": "directory",
+          "sourceNote": "First 5 Contra Costa 2025-05-28 代表名录第 23 页直接链接；不表示最近发帖。",
+          "sourceDate": "2025-05-28",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Contra Costa County Board of Supervisors 官方名录",
+          "url": "https://www.contracosta.ca.gov/9970/Board-of-Supervisors"
+        },
+        {
+          "title": "Diane Burgis 官方办公室",
+          "url": "https://www.contracosta.ca.gov/6437/District-3-Supervisor-Diane-Burgis"
+        },
+        {
+          "title": "First 5 Contra Costa 2025-05 代表名录，第 23 页 X 链接",
+          "url": "https://www.first5coco.org/wp-content/uploads/2025/05/Meet-Your-Representatives_last-updated-05.28.25.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-contra-costa-4",
+      "level": "county",
+      "district": "4",
+      "name": "Ken Carlson",
+      "party": null,
+      "counties": [
+        "contra-costa"
+      ],
+      "officeUrl": "https://www.contracosta.ca.gov/6291/District-4-Supervisor-Ken-Carlson",
+      "xAccounts": [
+        {
+          "handle": "KenCarlson43",
+          "url": "https://x.com/KenCarlson43",
+          "type": "campaign",
+          "sourceUrl": "https://www.kencarlson.vote/",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前竞选网站的 X 图标直接链接此账号；网站页脚为 Re-elect Ken Carlson for County Supervisor 2026。",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Contra Costa County Board of Supervisors 官方名录",
+          "url": "https://www.contracosta.ca.gov/9970/Board-of-Supervisors"
+        },
+        {
+          "title": "Ken Carlson 官方办公室",
+          "url": "https://www.contracosta.ca.gov/6291/District-4-Supervisor-Ken-Carlson"
+        },
+        {
+          "title": "Ken Carlson 2026 竞选网站（X 图标直接链接 KenCarlson43）",
+          "url": "https://www.kencarlson.vote/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "所列为当前竞选网站直接链接的竞选账号。"
+    },
+    {
+      "id": "county-contra-costa-5",
+      "level": "county",
+      "district": "5",
+      "name": "Shanelle Scales-Preston",
+      "party": null,
+      "counties": [
+        "contra-costa"
+      ],
+      "officeUrl": "https://www.contracosta.ca.gov/781/District-5-Supervisor-Scales-Preston",
+      "xAccounts": [
+        {
+          "handle": "SupervisorSSP",
+          "url": "https://x.com/SupervisorSSP",
+          "type": "official",
+          "sourceUrl": "https://www.first5coco.org/wp-content/uploads/2025/05/Meet-Your-Representatives_last-updated-05.28.25.pdf",
+          "sourceStatus": "directory",
+          "sourceNote": "First 5 Contra Costa 2025-05-28 代表名录第 27 页直接链接；不表示最近发帖。",
+          "sourceDate": "2025-05-28",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Contra Costa County Board of Supervisors 官方名录",
+          "url": "https://www.contracosta.ca.gov/9970/Board-of-Supervisors"
+        },
+        {
+          "title": "Shanelle Scales-Preston 官方办公室",
+          "url": "https://www.contracosta.ca.gov/781/District-5-Supervisor-Scales-Preston"
+        },
+        {
+          "title": "First 5 Contra Costa 2025-05 代表名录，第 27 页 X 链接",
+          "url": "https://www.first5coco.org/wp-content/uploads/2025/05/Meet-Your-Representatives_last-updated-05.28.25.pdf"
+        },
+        {
+          "title": "Contra Costa County 职员目录：Shanelle Scales-Preston",
+          "url": "https://www.contracosta.ca.gov/Directory/Home/SingleStaff?EID=1064"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "现任名录由县 Board 页面及县职员目录交叉核实。"
+    },
+    {
+      "id": "county-marin-1",
+      "level": "county",
+      "district": "1",
+      "name": "Mary Sackett",
+      "party": null,
+      "counties": [
+        "marin"
+      ],
+      "officeUrl": "https://www.marincounty.gov/departments/board/district-1/mary-sackett",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Marin County — About the Board of Supervisors",
+          "url": "https://www.marincounty.gov/departments/board/about-board-supervisors"
+        },
+        {
+          "title": "Mary Sackett — official district page",
+          "url": "https://www.marincounty.gov/departments/board/district-1/mary-sackett"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-marin-2",
+      "level": "county",
+      "district": "2",
+      "name": "Brian Colbert",
+      "party": null,
+      "counties": [
+        "marin"
+      ],
+      "officeUrl": "https://www.marincounty.gov/departments/board/district-2/brian-colbert",
+      "xAccounts": [
+        {
+          "handle": "supbriancolbert",
+          "url": "https://x.com/supbriancolbert",
+          "type": "official",
+          "sourceUrl": "https://linktr.ee/supervisorcolbert",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前可访问的办公室 Linktree 直接链接该 X 账号，同时标明 Marin 第二区并链接县政府地区页面。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Marin County — About the Board of Supervisors",
+          "url": "https://www.marincounty.gov/departments/board/about-board-supervisors"
+        },
+        {
+          "title": "Brian Colbert — official district page",
+          "url": "https://www.marincounty.gov/departments/board/district-2/brian-colbert"
+        },
+        {
+          "title": "Brian Colbert official Linktree — X link",
+          "url": "https://linktr.ee/supervisorcolbert"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-marin-3",
+      "level": "county",
+      "district": "3",
+      "name": "Stephanie Moulton-Peters",
+      "party": null,
+      "counties": [
+        "marin"
+      ],
+      "officeUrl": "https://www.marincounty.gov/departments/board/district-3/stephanie-moulton-peters",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Marin County — About the Board of Supervisors",
+          "url": "https://www.marincounty.gov/departments/board/about-board-supervisors"
+        },
+        {
+          "title": "Stephanie Moulton-Peters — official district page",
+          "url": "https://www.marincounty.gov/departments/board/district-3/stephanie-moulton-peters"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-marin-4",
+      "level": "county",
+      "district": "4",
+      "name": "Dennis Rodoni",
+      "party": null,
+      "counties": [
+        "marin"
+      ],
+      "officeUrl": "https://www.marincounty.gov/departments/board/district-4/dennis-rodoni",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Marin County — About the Board of Supervisors",
+          "url": "https://www.marincounty.gov/departments/board/about-board-supervisors"
+        },
+        {
+          "title": "Dennis Rodoni — official district page",
+          "url": "https://www.marincounty.gov/departments/board/district-4/dennis-rodoni"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-marin-5",
+      "level": "county",
+      "district": "5",
+      "name": "Eric Lucan",
+      "party": null,
+      "counties": [
+        "marin"
+      ],
+      "officeUrl": "https://www.marincounty.gov/departments/board/district-5/eric-lucan",
+      "xAccounts": [
+        {
+          "handle": "ericlucan",
+          "url": "https://x.com/ericlucan",
+          "type": "campaign",
+          "sourceUrl": "https://www.ericlucan.com/",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前可访问的本人竞选网站直接链接该 Twitter/X 账号。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Marin County — About the Board of Supervisors",
+          "url": "https://www.marincounty.gov/departments/board/about-board-supervisors"
+        },
+        {
+          "title": "Eric Lucan — official district page",
+          "url": "https://www.marincounty.gov/departments/board/district-5/eric-lucan"
+        },
+        {
+          "title": "Eric Lucan campaign website — Twitter link",
+          "url": "https://www.ericlucan.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-napa-1",
+      "level": "county",
+      "district": "1",
+      "name": "Joelle Gallagher",
+      "party": null,
+      "counties": [
+        "napa"
+      ],
+      "officeUrl": "https://www.napacounty.gov/1350/District-1",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Napa County Board of Supervisors",
+          "url": "https://www.napacounty.gov/2116/Board-of-Supervisors"
+        },
+        {
+          "title": "Joelle Gallagher — official district page",
+          "url": "https://www.napacounty.gov/1350/District-1"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-napa-2",
+      "level": "county",
+      "district": "2",
+      "name": "Liz Alessio",
+      "party": null,
+      "counties": [
+        "napa"
+      ],
+      "officeUrl": "https://www.napacounty.gov/1358/District-2",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Napa County Board of Supervisors",
+          "url": "https://www.napacounty.gov/2116/Board-of-Supervisors"
+        },
+        {
+          "title": "Liz Alessio — official district page",
+          "url": "https://www.napacounty.gov/1358/District-2"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-napa-3",
+      "level": "county",
+      "district": "3",
+      "name": "Anne Cottrell",
+      "party": null,
+      "counties": [
+        "napa"
+      ],
+      "officeUrl": "https://www.napacounty.gov/1366/District-3",
+      "xAccounts": [
+        {
+          "handle": "AnneCottrell",
+          "url": "https://x.com/AnneCottrell",
+          "type": "campaign",
+          "sourceUrl": "https://napavalleydems.org/wp-content/uploads/Social-Media-Endorsed-Candidates-Targeted-CA-Congress-Senate-Links.pdf",
+          "sourceStatus": "directory",
+          "sourceNote": "2022 年 Democrats of Napa Valley 候选人社交账号目录列出该账号；属于历史第三方目录，尚未核实当前政府官网链接。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Napa County Board of Supervisors",
+          "url": "https://www.napacounty.gov/2116/Board-of-Supervisors"
+        },
+        {
+          "title": "Anne Cottrell — official district page",
+          "url": "https://www.napacounty.gov/1366/District-3"
+        },
+        {
+          "title": "Democrats of Napa Valley — endorsed candidates social media directory",
+          "url": "https://napavalleydems.org/wp-content/uploads/Social-Media-Endorsed-Candidates-Targeted-CA-Congress-Senate-Links.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "X 账号由地方党组织发布的候选人社交目录交叉核实；不表示该非党派席位的党派归属。"
+    },
+    {
+      "id": "county-napa-4",
+      "level": "county",
+      "district": "4",
+      "name": "Amber Manfree",
+      "party": null,
+      "counties": [
+        "napa"
+      ],
+      "officeUrl": "https://www.napacounty.gov/1372/District-4",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Napa County Board of Supervisors",
+          "url": "https://www.napacounty.gov/2116/Board-of-Supervisors"
+        },
+        {
+          "title": "Amber Manfree — official district page",
+          "url": "https://www.napacounty.gov/1372/District-4"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-napa-5",
+      "level": "county",
+      "district": "5",
+      "name": "Belia Ramos",
+      "party": null,
+      "counties": [
+        "napa"
+      ],
+      "officeUrl": "https://www.napacounty.gov/1379/District-5",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Napa County Board of Supervisors",
+          "url": "https://www.napacounty.gov/2116/Board-of-Supervisors"
+        },
+        {
+          "title": "Belia Ramos — official district page",
+          "url": "https://www.napacounty.gov/1379/District-5"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-san-francisco-1",
+      "level": "county",
+      "district": "1",
+      "name": "Connie Chan",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--connie-chan",
+      "xAccounts": [
+        {
+          "handle": "conniechansf",
+          "url": "https://x.com/conniechansf",
+          "type": "campaign",
+          "sourceUrl": "https://www.conniechansf.com/",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前可访问的本人竞选网站直接链接该 X 账号。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Connie Chan — official district page",
+          "url": "https://www.sf.gov/profile--connie-chan"
+        },
+        {
+          "title": "Campaign website links to X",
+          "url": "https://www.conniechansf.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-francisco-2",
+      "level": "county",
+      "district": "2",
+      "name": "Stephen Sherrill",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--stephen-sherrill",
+      "xAccounts": [
+        {
+          "handle": "scsherrill",
+          "url": "https://x.com/scsherrill",
+          "type": "official",
+          "sourceUrl": "https://politicalemails.org/messages/1714610",
+          "sourceStatus": "historical",
+          "sourceDate": "2025-01-31",
+          "sourceNote": "2025-01-31 第二区办公室 newsletter 正文明确写出 @scsherrill；证据为第三方保存的历史邮件，尚未核实当前政府官网链接。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Stephen Sherrill — official district page",
+          "url": "https://www.sf.gov/profile--stephen-sherrill"
+        },
+        {
+          "title": "District 2 January 2025 newsletter — supervisor identifies X handle",
+          "url": "https://politicalemails.org/messages/1714610"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-francisco-3",
+      "level": "county",
+      "district": "3",
+      "name": "Danny Sauter",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--danny-sauter",
+      "xAccounts": [
+        {
+          "handle": "DannySauter",
+          "url": "https://x.com/DannySauter",
+          "type": "campaign",
+          "sourceUrl": "https://dannysauter.com/",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前可访问的本人竞选网站直接链接该 Twitter/X 账号。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Danny Sauter — official district page",
+          "url": "https://www.sf.gov/profile--danny-sauter"
+        },
+        {
+          "title": "Campaign website links to Twitter",
+          "url": "https://dannysauter.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-francisco-4",
+      "level": "county",
+      "district": "4",
+      "name": "Alan Wong",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/alan-wong",
+      "xAccounts": [
+        {
+          "handle": "alankennywong",
+          "url": "https://x.com/alankennywong",
+          "type": "campaign",
+          "sourceUrl": "https://alanwong.com/",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前可访问的本人竞选网站直接链接该 X 账号。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Alan Wong — official district page",
+          "url": "https://www.sf.gov/alan-wong"
+        },
+        {
+          "title": "Campaign website links to X",
+          "url": "https://alanwong.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-francisco-5",
+      "level": "county",
+      "district": "5",
+      "name": "Bilal Mahmood",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--bilal-mahmood",
+      "xAccounts": [
+        {
+          "handle": "bilalmahmood",
+          "url": "https://x.com/bilalmahmood",
+          "type": "campaign",
+          "sourceUrl": "https://www.bilalmahmood.com/",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前可访问的本人竞选网站直接链接该 Twitter/X 账号。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Bilal Mahmood — official district page",
+          "url": "https://www.sf.gov/profile--bilal-mahmood"
+        },
+        {
+          "title": "Campaign website links to Twitter",
+          "url": "https://www.bilalmahmood.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-francisco-6",
+      "level": "county",
+      "district": "6",
+      "name": "Matt Dorsey",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--matt-dorsey",
+      "xAccounts": [
+        {
+          "handle": "mattdorsey",
+          "url": "https://x.com/mattdorsey",
+          "type": "personal",
+          "sourceUrl": "https://x.com/mattdorsey/with_replies",
+          "sourceStatus": "profile",
+          "sourceNote": "X 账号简介标明 San Francisco 第六区监事并链接本人竞选网站；尚未核实当前政府官网对该账号的链接。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Matt Dorsey — official district page",
+          "url": "https://www.sf.gov/profile--matt-dorsey"
+        },
+        {
+          "title": "X profile identifies District 6 office and links to campaign website",
+          "url": "https://x.com/mattdorsey/with_replies"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-francisco-7",
+      "level": "county",
+      "district": "7",
+      "name": "Myrna Melgar",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--myrna-melgar",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Myrna Melgar — official district page",
+          "url": "https://www.sf.gov/profile--myrna-melgar"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-san-francisco-8",
+      "level": "county",
+      "district": "8",
+      "name": "Rafael Mandelman",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--rafael-mandelman",
+      "xAccounts": [
+        {
+          "handle": "RafaelMandelman",
+          "url": "https://x.com/RafaelMandelman",
+          "type": "campaign",
+          "sourceUrl": "https://www.rafaelmandelman.com/",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前可访问的本人竞选网站直接链接该 X 账号。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Rafael Mandelman — official district page",
+          "url": "https://www.sf.gov/profile--rafael-mandelman"
+        },
+        {
+          "title": "Campaign website links to X",
+          "url": "https://www.rafaelmandelman.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-francisco-9",
+      "level": "county",
+      "district": "9",
+      "name": "Jackie Fielder",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--jackie-fielder",
+      "xAccounts": [
+        {
+          "handle": "jackiefielder_",
+          "url": "https://x.com/jackiefielder_",
+          "type": "campaign",
+          "sourceUrl": "https://jackieforsf.com/",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前可访问的本人竞选网站直接链接该 Twitter/X 账号。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Jackie Fielder — official district page",
+          "url": "https://www.sf.gov/profile--jackie-fielder"
+        },
+        {
+          "title": "Campaign website links to Twitter",
+          "url": "https://jackieforsf.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-francisco-10",
+      "level": "county",
+      "district": "10",
+      "name": "Shamann Walton",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--shamann-walton",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Shamann Walton — official district page",
+          "url": "https://www.sf.gov/profile--shamann-walton"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-san-francisco-11",
+      "level": "county",
+      "district": "11",
+      "name": "Chyanne Chen",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--chyanne-chen",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Chyanne Chen — official district page",
+          "url": "https://www.sf.gov/profile--chyanne-chen"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-san-mateo-1",
+      "level": "county",
+      "district": "1",
+      "name": "Jackie Speier",
+      "party": null,
+      "counties": [
+        "san-mateo"
+      ],
+      "officeUrl": "https://www.smcgov.org/district-1",
+      "xAccounts": [
+        {
+          "handle": "RepSpeier",
+          "url": "https://x.com/RepSpeier",
+          "type": "personal",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/CDIR-2014-02-18/pdf/CDIR-2014-02-18-CA-H-14.pdf",
+          "sourceStatus": "historical",
+          "sourceNote": "2014-02-18 美国国会官方名录记载的账号；账号名称沿用众议员任期，现职另依 2026 年县名录。",
+          "sourceDate": "2014-02-18",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Mateo County 2026 Board of Supervisors 官方名录",
+          "url": "https://www.smcgov.org/bos"
+        },
+        {
+          "title": "Jackie Speier 官方办公室",
+          "url": "https://www.smcgov.org/district-1"
+        },
+        {
+          "title": "美国政府 Congressional Directory：Jackie Speier 公开 Twitter 账号",
+          "url": "https://www.govinfo.gov/content/pkg/CDIR-2014-02-18/pdf/CDIR-2014-02-18-CA-H-14.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "账号沿用联邦众议员任期的名称；现职由 2026 年县官方名录确认。"
+    },
+    {
+      "id": "county-san-mateo-2",
+      "level": "county",
+      "district": "2",
+      "name": "Noelia Corzo",
+      "party": null,
+      "counties": [
+        "san-mateo"
+      ],
+      "officeUrl": "https://www.smcgov.org/district-2",
+      "xAccounts": [
+        {
+          "handle": "SupNoeliaCorzo",
+          "url": "https://x.com/SupNoeliaCorzo",
+          "type": "official",
+          "sourceUrl": "https://www.smcgov.org/district-2",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前县官网明确写明 Follow Us @SupNoeliaCorzo on Instagram, Facebook, and X。",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Mateo County 2026 Board of Supervisors 官方名录",
+          "url": "https://www.smcgov.org/bos"
+        },
+        {
+          "title": "Noelia Corzo 官方办公室",
+          "url": "https://www.smcgov.org/district-2"
+        },
+        {
+          "title": "San Mateo County District 2 官网：Follow Us @SupNoeliaCorzo",
+          "url": "https://www.smcgov.org/district-2"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-mateo-3",
+      "level": "county",
+      "district": "3",
+      "name": "Ray Mueller",
+      "party": null,
+      "counties": [
+        "san-mateo"
+      ],
+      "officeUrl": "https://www.smcgov.org/third-district",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "San Mateo County 2026 Board of Supervisors 官方名录",
+          "url": "https://www.smcgov.org/bos"
+        },
+        {
+          "title": "Ray Mueller 官方办公室",
+          "url": "https://www.smcgov.org/third-district"
+        },
+        {
+          "title": "Ray Mueller 2026 竞选网站（追加核验未发现本人 X 链接）",
+          "url": "https://www.voteraymueller.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号",
+      "xReviewNote": "已追加检查官方办公室、竞选网站和可发现的公开名录；尚未取得可独立核实的本人 X 链接，空白不代表没有账号。竞选网站源码中的 twitter.com/squarespace 是模板提供商账号，已排除。"
+    },
+    {
+      "id": "county-san-mateo-4",
+      "level": "county",
+      "district": "4",
+      "name": "Lisa Gauthier",
+      "party": null,
+      "counties": [
+        "san-mateo"
+      ],
+      "officeUrl": "https://www.smcgov.org/district-4",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "San Mateo County 2026 Board of Supervisors 官方名录",
+          "url": "https://www.smcgov.org/bos"
+        },
+        {
+          "title": "Lisa Gauthier 官方办公室",
+          "url": "https://www.smcgov.org/district-4"
+        },
+        {
+          "title": "Lisa Gauthier 竞选网站（追加核验未发现 X 链接）",
+          "url": "https://www.lisagauthier.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号",
+      "xReviewNote": "已追加检查官方办公室、竞选网站和可发现的公开名录；尚未取得可独立核实的本人 X 链接，空白不代表没有账号。第三方镜像出现 Lisa4Supervisor，但未以镜像单独核验。"
+    },
+    {
+      "id": "county-san-mateo-5",
+      "level": "county",
+      "district": "5",
+      "name": "David Canepa",
+      "party": null,
+      "counties": [
+        "san-mateo"
+      ],
+      "officeUrl": "https://www.smcgov.org/district-5",
+      "xAccounts": [
+        {
+          "handle": "davidcanepa",
+          "url": "https://x.com/davidcanepa",
+          "type": "personal",
+          "sourceUrl": "https://podbay.fm/p/the-skyline-view",
+          "sourceStatus": "historical",
+          "sourceNote": "2022-03-29 本人公开专访节目说明直接链接此账号；未确认当前活跃度。",
+          "sourceDate": "2022-03-29",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Mateo County 2026 Board of Supervisors 官方名录",
+          "url": "https://www.smcgov.org/bos"
+        },
+        {
+          "title": "David Canepa 官方办公室",
+          "url": "https://www.smcgov.org/district-5"
+        },
+        {
+          "title": "The Skyline View 2022-03-29 David Canepa 专访节目说明",
+          "url": "https://podbay.fm/p/the-skyline-view"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "账号由其公开专访节目说明明确链接；该节目日期为 2022 年，未确认当前活跃度。"
+    },
+    {
+      "id": "county-santa-clara-1",
+      "level": "county",
+      "district": "1",
+      "name": "Sylvia Arenas",
+      "party": null,
+      "counties": [
+        "santa-clara"
+      ],
+      "officeUrl": "https://d1.santaclaracounty.gov/home",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Santa Clara County Board of Supervisors 官方名录",
+          "url": "https://bos.santaclaracounty.gov/"
+        },
+        {
+          "title": "Sylvia Arenas 官方办公室",
+          "url": "https://d1.santaclaracounty.gov/home"
+        },
+        {
+          "title": "Sylvia Arenas 竞选网站（追加核验未发现个人 X 链接）",
+          "url": "https://sylviaarenas.com/"
+        },
+        {
+          "title": "BallotReady Sylvia Arenas 公开网页名录（无 X 链接）",
+          "url": "https://www.ballotready.org/people/sylvia-arenas"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号",
+      "xReviewNote": "已追加检查官方办公室、竞选网站和可发现的公开名录；尚未取得可独立核实的本人 X 链接，空白不代表没有账号。"
+    },
+    {
+      "id": "county-santa-clara-2",
+      "level": "county",
+      "district": "2",
+      "name": "Betty Duong",
+      "party": null,
+      "counties": [
+        "santa-clara"
+      ],
+      "officeUrl": "https://d2.santaclaracounty.gov/home",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Santa Clara County Board of Supervisors 官方名录",
+          "url": "https://bos.santaclaracounty.gov/"
+        },
+        {
+          "title": "Betty Duong 官方办公室",
+          "url": "https://d2.santaclaracounty.gov/home"
+        },
+        {
+          "title": "Betty Duong 竞选网站（追加核验未发现 X 链接）",
+          "url": "https://www.bettyduong.com/meet_betty_duong"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号；检索出现旧竞选账号 BettyDuong，但未找到可独立核对的官方或可信名录链接。",
+      "xReviewNote": "已追加检查官方办公室、竞选网站和可发现的公开名录；尚未取得可独立核实的本人 X 链接，空白不代表没有账号。第三方镜像出现 BettyDuong，但未以镜像单独核验。"
+    },
+    {
+      "id": "county-santa-clara-3",
+      "level": "county",
+      "district": "3",
+      "name": "Otto Lee",
+      "party": null,
+      "counties": [
+        "santa-clara"
+      ],
+      "officeUrl": "https://d3.santaclaracounty.gov/",
+      "xAccounts": [
+        {
+          "handle": "SupOttoLee",
+          "url": "https://x.com/SupOttoLee",
+          "type": "official",
+          "sourceUrl": "https://www.rcdsantaclara.org/files/55cefafe5/5.9_Supervisor-Lee_Sustainability-Commission_pr100521.pdf",
+          "sourceStatus": "historical",
+          "sourceNote": "2021-10-05 官方新闻稿列出的办公室账号；办公室 2023 年通讯说明会议更新转向 Threads。",
+          "sourceDate": "2021-10-05",
+          "checkedAt": "2026-12-05"
+        },
+        {
+          "handle": "Otto__Lee",
+          "url": "https://x.com/Otto__Lee",
+          "type": "campaign",
+          "sourceUrl": "https://ottolee.org/contact",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前竞选网站 Contact 页面直接列出 Twitter @Otto__Lee。",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Santa Clara County Board of Supervisors 官方名录",
+          "url": "https://bos.santaclaracounty.gov/"
+        },
+        {
+          "title": "Otto Lee 官方办公室",
+          "url": "https://d3.santaclaracounty.gov/"
+        },
+        {
+          "title": "Santa Clara County District 3 官方新闻稿（公共机构转载，列出 X 账号）",
+          "url": "https://www.rcdsantaclara.org/files/55cefafe5/5.9_Supervisor-Lee_Sustainability-Commission_pr100521.pdf"
+        },
+        {
+          "title": "Otto Lee 竞选网站 Contact：Twitter @Otto__Lee",
+          "url": "https://ottolee.org/contact"
+        },
+        {
+          "title": "District 3 官方通讯：2023 年会议更新转向 Threads",
+          "url": "https://www.cityofpaloalto.org/files/assets/public/v/1/community-services/human-relations-commission/agendas/10-12-23/10-12-23-hrc-agenda-public-documents.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "官方新闻稿确认账号；办公室 2023 年称会议直播更新已转向 Threads，X 账号不保证持续更新。"
+    },
+    {
+      "id": "county-santa-clara-4",
+      "level": "county",
+      "district": "4",
+      "name": "Susan Ellenberg",
+      "party": null,
+      "counties": [
+        "santa-clara"
+      ],
+      "officeUrl": "https://d4.santaclaracounty.gov/",
+      "xAccounts": [
+        {
+          "handle": "SupEllenberg",
+          "url": "https://x.com/SupEllenberg",
+          "type": "official",
+          "sourceUrl": "https://d4.santaclaracounty.gov/get-district-4-news",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前县官方 Get District 4 news 页面直接列出 Twitter 链接。",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Santa Clara County Board of Supervisors 官方名录",
+          "url": "https://bos.santaclaracounty.gov/"
+        },
+        {
+          "title": "Susan Ellenberg 官方办公室",
+          "url": "https://d4.santaclaracounty.gov/"
+        },
+        {
+          "title": "Santa Clara County District 4 官方社交账号页",
+          "url": "https://d4.santaclaracounty.gov/get-district-4-news"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-santa-clara-5",
+      "level": "county",
+      "district": "5",
+      "name": "Margaret Abe-Koga",
+      "party": null,
+      "counties": [
+        "santa-clara"
+      ],
+      "officeUrl": "https://d5.santaclaracounty.gov/",
+      "xAccounts": [
+        {
+          "handle": "margaretabekoga",
+          "url": "https://x.com/margaretabekoga",
+          "type": "personal",
+          "sourceUrl": "https://www.ballotready.org/people/margaret-abe-koga",
+          "sourceStatus": "directory",
+          "sourceNote": "BallotReady Verified Webpages 直接链接；县办公室未单独确认，未核实活跃度。",
+          "checkedAt": "2026-12-05"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Santa Clara County Board of Supervisors 官方名录",
+          "url": "https://bos.santaclaracounty.gov/"
+        },
+        {
+          "title": "Margaret Abe-Koga 官方办公室",
+          "url": "https://d5.santaclaracounty.gov/"
+        },
+        {
+          "title": "BallotReady：Margaret Abe-Koga 已核验网页链接",
+          "url": "https://www.ballotready.org/people/margaret-abe-koga"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "账号链接由 BallotReady Verified Webpages 支持，未由县官网单独确认。"
+    },
+    {
+      "id": "county-solano-1",
+      "level": "county",
+      "district": "1",
+      "name": "Cassandra James",
+      "party": null,
+      "counties": [
+        "solano"
+      ],
+      "officeUrl": "https://www.solanocounty.gov/government/board-supervisors/board-members/cassandra-james-district-1",
+      "xAccounts": [
+        {
+          "handle": "cassandracrj",
+          "url": "https://x.com/cassandracrj",
+          "type": "campaign",
+          "sourceUrl": "https://progressivedemocratsofbenicia.org/wp-content/uploads/2024/02/Cassandra-James-for-District-1-Supervisor-Dec.-2023-Central-Committee-Questionnaire.pdf",
+          "sourceStatus": "historical",
+          "sourceDate": "2023-12-14",
+          "sourceNote": "本人于 2023-12-14 提交的候选人问卷列出该 Twitter/X 网址；属于历史竞选材料，尚未核实当前政府官网链接。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Solano County Board of Supervisors",
+          "url": "https://www.solanocounty.gov/government/board-supervisors"
+        },
+        {
+          "title": "Cassandra James — official district page",
+          "url": "https://www.solanocounty.gov/government/board-supervisors/board-members/cassandra-james-district-1"
+        },
+        {
+          "title": "Cassandra James — self-submitted candidate questionnaire with X URL",
+          "url": "https://progressivedemocratsofbenicia.org/wp-content/uploads/2024/02/Cassandra-James-for-District-1-Supervisor-Dec.-2023-Central-Committee-Questionnaire.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-solano-2",
+      "level": "county",
+      "district": "2",
+      "name": "Monica Brown",
+      "party": null,
+      "counties": [
+        "solano"
+      ],
+      "officeUrl": "https://www.solanocounty.gov/government/board-supervisors/board-members/monica-brown-district-2",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Solano County Board of Supervisors",
+          "url": "https://www.solanocounty.gov/government/board-supervisors"
+        },
+        {
+          "title": "Monica Brown — official district page",
+          "url": "https://www.solanocounty.gov/government/board-supervisors/board-members/monica-brown-district-2"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-solano-3",
+      "level": "county",
+      "district": "3",
+      "name": "Wanda Williams",
+      "party": null,
+      "counties": [
+        "solano"
+      ],
+      "officeUrl": "https://www.solanocounty.gov/government/board-supervisors/board-members/wanda-williams-district-3",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Solano County Board of Supervisors",
+          "url": "https://www.solanocounty.gov/government/board-supervisors"
+        },
+        {
+          "title": "Wanda Williams — official district page",
+          "url": "https://www.solanocounty.gov/government/board-supervisors/board-members/wanda-williams-district-3"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-solano-4",
+      "level": "county",
+      "district": "4",
+      "name": "John M. Vasquez",
+      "party": null,
+      "counties": [
+        "solano"
+      ],
+      "officeUrl": "https://www.solanocounty.gov/government/board-supervisors/board-members/supervisor-john-m-vasquez",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Solano County Board of Supervisors",
+          "url": "https://www.solanocounty.gov/government/board-supervisors"
+        },
+        {
+          "title": "John M. Vasquez — official district page",
+          "url": "https://www.solanocounty.gov/government/board-supervisors/board-members/supervisor-john-m-vasquez"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-solano-5",
+      "level": "county",
+      "district": "5",
+      "name": "Mitch Mashburn",
+      "party": null,
+      "counties": [
+        "solano"
+      ],
+      "officeUrl": "https://www.solanocounty.gov/government/board-supervisors/board-members/mitch-mashburn-district-5",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Solano County Board of Supervisors",
+          "url": "https://www.solanocounty.gov/government/board-supervisors"
+        },
+        {
+          "title": "Mitch Mashburn — official district page",
+          "url": "https://www.solanocounty.gov/government/board-supervisors/board-members/mitch-mashburn-district-5"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-sonoma-1",
+      "level": "county",
+      "district": "1",
+      "name": "Rebecca Hermosillo",
+      "party": null,
+      "counties": [
+        "sonoma"
+      ],
+      "officeUrl": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-1",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Sonoma County Board of Supervisors",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors"
+        },
+        {
+          "title": "Rebecca Hermosillo — official district page",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-1"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-sonoma-2",
+      "level": "county",
+      "district": "2",
+      "name": "David Rabbitt",
+      "party": null,
+      "counties": [
+        "sonoma"
+      ],
+      "officeUrl": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-2",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Sonoma County Board of Supervisors",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors"
+        },
+        {
+          "title": "David Rabbitt — official district page",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-2"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-sonoma-3",
+      "level": "county",
+      "district": "3",
+      "name": "Chris Coursey",
+      "party": null,
+      "counties": [
+        "sonoma"
+      ],
+      "officeUrl": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-3",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Sonoma County Board of Supervisors",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors"
+        },
+        {
+          "title": "Chris Coursey — official district page",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-3"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-sonoma-4",
+      "level": "county",
+      "district": "4",
+      "name": "James Gore",
+      "party": null,
+      "counties": [
+        "sonoma"
+      ],
+      "officeUrl": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-4",
+      "xAccounts": [
+        {
+          "handle": "supervisorgore",
+          "url": "https://x.com/supervisorgore",
+          "type": "official",
+          "sourceUrl": "https://www.howtodisaster.com/013-day-2-day-2-embracing-relentless-imperfect-progress-in-disaster-recovery-with-james-gore/",
+          "sourceStatus": "directory",
+          "sourceNote": "After the Fire 访谈发布方的嘉宾介绍列出该 X 账号；属于合作机构人物资料，尚未核实当前政府官网链接。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sonoma County Board of Supervisors",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors"
+        },
+        {
+          "title": "James Gore — official district page",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-4"
+        },
+        {
+          "title": "James Gore — After the Fire interview speaker profile includes X URL",
+          "url": "https://www.howtodisaster.com/013-day-2-day-2-embracing-relentless-imperfect-progress-in-disaster-recovery-with-james-gore/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-sonoma-5",
+      "level": "county",
+      "district": "5",
+      "name": "Lynda Hopkins",
+      "party": null,
+      "counties": [
+        "sonoma"
+      ],
+      "officeUrl": "https://sonomacounty.gov/district5",
+      "xAccounts": [
+        {
+          "handle": "SonomaDistrict5",
+          "url": "https://x.com/SonomaDistrict5",
+          "type": "official",
+          "sourceUrl": "https://sonomacounty.gov/district5",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前 Sonoma 第五区政府官网直接链接该 Twitter/X 办公室账号；这是地区办公室账号。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sonoma County Board of Supervisors",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors"
+        },
+        {
+          "title": "Lynda Hopkins — official district page",
+          "url": "https://sonomacounty.gov/district5"
+        },
+        {
+          "title": "District 5 official website links to office Twitter account",
+          "url": "https://sonomacounty.gov/district5"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MTC — Nine Bay Area Counties",
+      "url": "https://mtc.ca.gov/about-mtc/what-mtc"
+    },
+    {
+      "title": "California Legislature — Find Your Representatives",
+      "url": "https://findyourrep.legislature.ca.gov/"
+    },
+    {
+      "title": "U.S. House — Current Congress and address lookup",
+      "url": "https://www.house.gov/representatives/find-your-representative"
+    },
+    {
+      "title": "U.S. House current member directory",
+      "url": "https://www.house.gov/representatives"
+    },
+    {
+      "title": "U.S. Senate current member directory",
+      "url": "https://www.senate.gov/general/contact_information/senators_cfm.xml"
+    },
+    {
+      "title": "California Senate current members (includes District 10 vacancy)",
+      "url": "https://www.senate.ca.gov/senators"
+    },
+    {
+      "title": "California Assembly current members",
+      "url": "https://www.assembly.ca.gov/assemblymembers"
+    },
+    {
+      "title": "California Secretary of State: counties by 2024 congressional district (119th Congress boundaries)",
+      "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-congress.pdf"
+    },
+    {
+      "title": "California Senate: 2025–26 district–county table, revised November 24, 2025",
+      "url": "https://www.senate.ca.gov/system/files/2026-09/2026-book-layout-spreads-compressed.pdf#page=11"
+    },
+    {
+      "title": "Assembly Clerk: 2025–26 members by district and county",
+      "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/2026-06/2025-26-assembly-member-by-district-and-counties.pdf"
+    },
+    {
+      "title": "California Secretary of State: 2024 county–Senate district election table",
+      "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-senate.pdf"
+    },
+    {
+      "title": "California Secretary of State: 2024 county–Assembly district election table",
+      "url": "https://elections.cdn.sos.ca.gov/sov/2024-general/ssov/pres-by-assembly.pdf"
+    },
+    {
+      "title": "Congress official social media directory (congress-legislators)",
+      "url": "https://github.com/unitedstates/congress-legislators/blob/2b1fe728159fe5f5e145277794106e800719eb50/legislators-social-media.yaml"
+    },
+    {
+      "title": "First 5 Contra Costa: Meet Your Representatives, September 2025",
+      "url": "https://www.first5coco.org/wp-content/uploads/2025/10/Meet-Your-Representatives-September-25.pdf"
+    },
+    {
+      "title": "Alameda County candidate guide: state legislative term begins December 7, 2026",
+      "url": "https://acvote.alamedacountyca.gov/acvote-assets/06_candidates/PDFs/candidateguide2jan2026.pdf"
+    },
+    {
+      "title": "Alameda County Board of Supervisors 官方名录",
+      "url": "https://bos.alamedacountyca.gov/"
+    },
+    {
+      "title": "David Haubert 官方办公室",
+      "url": "https://district1.alamedacountyca.gov/"
+    },
+    {
+      "title": "Alameda County District 1 官方通讯（含 X 链接）",
+      "url": "https://content.govdelivery.com/accounts/CAALAME/bulletins/3897601"
+    },
+    {
+      "title": "Supervisor David Haubert 当前公开链接页（X 链接）",
+      "url": "https://linktr.ee/supervisordavidhaubert"
+    },
+    {
+      "title": "Elisa Márquez 官方办公室",
+      "url": "https://district2.alamedacountyca.gov/"
+    },
+    {
+      "title": "Hayward Helping Hands 民选代表公开联络名录",
+      "url": "https://www.haywardhelpinghands.org/advocacy"
+    },
+    {
+      "title": "Lena Tam 官方办公室",
+      "url": "https://district3.alamedacountyca.gov/"
+    },
+    {
+      "title": "Alameda County District 3 官方通讯（含 X 链接）",
+      "url": "https://content.govdelivery.com/accounts/CAALAME/bulletins/3d9553a"
+    },
+    {
+      "title": "Nate Miley 官方办公室",
+      "url": "https://district4.alamedacountyca.gov/"
+    },
+    {
+      "title": "Supervisor Nate Miley October 2025 官方通讯（含 X 链接）",
+      "url": "https://content.govdelivery.com/accounts/CAALAME/bulletins/3f4ecb9"
+    },
+    {
+      "title": "Nikki Fortunato Bas 官方办公室",
+      "url": "https://district5.alamedacountyca.gov/"
+    },
+    {
+      "title": "Nikki Fortunato Bas 个人公开链接页（标明现任县监事）",
+      "url": "https://linktr.ee/nikkid2"
+    },
+    {
+      "title": "Contra Costa County Board of Supervisors 官方名录",
+      "url": "https://www.contracosta.ca.gov/9970/Board-of-Supervisors"
+    },
+    {
+      "title": "John Gioia 官方办公室",
+      "url": "https://www.contracosta.ca.gov/5216/District-1-Supervisor-John-M-Gioia"
+    },
+    {
+      "title": "Contra Costa County 官方档案中的 John Gioia X 账号",
+      "url": "https://www.contracosta.ca.gov/Archive/ViewFile/Item/4329"
+    },
+    {
+      "title": "Candace Andersen 官方办公室",
+      "url": "https://www.contracosta.ca.gov/4668/District-2-Supervisor-Candace-Andersen"
+    },
+    {
+      "title": "First 5 Contra Costa 代表联络名录",
+      "url": "https://www.first5coco.org/wp-content/uploads/2021/01/Leg-list-CCC-1-2019-with-twitter-facebook.pdf"
+    },
+    {
+      "title": "Diane Burgis 官方办公室",
+      "url": "https://www.contracosta.ca.gov/6437/District-3-Supervisor-Diane-Burgis"
+    },
+    {
+      "title": "First 5 Contra Costa 2025-05 代表名录，第 27 页 X 链接",
+      "url": "https://www.first5coco.org/wp-content/uploads/2025/05/Meet-Your-Representatives_last-updated-05.28.25.pdf"
+    },
+    {
+      "title": "Ken Carlson 官方办公室",
+      "url": "https://www.contracosta.ca.gov/6291/District-4-Supervisor-Ken-Carlson"
+    },
+    {
+      "title": "Ken Carlson 2026 竞选网站（X 图标直接链接 KenCarlson43）",
+      "url": "https://www.kencarlson.vote/"
+    },
+    {
+      "title": "Shanelle Scales-Preston 官方办公室",
+      "url": "https://www.contracosta.ca.gov/781/District-5-Supervisor-Scales-Preston"
+    },
+    {
+      "title": "Contra Costa County 职员目录：Shanelle Scales-Preston",
+      "url": "https://www.contracosta.ca.gov/Directory/Home/SingleStaff?EID=1064"
+    },
+    {
+      "title": "Santa Clara County Board of Supervisors 官方名录",
+      "url": "https://bos.santaclaracounty.gov/"
+    },
+    {
+      "title": "Sylvia Arenas 官方办公室",
+      "url": "https://d1.santaclaracounty.gov/home"
+    },
+    {
+      "title": "Sylvia Arenas 竞选网站（追加核验未发现个人 X 链接）",
+      "url": "https://sylviaarenas.com/"
+    },
+    {
+      "title": "BallotReady Sylvia Arenas 公开网页名录（无 X 链接）",
+      "url": "https://www.ballotready.org/people/sylvia-arenas"
+    },
+    {
+      "title": "Betty Duong 官方办公室",
+      "url": "https://d2.santaclaracounty.gov/home"
+    },
+    {
+      "title": "Betty Duong 竞选网站（追加核验未发现 X 链接）",
+      "url": "https://www.bettyduong.com/meet_betty_duong"
+    },
+    {
+      "title": "Otto Lee 官方办公室",
+      "url": "https://d3.santaclaracounty.gov/"
+    },
+    {
+      "title": "Santa Clara County District 3 官方新闻稿（公共机构转载，列出 X 账号）",
+      "url": "https://www.rcdsantaclara.org/files/55cefafe5/5.9_Supervisor-Lee_Sustainability-Commission_pr100521.pdf"
+    },
+    {
+      "title": "Otto Lee 竞选网站 Contact：Twitter @Otto__Lee",
+      "url": "https://ottolee.org/contact"
+    },
+    {
+      "title": "District 3 官方通讯：2023 年会议更新转向 Threads",
+      "url": "https://www.cityofpaloalto.org/files/assets/public/v/1/community-services/human-relations-commission/agendas/10-12-23/10-12-23-hrc-agenda-public-documents.pdf"
+    },
+    {
+      "title": "Susan Ellenberg 官方办公室",
+      "url": "https://d4.santaclaracounty.gov/"
+    },
+    {
+      "title": "Santa Clara County District 4 官方社交账号页",
+      "url": "https://d4.santaclaracounty.gov/get-district-4-news"
+    },
+    {
+      "title": "Margaret Abe-Koga 官方办公室",
+      "url": "https://d5.santaclaracounty.gov/"
+    },
+    {
+      "title": "BallotReady：Margaret Abe-Koga 已核验网页链接",
+      "url": "https://www.ballotready.org/people/margaret-abe-koga"
+    },
+    {
+      "title": "San Mateo County 2026 Board of Supervisors 官方名录",
+      "url": "https://www.smcgov.org/bos"
+    },
+    {
+      "title": "Jackie Speier 官方办公室",
+      "url": "https://www.smcgov.org/district-1"
+    },
+    {
+      "title": "美国政府 Congressional Directory：Jackie Speier 公开 Twitter 账号",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-2014-02-18/pdf/CDIR-2014-02-18-CA-H-14.pdf"
+    },
+    {
+      "title": "San Mateo County District 2 官网：Follow Us @SupNoeliaCorzo",
+      "url": "https://www.smcgov.org/district-2"
+    },
+    {
+      "title": "Ray Mueller 官方办公室",
+      "url": "https://www.smcgov.org/third-district"
+    },
+    {
+      "title": "Ray Mueller 2026 竞选网站（追加核验未发现本人 X 链接）",
+      "url": "https://www.voteraymueller.com/"
+    },
+    {
+      "title": "Lisa Gauthier 官方办公室",
+      "url": "https://www.smcgov.org/district-4"
+    },
+    {
+      "title": "Lisa Gauthier 竞选网站（追加核验未发现 X 链接）",
+      "url": "https://www.lisagauthier.com/"
+    },
+    {
+      "title": "David Canepa 官方办公室",
+      "url": "https://www.smcgov.org/district-5"
+    },
+    {
+      "title": "The Skyline View 2022-03-29 David Canepa 专访节目说明",
+      "url": "https://podbay.fm/p/the-skyline-view"
+    },
+    {
+      "title": "San Francisco Board of Supervisors — official roster",
+      "url": "https://sfgov.legistar.com/MainBody.aspx"
+    },
+    {
+      "title": "Marin County — About the Board of Supervisors",
+      "url": "https://www.marincounty.gov/departments/board/about-board-supervisors"
+    },
+    {
+      "title": "Napa County Board of Supervisors",
+      "url": "https://www.napacounty.gov/2116/Board-of-Supervisors"
+    },
+    {
+      "title": "Solano County Board of Supervisors",
+      "url": "https://www.solanocounty.gov/government/board-supervisors"
+    },
+    {
+      "title": "Sonoma County Board of Supervisors",
+      "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors"
+    },
+    {
+      "title": "San Francisco official 2026 bond offering — current supervisors by district",
+      "url": "https://media.api.sf.gov/documents/18273_City_and_County_of_SF_2026A_COPs_OS.pdf"
+    },
+    {
+      "title": "Marin County FY2026–28 budget — current board roster and nonpartisan election rule",
+      "url": "https://assets.marincounty.gov/marincounty-prod/public/2026-05/FY2026-28%20June%20Budget%20Book%20-%20reduced%20size.pdf"
+    },
+    {
+      "title": "California Secretary of State — 2026 California Roster (Sonoma current board)",
+      "url": "https://admin.cdn.sos.ca.gov/ca-roster/2026/complete-roster.pdf"
+    }
+  ],
+  "sourceAudit": {
+    "bay-legislators.json": {
+      "sha256": "a9f5b85bee2f9bf53a6a9e32845a4907742473cda7a06b4de013cae0101aa288",
+      "coverage": {
+        "counties": 9,
+        "currentPeople": 42,
+        "currentByLevel": {
+          "us-senate": 2,
+          "us-house": 14,
+          "state-senate": 8,
+          "state-assembly": 18
+        },
+        "districtSeatsIncludingVacancies": 43,
+        "vacancies": 1,
+        "peopleWithX": 42,
+        "xAccounts": 48,
+        "completeForDeclaredCurrentOfficeScope": true,
+        "candidateCoverage": "not-included"
+      }
+    },
+    "bay-counties-a.json": {
+      "sha256": "59e62d2ff07be8f96840e41e7a82b588ab6105300a7d9054ff1e0e854b10f973",
+      "coverage": [
+        {
+          "county": "alameda",
+          "level": "county",
+          "expectedDistricts": 5,
+          "records": 5,
+          "verifiedXPeople": 5,
+          "asOf": "2026-12-05",
+          "rosterUrl": "https://bos.alamedacountyca.gov/"
+        },
+        {
+          "county": "contra-costa",
+          "level": "county",
+          "expectedDistricts": 5,
+          "records": 5,
+          "verifiedXPeople": 5,
+          "asOf": "2026-12-05",
+          "rosterUrl": "https://www.contracosta.ca.gov/9970/Board-of-Supervisors"
+        },
+        {
+          "county": "santa-clara",
+          "level": "county",
+          "expectedDistricts": 5,
+          "records": 5,
+          "verifiedXPeople": 3,
+          "asOf": "2026-12-05",
+          "rosterUrl": "https://bos.santaclaracounty.gov/"
+        },
+        {
+          "county": "san-mateo",
+          "level": "county",
+          "expectedDistricts": 5,
+          "records": 5,
+          "verifiedXPeople": 3,
+          "asOf": "2026-12-05",
+          "rosterUrl": "https://www.smcgov.org/bos"
+        }
+      ]
+    },
+    "bay-counties-b.json": {
+      "sha256": "dc50c42a1528f3697aea93cb506d720028a048ce2557a566ad3c8ebb72ff8b58",
+      "coverage": {
+        "asOf": "2026-12-05",
+        "expectedSeats": 31,
+        "coveredSeats": 31,
+        "peopleWithVerifiedX": 14,
+        "counties": {
+          "san-francisco": {
+            "expectedSeats": 11,
+            "coveredSeats": 11,
+            "peopleWithVerifiedX": 8
+          },
+          "marin": {
+            "expectedSeats": 5,
+            "coveredSeats": 5,
+            "peopleWithVerifiedX": 2
+          },
+          "napa": {
+            "expectedSeats": 5,
+            "coveredSeats": 5,
+            "peopleWithVerifiedX": 1
+          },
+          "solano": {
+            "expectedSeats": 5,
+            "coveredSeats": 5,
+            "peopleWithVerifiedX": 1
+          },
+          "sonoma": {
+            "expectedSeats": 5,
+            "coveredSeats": 5,
+            "peopleWithVerifiedX": 2
+          }
+        }
+      }
+    }
+  }
+}

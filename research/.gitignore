@@ -16,3 +16,8 @@ house-directory-parsed.json
 candidate-source-extracts.json
 extra-download-metadata.json
 nga-governor-profiles.json
+
+# Bay Area legislator research staging; publish reviewed bay-legislators.json.
+bay-openstates*
+bay-social-source-extracts.json
+bay-campaign-social-extracts.json

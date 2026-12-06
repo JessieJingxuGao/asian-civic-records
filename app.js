@@ -1,3 +1,4 @@
+import { districtDirectory } from './districts.js';
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const esc = (v) => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -16,7 +17,8 @@ function readHash() {
   state.type = ['post','vote','legislation'].includes(p.get('type')) ? p.get('type') : 'all';
   state.status = ['all','candidate','historical'].includes(p.get('status')) ? p.get('status') : 'active';
   state.query = p.get('q') || '';
-  state.view = ['coverage','method'].includes(p.get('view')) ? p.get('view') : 'archive';
+  state.view = ['coverage','method','districts'].includes(p.get('view')) ? p.get('view') : 'archive';
+  districtDirectory.readParams(p);
 }
 function writeHash() {
   const p = new URLSearchParams();
@@ -26,6 +28,7 @@ function writeHash() {
   if(state.status!=='active') p.set('status',state.status);
   if(state.query) p.set('q',state.query);
   if(state.view!=='archive') p.set('view',state.view);
+  districtDirectory.writeParams(p);
   history.replaceState(null,'',location.pathname+location.search+(p.size?'#'+p.toString():''));
 }
 function isCandidate(p) { return Boolean(p.candidacies?.length || p.status==='candidate'); }
@@ -103,6 +106,7 @@ function renderCoverage() {
   $('#roster-list').innerHTML=roster.sort((a,b)=>a.state.localeCompare(b.state)||a.name.localeCompare(b.name)).map(p=>`<div class="roster-row"><strong>${esc(p.name)}</strong><span class="party-badge ${esc(p.party)}">${partyLabel[p.party]||partyLabel.I}</span><span>${p.state} · ${esc(p.office)}</span><small>${p.status==='current'?'名单快照在任':p.status==='candidate'?'已宣布参选':'历史 / 现职未核实'} · ${filtered.filter(r=>r.personId===p.id).length} 条匹配记录</small>${p.url?`<a href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener noreferrer">身份来源</a>`:''}${p.candidacies?.map(c=>`<span>参选：${esc(c.office)} ${esc(c.electionYear)} · <a href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener noreferrer">公告</a></span>`).join('')||''}</div>`).join('') || '<p>没有匹配的名单记录。</p>';
 }
 function renderPrint() {
+  if(state.view==='districts'){districtDirectory.renderPrint();return;}
   const grouped=new Map();
   filtered.forEach(r=>{ if(!grouped.has(r.personId))grouped.set(r.personId,[]);grouped.get(r.personId).push(r); });
   const selection=state.states.size?[...state.states].sort().join(', '):'全部 50 州';
@@ -117,16 +121,27 @@ function render() {
   $('#selection-label').textContent=state.states.size?`已选 ${state.states.size} 州（多选）`:'全部 50 州';
   $$('[data-party]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.party===state.party));
   $('#type-filter').value=state.type;$('#status-filter').value=state.status;$('#search').value=state.query;
-  $$('.nav-tab').forEach(b=>b.classList.toggle('active',b.dataset.view===state.view));
-  for(const v of ['archive','coverage','method']) $(`#${v}-view`).hidden=state.view!==v;
+  $$('.nav-tab').forEach(b=>{b.classList.toggle('active',b.dataset.view===state.view);b.setAttribute('aria-pressed',b.dataset.view===state.view);});
+  for(const v of ['archive','coverage','method','districts']) $(`#${v}-view`).hidden=state.view!==v;
+  $('#archive-intro').hidden=state.view==='districts';
+  $('#archive-filters').hidden=state.view==='districts';
+  $('#footer-data').href=state.view==='districts'?'./data/bay-area.json':'./data/archive.json';
+  $('#footer-data').textContent=state.view==='districts'?'湾区名单 JSON':'完整数据 JSON';
   renderRanks();
   if(state.view==='coverage') renderCoverage();
+  if(state.view==='districts') districtDirectory.render();
   writeHash();
 }
 function change(fn) { fn();state.limits={best:12,worst:12};render(); }
 function setup() {
   statesByCode=new Map(archive.states.map(s=>[s.code,s]));peopleById=new Map(archive.people.map(p=>[p.id,p]));
   readHash();
+  districtDirectory.init(writeHash);
+  $('a[href="#results"]').addEventListener('click',e=>{
+    e.preventDefault();
+    const target=$(state.view==='districts'?'#bay-district-groups':state.view==='archive'?'#results':`#${state.view}-view`);
+    target.setAttribute('tabindex','-1');target.focus();target.scrollIntoView({block:'start'});
+  });
   $('#state-pills').innerHTML='<button class="state-pill all" data-state="all" aria-pressed="true">全部</button>'+archive.states.map(s=>`<button class="state-pill" data-state="${s.code}" aria-pressed="false" title="${esc(s.nameZh)} · ${s.name}" aria-label="${esc(s.nameZh)} ${s.name}">${s.code}</button>`).join('');
   const count=t=>archive.records.filter(r=>r.type===t).length;
   $('#overview').innerHTML=[[50,'州可筛选'],[count('post'),'条 X 帖文'],[count('legislation'),'条法案 / 行动'],[count('vote'),'条逐人投票']].map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');

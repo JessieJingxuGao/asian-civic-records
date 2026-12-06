@@ -1,0 +1,1026 @@
+{
+  "records": [
+    {
+      "id": "county-san-francisco-1",
+      "level": "county",
+      "district": "1",
+      "name": "Connie Chan",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--connie-chan",
+      "xAccounts": [
+        {
+          "handle": "conniechansf",
+          "url": "https://x.com/conniechansf",
+          "type": "campaign",
+          "sourceUrl": "https://www.conniechansf.com/",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前可访问的本人竞选网站直接链接该 X 账号。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Connie Chan — official district page",
+          "url": "https://www.sf.gov/profile--connie-chan"
+        },
+        {
+          "title": "Campaign website links to X",
+          "url": "https://www.conniechansf.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-francisco-2",
+      "level": "county",
+      "district": "2",
+      "name": "Stephen Sherrill",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--stephen-sherrill",
+      "xAccounts": [
+        {
+          "handle": "scsherrill",
+          "url": "https://x.com/scsherrill",
+          "type": "official",
+          "sourceUrl": "https://politicalemails.org/messages/1714610",
+          "sourceStatus": "historical",
+          "sourceDate": "2025-01-31",
+          "sourceNote": "2025-01-31 第二区办公室 newsletter 正文明确写出 @scsherrill；证据为第三方保存的历史邮件，尚未核实当前政府官网链接。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Stephen Sherrill — official district page",
+          "url": "https://www.sf.gov/profile--stephen-sherrill"
+        },
+        {
+          "title": "District 2 January 2025 newsletter — supervisor identifies X handle",
+          "url": "https://politicalemails.org/messages/1714610"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-francisco-3",
+      "level": "county",
+      "district": "3",
+      "name": "Danny Sauter",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--danny-sauter",
+      "xAccounts": [
+        {
+          "handle": "DannySauter",
+          "url": "https://x.com/DannySauter",
+          "type": "campaign",
+          "sourceUrl": "https://dannysauter.com/",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前可访问的本人竞选网站直接链接该 Twitter/X 账号。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Danny Sauter — official district page",
+          "url": "https://www.sf.gov/profile--danny-sauter"
+        },
+        {
+          "title": "Campaign website links to Twitter",
+          "url": "https://dannysauter.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-francisco-4",
+      "level": "county",
+      "district": "4",
+      "name": "Alan Wong",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/alan-wong",
+      "xAccounts": [
+        {
+          "handle": "alankennywong",
+          "url": "https://x.com/alankennywong",
+          "type": "campaign",
+          "sourceUrl": "https://alanwong.com/",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前可访问的本人竞选网站直接链接该 X 账号。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Alan Wong — official district page",
+          "url": "https://www.sf.gov/alan-wong"
+        },
+        {
+          "title": "Campaign website links to X",
+          "url": "https://alanwong.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-francisco-5",
+      "level": "county",
+      "district": "5",
+      "name": "Bilal Mahmood",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--bilal-mahmood",
+      "xAccounts": [
+        {
+          "handle": "bilalmahmood",
+          "url": "https://x.com/bilalmahmood",
+          "type": "campaign",
+          "sourceUrl": "https://www.bilalmahmood.com/",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前可访问的本人竞选网站直接链接该 Twitter/X 账号。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Bilal Mahmood — official district page",
+          "url": "https://www.sf.gov/profile--bilal-mahmood"
+        },
+        {
+          "title": "Campaign website links to Twitter",
+          "url": "https://www.bilalmahmood.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-francisco-6",
+      "level": "county",
+      "district": "6",
+      "name": "Matt Dorsey",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--matt-dorsey",
+      "xAccounts": [
+        {
+          "handle": "mattdorsey",
+          "url": "https://x.com/mattdorsey",
+          "type": "personal",
+          "sourceUrl": "https://x.com/mattdorsey/with_replies",
+          "sourceStatus": "profile",
+          "sourceNote": "X 账号简介标明 San Francisco 第六区监事并链接本人竞选网站；尚未核实当前政府官网对该账号的链接。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Matt Dorsey — official district page",
+          "url": "https://www.sf.gov/profile--matt-dorsey"
+        },
+        {
+          "title": "X profile identifies District 6 office and links to campaign website",
+          "url": "https://x.com/mattdorsey/with_replies"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-francisco-7",
+      "level": "county",
+      "district": "7",
+      "name": "Myrna Melgar",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--myrna-melgar",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Myrna Melgar — official district page",
+          "url": "https://www.sf.gov/profile--myrna-melgar"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-san-francisco-8",
+      "level": "county",
+      "district": "8",
+      "name": "Rafael Mandelman",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--rafael-mandelman",
+      "xAccounts": [
+        {
+          "handle": "RafaelMandelman",
+          "url": "https://x.com/RafaelMandelman",
+          "type": "campaign",
+          "sourceUrl": "https://www.rafaelmandelman.com/",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前可访问的本人竞选网站直接链接该 X 账号。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Rafael Mandelman — official district page",
+          "url": "https://www.sf.gov/profile--rafael-mandelman"
+        },
+        {
+          "title": "Campaign website links to X",
+          "url": "https://www.rafaelmandelman.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-francisco-9",
+      "level": "county",
+      "district": "9",
+      "name": "Jackie Fielder",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--jackie-fielder",
+      "xAccounts": [
+        {
+          "handle": "jackiefielder_",
+          "url": "https://x.com/jackiefielder_",
+          "type": "campaign",
+          "sourceUrl": "https://jackieforsf.com/",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前可访问的本人竞选网站直接链接该 Twitter/X 账号。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Jackie Fielder — official district page",
+          "url": "https://www.sf.gov/profile--jackie-fielder"
+        },
+        {
+          "title": "Campaign website links to Twitter",
+          "url": "https://jackieforsf.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-san-francisco-10",
+      "level": "county",
+      "district": "10",
+      "name": "Shamann Walton",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--shamann-walton",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Shamann Walton — official district page",
+          "url": "https://www.sf.gov/profile--shamann-walton"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-san-francisco-11",
+      "level": "county",
+      "district": "11",
+      "name": "Chyanne Chen",
+      "party": null,
+      "counties": [
+        "san-francisco"
+      ],
+      "officeUrl": "https://www.sf.gov/profile--chyanne-chen",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "San Francisco Board of Supervisors — official roster",
+          "url": "https://sfgov.legistar.com/MainBody.aspx"
+        },
+        {
+          "title": "Chyanne Chen — official district page",
+          "url": "https://www.sf.gov/profile--chyanne-chen"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-marin-1",
+      "level": "county",
+      "district": "1",
+      "name": "Mary Sackett",
+      "party": null,
+      "counties": [
+        "marin"
+      ],
+      "officeUrl": "https://www.marincounty.gov/departments/board/district-1/mary-sackett",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Marin County — About the Board of Supervisors",
+          "url": "https://www.marincounty.gov/departments/board/about-board-supervisors"
+        },
+        {
+          "title": "Mary Sackett — official district page",
+          "url": "https://www.marincounty.gov/departments/board/district-1/mary-sackett"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-marin-2",
+      "level": "county",
+      "district": "2",
+      "name": "Brian Colbert",
+      "party": null,
+      "counties": [
+        "marin"
+      ],
+      "officeUrl": "https://www.marincounty.gov/departments/board/district-2/brian-colbert",
+      "xAccounts": [
+        {
+          "handle": "supbriancolbert",
+          "url": "https://x.com/supbriancolbert",
+          "type": "official",
+          "sourceUrl": "https://linktr.ee/supervisorcolbert",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前可访问的办公室 Linktree 直接链接该 X 账号，同时标明 Marin 第二区并链接县政府地区页面。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Marin County — About the Board of Supervisors",
+          "url": "https://www.marincounty.gov/departments/board/about-board-supervisors"
+        },
+        {
+          "title": "Brian Colbert — official district page",
+          "url": "https://www.marincounty.gov/departments/board/district-2/brian-colbert"
+        },
+        {
+          "title": "Brian Colbert official Linktree — X link",
+          "url": "https://linktr.ee/supervisorcolbert"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-marin-3",
+      "level": "county",
+      "district": "3",
+      "name": "Stephanie Moulton-Peters",
+      "party": null,
+      "counties": [
+        "marin"
+      ],
+      "officeUrl": "https://www.marincounty.gov/departments/board/district-3/stephanie-moulton-peters",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Marin County — About the Board of Supervisors",
+          "url": "https://www.marincounty.gov/departments/board/about-board-supervisors"
+        },
+        {
+          "title": "Stephanie Moulton-Peters — official district page",
+          "url": "https://www.marincounty.gov/departments/board/district-3/stephanie-moulton-peters"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-marin-4",
+      "level": "county",
+      "district": "4",
+      "name": "Dennis Rodoni",
+      "party": null,
+      "counties": [
+        "marin"
+      ],
+      "officeUrl": "https://www.marincounty.gov/departments/board/district-4/dennis-rodoni",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Marin County — About the Board of Supervisors",
+          "url": "https://www.marincounty.gov/departments/board/about-board-supervisors"
+        },
+        {
+          "title": "Dennis Rodoni — official district page",
+          "url": "https://www.marincounty.gov/departments/board/district-4/dennis-rodoni"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-marin-5",
+      "level": "county",
+      "district": "5",
+      "name": "Eric Lucan",
+      "party": null,
+      "counties": [
+        "marin"
+      ],
+      "officeUrl": "https://www.marincounty.gov/departments/board/district-5/eric-lucan",
+      "xAccounts": [
+        {
+          "handle": "ericlucan",
+          "url": "https://x.com/ericlucan",
+          "type": "campaign",
+          "sourceUrl": "https://www.ericlucan.com/",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前可访问的本人竞选网站直接链接该 Twitter/X 账号。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Marin County — About the Board of Supervisors",
+          "url": "https://www.marincounty.gov/departments/board/about-board-supervisors"
+        },
+        {
+          "title": "Eric Lucan — official district page",
+          "url": "https://www.marincounty.gov/departments/board/district-5/eric-lucan"
+        },
+        {
+          "title": "Eric Lucan campaign website — Twitter link",
+          "url": "https://www.ericlucan.com/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-napa-1",
+      "level": "county",
+      "district": "1",
+      "name": "Joelle Gallagher",
+      "party": null,
+      "counties": [
+        "napa"
+      ],
+      "officeUrl": "https://www.napacounty.gov/1350/District-1",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Napa County Board of Supervisors",
+          "url": "https://www.napacounty.gov/2116/Board-of-Supervisors"
+        },
+        {
+          "title": "Joelle Gallagher — official district page",
+          "url": "https://www.napacounty.gov/1350/District-1"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-napa-2",
+      "level": "county",
+      "district": "2",
+      "name": "Liz Alessio",
+      "party": null,
+      "counties": [
+        "napa"
+      ],
+      "officeUrl": "https://www.napacounty.gov/1358/District-2",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Napa County Board of Supervisors",
+          "url": "https://www.napacounty.gov/2116/Board-of-Supervisors"
+        },
+        {
+          "title": "Liz Alessio — official district page",
+          "url": "https://www.napacounty.gov/1358/District-2"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-napa-3",
+      "level": "county",
+      "district": "3",
+      "name": "Anne Cottrell",
+      "party": null,
+      "counties": [
+        "napa"
+      ],
+      "officeUrl": "https://www.napacounty.gov/1366/District-3",
+      "xAccounts": [
+        {
+          "handle": "AnneCottrell",
+          "url": "https://x.com/AnneCottrell",
+          "type": "campaign",
+          "sourceUrl": "https://napavalleydems.org/wp-content/uploads/Social-Media-Endorsed-Candidates-Targeted-CA-Congress-Senate-Links.pdf",
+          "sourceStatus": "directory",
+          "sourceNote": "2022 年 Democrats of Napa Valley 候选人社交账号目录列出该账号；属于历史第三方目录，尚未核实当前政府官网链接。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Napa County Board of Supervisors",
+          "url": "https://www.napacounty.gov/2116/Board-of-Supervisors"
+        },
+        {
+          "title": "Anne Cottrell — official district page",
+          "url": "https://www.napacounty.gov/1366/District-3"
+        },
+        {
+          "title": "Democrats of Napa Valley — endorsed candidates social media directory",
+          "url": "https://napavalleydems.org/wp-content/uploads/Social-Media-Endorsed-Candidates-Targeted-CA-Congress-Senate-Links.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "X 账号由地方党组织发布的候选人社交目录交叉核实；不表示该非党派席位的党派归属。"
+    },
+    {
+      "id": "county-napa-4",
+      "level": "county",
+      "district": "4",
+      "name": "Amber Manfree",
+      "party": null,
+      "counties": [
+        "napa"
+      ],
+      "officeUrl": "https://www.napacounty.gov/1372/District-4",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Napa County Board of Supervisors",
+          "url": "https://www.napacounty.gov/2116/Board-of-Supervisors"
+        },
+        {
+          "title": "Amber Manfree — official district page",
+          "url": "https://www.napacounty.gov/1372/District-4"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-napa-5",
+      "level": "county",
+      "district": "5",
+      "name": "Belia Ramos",
+      "party": null,
+      "counties": [
+        "napa"
+      ],
+      "officeUrl": "https://www.napacounty.gov/1379/District-5",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Napa County Board of Supervisors",
+          "url": "https://www.napacounty.gov/2116/Board-of-Supervisors"
+        },
+        {
+          "title": "Belia Ramos — official district page",
+          "url": "https://www.napacounty.gov/1379/District-5"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-solano-1",
+      "level": "county",
+      "district": "1",
+      "name": "Cassandra James",
+      "party": null,
+      "counties": [
+        "solano"
+      ],
+      "officeUrl": "https://www.solanocounty.gov/government/board-supervisors/board-members/cassandra-james-district-1",
+      "xAccounts": [
+        {
+          "handle": "cassandracrj",
+          "url": "https://x.com/cassandracrj",
+          "type": "campaign",
+          "sourceUrl": "https://progressivedemocratsofbenicia.org/wp-content/uploads/2024/02/Cassandra-James-for-District-1-Supervisor-Dec.-2023-Central-Committee-Questionnaire.pdf",
+          "sourceStatus": "historical",
+          "sourceDate": "2023-12-14",
+          "sourceNote": "本人于 2023-12-14 提交的候选人问卷列出该 Twitter/X 网址；属于历史竞选材料，尚未核实当前政府官网链接。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Solano County Board of Supervisors",
+          "url": "https://www.solanocounty.gov/government/board-supervisors"
+        },
+        {
+          "title": "Cassandra James — official district page",
+          "url": "https://www.solanocounty.gov/government/board-supervisors/board-members/cassandra-james-district-1"
+        },
+        {
+          "title": "Cassandra James — self-submitted candidate questionnaire with X URL",
+          "url": "https://progressivedemocratsofbenicia.org/wp-content/uploads/2024/02/Cassandra-James-for-District-1-Supervisor-Dec.-2023-Central-Committee-Questionnaire.pdf"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-solano-2",
+      "level": "county",
+      "district": "2",
+      "name": "Monica Brown",
+      "party": null,
+      "counties": [
+        "solano"
+      ],
+      "officeUrl": "https://www.solanocounty.gov/government/board-supervisors/board-members/monica-brown-district-2",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Solano County Board of Supervisors",
+          "url": "https://www.solanocounty.gov/government/board-supervisors"
+        },
+        {
+          "title": "Monica Brown — official district page",
+          "url": "https://www.solanocounty.gov/government/board-supervisors/board-members/monica-brown-district-2"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-solano-3",
+      "level": "county",
+      "district": "3",
+      "name": "Wanda Williams",
+      "party": null,
+      "counties": [
+        "solano"
+      ],
+      "officeUrl": "https://www.solanocounty.gov/government/board-supervisors/board-members/wanda-williams-district-3",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Solano County Board of Supervisors",
+          "url": "https://www.solanocounty.gov/government/board-supervisors"
+        },
+        {
+          "title": "Wanda Williams — official district page",
+          "url": "https://www.solanocounty.gov/government/board-supervisors/board-members/wanda-williams-district-3"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-solano-4",
+      "level": "county",
+      "district": "4",
+      "name": "John M. Vasquez",
+      "party": null,
+      "counties": [
+        "solano"
+      ],
+      "officeUrl": "https://www.solanocounty.gov/government/board-supervisors/board-members/supervisor-john-m-vasquez",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Solano County Board of Supervisors",
+          "url": "https://www.solanocounty.gov/government/board-supervisors"
+        },
+        {
+          "title": "John M. Vasquez — official district page",
+          "url": "https://www.solanocounty.gov/government/board-supervisors/board-members/supervisor-john-m-vasquez"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-solano-5",
+      "level": "county",
+      "district": "5",
+      "name": "Mitch Mashburn",
+      "party": null,
+      "counties": [
+        "solano"
+      ],
+      "officeUrl": "https://www.solanocounty.gov/government/board-supervisors/board-members/mitch-mashburn-district-5",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Solano County Board of Supervisors",
+          "url": "https://www.solanocounty.gov/government/board-supervisors"
+        },
+        {
+          "title": "Mitch Mashburn — official district page",
+          "url": "https://www.solanocounty.gov/government/board-supervisors/board-members/mitch-mashburn-district-5"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-sonoma-1",
+      "level": "county",
+      "district": "1",
+      "name": "Rebecca Hermosillo",
+      "party": null,
+      "counties": [
+        "sonoma"
+      ],
+      "officeUrl": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-1",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Sonoma County Board of Supervisors",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors"
+        },
+        {
+          "title": "Rebecca Hermosillo — official district page",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-1"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-sonoma-2",
+      "level": "county",
+      "district": "2",
+      "name": "David Rabbitt",
+      "party": null,
+      "counties": [
+        "sonoma"
+      ],
+      "officeUrl": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-2",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Sonoma County Board of Supervisors",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors"
+        },
+        {
+          "title": "David Rabbitt — official district page",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-2"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-sonoma-3",
+      "level": "county",
+      "district": "3",
+      "name": "Chris Coursey",
+      "party": null,
+      "counties": [
+        "sonoma"
+      ],
+      "officeUrl": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-3",
+      "xAccounts": [],
+      "sources": [
+        {
+          "title": "Sonoma County Board of Supervisors",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors"
+        },
+        {
+          "title": "Chris Coursey — official district page",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-3"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05",
+      "note": "尚未核实公开 X 账号"
+    },
+    {
+      "id": "county-sonoma-4",
+      "level": "county",
+      "district": "4",
+      "name": "James Gore",
+      "party": null,
+      "counties": [
+        "sonoma"
+      ],
+      "officeUrl": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-4",
+      "xAccounts": [
+        {
+          "handle": "supervisorgore",
+          "url": "https://x.com/supervisorgore",
+          "type": "official",
+          "sourceUrl": "https://www.howtodisaster.com/013-day-2-day-2-embracing-relentless-imperfect-progress-in-disaster-recovery-with-james-gore/",
+          "sourceStatus": "directory",
+          "sourceNote": "After the Fire 访谈发布方的嘉宾介绍列出该 X 账号；属于合作机构人物资料，尚未核实当前政府官网链接。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sonoma County Board of Supervisors",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors"
+        },
+        {
+          "title": "James Gore — official district page",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors/supervisorial-districts/board-of-supervisors-district-4"
+        },
+        {
+          "title": "James Gore — After the Fire interview speaker profile includes X URL",
+          "url": "https://www.howtodisaster.com/013-day-2-day-2-embracing-relentless-imperfect-progress-in-disaster-recovery-with-james-gore/"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    },
+    {
+      "id": "county-sonoma-5",
+      "level": "county",
+      "district": "5",
+      "name": "Lynda Hopkins",
+      "party": null,
+      "counties": [
+        "sonoma"
+      ],
+      "officeUrl": "https://sonomacounty.gov/district5",
+      "xAccounts": [
+        {
+          "handle": "SonomaDistrict5",
+          "url": "https://x.com/SonomaDistrict5",
+          "type": "official",
+          "sourceUrl": "https://sonomacounty.gov/district5",
+          "sourceStatus": "current-link",
+          "sourceNote": "当前 Sonoma 第五区政府官网直接链接该 Twitter/X 办公室账号；这是地区办公室账号。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sonoma County Board of Supervisors",
+          "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors"
+        },
+        {
+          "title": "Lynda Hopkins — official district page",
+          "url": "https://sonomacounty.gov/district5"
+        },
+        {
+          "title": "District 5 official website links to office Twitter account",
+          "url": "https://sonomacounty.gov/district5"
+        }
+      ],
+      "status": "current",
+      "asOf": "2026-12-05"
+    }
+  ],
+  "sources": [
+    {
+      "title": "San Francisco Board of Supervisors — official roster",
+      "url": "https://sfgov.legistar.com/MainBody.aspx"
+    },
+    {
+      "title": "Marin County — About the Board of Supervisors",
+      "url": "https://www.marincounty.gov/departments/board/about-board-supervisors"
+    },
+    {
+      "title": "Napa County Board of Supervisors",
+      "url": "https://www.napacounty.gov/2116/Board-of-Supervisors"
+    },
+    {
+      "title": "Solano County Board of Supervisors",
+      "url": "https://www.solanocounty.gov/government/board-supervisors"
+    },
+    {
+      "title": "Sonoma County Board of Supervisors",
+      "url": "https://sonomacounty.gov/administrative-support-and-fiscal-services/board-of-supervisors"
+    },
+    {
+      "title": "San Francisco official 2026 bond offering — current supervisors by district",
+      "url": "https://media.api.sf.gov/documents/18273_City_and_County_of_SF_2026A_COPs_OS.pdf"
+    },
+    {
+      "title": "Marin County FY2026–28 budget — current board roster and nonpartisan election rule",
+      "url": "https://assets.marincounty.gov/marincounty-prod/public/2026-05/FY2026-28%20June%20Budget%20Book%20-%20reduced%20size.pdf"
+    },
+    {
+      "title": "California Secretary of State — 2026 California Roster (Sonoma current board)",
+      "url": "https://admin.cdn.sos.ca.gov/ca-roster/2026/complete-roster.pdf"
+    }
+  ],
+  "limitations": [
+    "覆盖五县全部31个现任县监事席位，资料截止2026-12-05；不将2027年才就职的继任者写成现任。",
+    "本文件仅收录县监事（San Francisco兼市议会）；不包括独立城市的市长、市议员、学区及特别区席位，也不包括参选人。",
+    "X链接来自本人或办公室网页、本人公告/问卷、本人X简介或直接合作机构的资料；未核实的账号保持为空，不能解读为该人没有账号。",
+    "账号链接核实不保证账号活跃、无需登录或所有历史帖文可读；campaign类型表示链接来源为竞选网站或竞选材料，不判断每条帖文性质。",
+    "每个 X 链接的 sourceStatus 区分当前可访问网页直接链接（current-link）、历史公告或竞选材料（historical）、第三方目录或机构人物资料（directory）、账号自身简介（profile）；sourceNote 说明具体证据，current-link 不一定来自政府官网。",
+    "地方县监事席位为非党派职位，party统一为null；不从个人观点、姓名或第三方评价推断党派。",
+    "未把政府网站页脚的全县或全市X账号误记为个人账号。"
+  ],
+  "coverage": {
+    "asOf": "2026-12-05",
+    "expectedSeats": 31,
+    "coveredSeats": 31,
+    "peopleWithVerifiedX": 14,
+    "counties": {
+      "san-francisco": {
+        "expectedSeats": 11,
+        "coveredSeats": 11,
+        "peopleWithVerifiedX": 8
+      },
+      "marin": {
+        "expectedSeats": 5,
+        "coveredSeats": 5,
+        "peopleWithVerifiedX": 2
+      },
+      "napa": {
+        "expectedSeats": 5,
+        "coveredSeats": 5,
+        "peopleWithVerifiedX": 1
+      },
+      "solano": {
+        "expectedSeats": 5,
+        "coveredSeats": 5,
+        "peopleWithVerifiedX": 1
+      },
+      "sonoma": {
+        "expectedSeats": 5,
+        "coveredSeats": 5,
+        "peopleWithVerifiedX": 2
+      }
+    }
+  }
+}
